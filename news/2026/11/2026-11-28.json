@@ -32,5 +32,71 @@
             "title": "Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic",
             "link": "https://cybersecuritynews.com/critical-erlang-otp-flaw/"
         }
+    ],
+    "CVE-2026-133323": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
+    ],
+    "CVE-2026-103406": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
+    ],
+    "CVE-2026-133324": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
+    ],
+    "CVE-2026-133469": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
+    ],
+    "CVE-2026-133311": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
+    ],
+    "CVE-2026-133303": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
+    ],
+    "CVE-2023-25915": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
+    ],
+    "CVE-2023-25914": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
+    ],
+    "CVE-2026-133275": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
+    ],
+    "CVE-2026-129713": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
+    ],
+    "CVE-2025-41450": [
+        {
+            "title": "CISA Adds 10 Exploited Flaws to Its KEV Catalog, Including Five Mitel Zero-Days Used in a Suspected AI-Assisted Data Theft Campaign",
+            "link": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"
+        }
     ]
 }
