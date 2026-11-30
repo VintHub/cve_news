@@ -9,6 +9,10 @@
         {
             "title": "Rhysida Ransomware Hackers Use AI Assistant to Steal Data and Encrypt Company Servers",
             "link": "https://cyberpress.org/rhysida-uses-ai-assistant/"
+        },
+        {
+            "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
+            "link": "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/"
         }
     ],
     "CVE-2026-125812": [
@@ -87,6 +91,26 @@
         {
             "title": "Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/"
+        }
+    ],
+    "CVE-2026-125160": [
+        {
+            "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-125160",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125160"
+        }
+    ],
+    "CVE-2026-61500": [
+        {
+            "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-61500",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500"
         }
     ]
 }
