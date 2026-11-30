@@ -15,12 +15,34 @@
         {
             "title": "Hackers Exploit Critical WP Rocket Vulnerability to Compromise WordPress Websites",
             "link": "https://gbhackers.com/hackers-exploit-critical-wp-rocket-vulnerability/"
+        },
+        {
+            "title": "Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In",
+            "link": "https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/"
         }
     ],
     "CVE-2026-136706": [
         {
             "title": "CERT-In Warns of Unauthenticated SQL Injection Vulnerability in DIGIT Core",
             "link": "https://gbhackers.com/cert-in-warns-of-unauthenticated-sql-injection-vulnerability/"
+        }
+    ],
+    "CVE-2026-99288": [
+        {
+            "title": "Ubuntu NoisyTCP and KVM Vulnerabilities Remain Unpatched, Researcher Warns",
+            "link": "https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/"
+        }
+    ],
+    "CVE-2026-99312": [
+        {
+            "title": "Ubuntu NoisyTCP and KVM Vulnerabilities Remain Unpatched, Researcher Warns",
+            "link": "https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/"
+        }
+    ],
+    "CVE-2026-98432": [
+        {
+            "title": "Ubuntu NoisyTCP and KVM Vulnerabilities Remain Unpatched, Researcher Warns",
+            "link": "https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/"
         }
     ]
 }
