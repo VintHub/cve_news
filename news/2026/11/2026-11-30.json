@@ -19,12 +19,20 @@
         {
             "title": "Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In",
             "link": "https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/"
+        },
+        {
+            "title": "Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In",
+            "link": "https://cyberpress.org/wp-rocket-security-vulnerability/"
         }
     ],
     "CVE-2026-136706": [
         {
             "title": "CERT-In Warns of Unauthenticated SQL Injection Vulnerability in DIGIT Core",
             "link": "https://gbhackers.com/cert-in-warns-of-unauthenticated-sql-injection-vulnerability/"
+        },
+        {
+            "title": "CERT-In Flags Critical SQL Injection Vulnerability in DIGIT Government Platform, Putting Sensitive Data at Risk",
+            "link": "https://cyberpress.org/digit-platform-sql-injection/"
         }
     ],
     "CVE-2026-99288": [
@@ -43,6 +51,42 @@
         {
             "title": "Ubuntu NoisyTCP and KVM Vulnerabilities Remain Unpatched, Researcher Warns",
             "link": "https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/"
+        }
+    ],
+    "CVE-2026-127297": [
+        {
+            "title": "Joomla Schedules Critical Security Release for 5.4 and 6.2 on December 1",
+            "link": "https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html"
+        }
+    ],
+    "CVE-2026-109619": [
+        {
+            "title": "Joomla Schedules Critical Security Release for 5.4 and 6.2 on December 1",
+            "link": "https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html"
+        }
+    ],
+    "CVE-2026-109618": [
+        {
+            "title": "Joomla Schedules Critical Security Release for 5.4 and 6.2 on December 1",
+            "link": "https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html"
+        }
+    ],
+    "CVE-2023-23752": [
+        {
+            "title": "Joomla Schedules Critical Security Release for 5.4 and 6.2 on December 1",
+            "link": "https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html"
+        }
+    ],
+    "CVE-2026-123214": [
+        {
+            "title": "Joomla Schedules Critical Security Release for 5.4 and 6.2 on December 1",
+            "link": "https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html"
+        }
+    ],
+    "CVE-2026-114938": [
+        {
+            "title": "Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/"
         }
     ]
 }
