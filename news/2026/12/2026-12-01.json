@@ -16,5 +16,23 @@
             "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
             "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
         }
+    ],
+    "CVE-2026-136998": [
+        {
+            "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude and GitHub API Keys",
+            "link": "https://cyberpress.org/docker-sandboxes-flaw/"
+        }
+    ],
+    "CVE-2025-55182": [
+        {
+            "title": "Hackers Steal 50,000 AI and Cloud Keys, Then Use Victims\u2019 Accounts to Fund More Cyberattacks",
+            "link": "https://cyberpress.org/50000-stolen-keys-fuel-cyberattacks/"
+        }
+    ],
+    "CVE-2026-86950": [
+        {
+            "title": "Google Authenticator iOS Update Crashes on Launch, Locking iPhone Users Out of 2FA Accounts",
+            "link": "https://cyberpress.org/google-authenticator-ios-update-crashes/"
+        }
     ]
 }
