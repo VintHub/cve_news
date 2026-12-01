@@ -21,18 +21,94 @@
         {
             "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude and GitHub API Keys",
             "link": "https://cyberpress.org/docker-sandboxes-flaw/"
+        },
+        {
+            "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+            "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+        },
+        {
+            "title": "Docker Sandboxes Vulnerability Lets Malicious AI Agents Steal OpenAI, Anthropic and GitHub API Keys",
+            "link": "https://gbhackers.com/docker-sandboxes-vulnerability/"
         }
     ],
     "CVE-2025-55182": [
         {
             "title": "Hackers Steal 50,000 AI and Cloud Keys, Then Use Victims\u2019 Accounts to Fund More Cyberattacks",
             "link": "https://cyberpress.org/50000-stolen-keys-fuel-cyberattacks/"
+        },
+        {
+            "title": "Hackers Exploit React2Shell to Steal 50,000 Credentials From 19,000 Servers",
+            "link": "https://gbhackers.com/react2shell-exploitation-campaign/"
         }
     ],
     "CVE-2026-86950": [
         {
             "title": "Google Authenticator iOS Update Crashes on Launch, Locking iPhone Users Out of 2FA Accounts",
             "link": "https://cyberpress.org/google-authenticator-ios-update-crashes/"
+        }
+    ],
+    "CVE-2026-132224": [
+        {
+            "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+            "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+        }
+    ],
+    "CVE-2026-97631": [
+        {
+            "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+            "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+        }
+    ],
+    "CVE-2026-98232": [
+        {
+            "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+            "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+        },
+        {
+            "title": "USB2Shell Linux Kernel Vulnerability Allows Root Access Through Malicious USB Devices Without Login",
+            "link": "https://gbhackers.com/usb2shell-linux-kernel-vulnerability/"
+        }
+    ],
+    "CVE-2026-125160": [
+        {
+            "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+        }
+    ],
+    "CVE-2026-70229": [
+        {
+            "title": "Windows Server LDAP Signing Bypass Vulnerability Lets Hackers Compromise Active Directory Domains",
+            "link": "https://gbhackers.com/windows-server-ldap-signing-bypass-vulnerability/"
+        }
+    ],
+    "CVE-2026-137931": [
+        {
+            "title": "Issue with Language Servers for AWS \u2013 MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/"
+        }
+    ],
+    "CVE-2026-137933": [
+        {
+            "title": "Issue with Language Servers for AWS \u2013 MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/"
+        }
+    ],
+    "CVE-2026-137934": [
+        {
+            "title": "Issue with Language Servers for AWS \u2013 MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/"
+        }
+    ],
+    "CVE-2026-137935": [
+        {
+            "title": "Issue with Language Servers for AWS \u2013 MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/"
+        }
+    ],
+    "CVE-2026-137932": [
+        {
+            "title": "Issue with Language Servers for AWS \u2013 MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/"
         }
     ]
 }

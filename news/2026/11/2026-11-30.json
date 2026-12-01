@@ -13,6 +13,10 @@
         {
             "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
             "link": "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/"
+        },
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
         }
     ],
     "CVE-2026-125812": [
@@ -115,6 +119,594 @@
         {
             "title": "CISA KEV Addition: CVE-2026-61500",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500"
+        }
+    ],
+    "CVE-2026-129242": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-82320": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-121481": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-132805": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-133303": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-119853": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-130466": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-134401": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76422": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-124283": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-114508": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76414": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-124251": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-132803": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-96805": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-120382": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-130465": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-82322": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-119579": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-82319": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-82315": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-133275": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-86312": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-50691": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-82321": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-123253": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-103406": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-47501": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-132802": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-99362": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-114952": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-132808": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-130467": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-115557": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76535": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-132807": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-132165": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-131202": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-132877": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-28336": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-123903": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-123172": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-130411": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-129713": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-130468": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-134815": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-136837": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76515": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-136716": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-103782": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-131304": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-82316": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-120704": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-136836": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-132806": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-121357": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-133323": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-136835": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-120705": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-129243": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-107904": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-123910": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76421": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-129514": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-132804": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-130167": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-129245": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-136834": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-123167": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-82981": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-133325": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-103788": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-123911": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-131253": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-123168": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-130469": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-129244": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76430": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76411": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-133324": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-131287": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76516": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-123266": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76417": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-133311": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76415": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-133555": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-76416": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2026-123912": [
+        {
+            "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+            "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+        }
+    ],
+    "CVE-2023-38646": [
+        {
+            "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+            "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+        }
+    ],
+    "CVE-2017-9841": [
+        {
+            "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+            "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+        }
+    ],
+    "CVE-2024-36401": [
+        {
+            "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+            "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+        }
+    ],
+    "CVE-2023-20198": [
+        {
+            "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+            "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+        }
+    ],
+    "CVE-2025-32433": [
+        {
+            "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+            "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+        }
+    ],
+    "CVE-2026-55953": [
+        {
+            "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+            "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+        }
+    ],
+    "CVE-2026-89422": [
+        {
+            "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+            "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+        }
+    ],
+    "CVE-2022-37026": [
+        {
+            "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+            "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+        }
+    ],
+    "CVE-2026-133347": [
+        {
+            "title": "Joomla Patches Critical PHP Object Injection Flaw CVE-2026-133347 in 5.4.12 and 6.2.2",
+            "link": "https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html"
         }
     ]
 }

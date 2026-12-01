@@ -175,6 +175,10 @@
         {
             "title": "VMware ESX Flaws CVE-2026-123910 and CVE-2026-123911 Allow Remote Code Execution on Hosts",
             "link": "https://www.cyberkendra.com/2026/11/vmware-esx-rce-cve-2026-123910-and-cve-2026-123911.html"
+        },
+        {
+            "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+            "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html"
         }
     ],
     "CVE-2026-123913": [
@@ -187,18 +191,30 @@
         {
             "title": "VMware ESX Flaws CVE-2026-123910 and CVE-2026-123911 Allow Remote Code Execution on Hosts",
             "link": "https://www.cyberkendra.com/2026/11/vmware-esx-rce-cve-2026-123910-and-cve-2026-123911.html"
+        },
+        {
+            "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+            "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html"
         }
     ],
     "CVE-2026-123905": [
         {
             "title": "VMware ESX Flaws CVE-2026-123910 and CVE-2026-123911 Allow Remote Code Execution on Hosts",
             "link": "https://www.cyberkendra.com/2026/11/vmware-esx-rce-cve-2026-123910-and-cve-2026-123911.html"
+        },
+        {
+            "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+            "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html"
         }
     ],
     "CVE-2026-123907": [
         {
             "title": "VMware ESX Flaws CVE-2026-123910 and CVE-2026-123911 Allow Remote Code Execution on Hosts",
             "link": "https://www.cyberkendra.com/2026/11/vmware-esx-rce-cve-2026-123910-and-cve-2026-123911.html"
+        },
+        {
+            "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+            "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html"
         }
     ],
     "CVE-2026-123910": [
@@ -217,6 +233,10 @@
         {
             "title": "VMware ESX Flaws CVE-2026-123910 and CVE-2026-123911 Allow Remote Code Execution on Hosts",
             "link": "https://www.cyberkendra.com/2026/11/vmware-esx-rce-cve-2026-123910-and-cve-2026-123911.html"
+        },
+        {
+            "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+            "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html"
         }
     ],
     "CVE-2026-123915": [
@@ -273,6 +293,12 @@
         {
             "title": "Hackers Could Suddenly Apply Trailer Brakes at Highway Speeds Through Bluetooth Vulnerability",
             "link": "https://gbhackers.com/bluetooth-vulnerability/"
+        }
+    ],
+    "CVE-2026-108398": [
+        {
+            "title": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
+            "link": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html"
         }
     ]
 }

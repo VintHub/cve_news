@@ -439,6 +439,10 @@
         {
             "title": "Hackers Breach Hex.pm Package Registry, Potentially Exposing Password Hashes and 2FA Secrets",
             "link": "https://cyberpress.org/hackers-breach-hex-pm-package-registry/"
+        },
+        {
+            "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+            "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html"
         }
     ],
     "CVE-2026-123986": [
@@ -687,6 +691,145 @@
         {
             "title": "CISA KEV Addition: CVE-2026-133323",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133323"
+        }
+    ],
+    "CVE-2026-129245": [
+        {
+            "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+            "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+        }
+    ],
+    "CVE-2026-129242": [
+        {
+            "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+            "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+        }
+    ],
+    "CVE-2026-120704": [
+        {
+            "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+            "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+        }
+    ],
+    "CVE-2026-129244": [
+        {
+            "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+            "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+        }
+    ],
+    "CVE-2026-76904": [
+        {
+            "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+            "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+        }
+    ],
+    "CVE-2026-9082": [
+        {
+            "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+            "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
+        }
+    ],
+    "CVE-2026-118539": [
+        {
+            "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+            "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
+        }
+    ],
+    "CVE-2026-133555": [
+        {
+            "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+            "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-130411": [
+        {
+            "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+            "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html"
+        }
+    ],
+    "CVE-2026-124283": [
+        {
+            "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+            "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html"
+        }
+    ],
+    "CVE-2023-34048": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2024-21893": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2021-34473": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2020-1472": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2025-5777": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2021-26855": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2026-61500": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2026-16232": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2026-98432": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2023-4966": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2021-21972": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2026-41089": [
+        {
+            "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+            "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
+        }
+    ],
+    "CVE-2026-135202": [
+        {
+            "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
+            "link": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html"
         }
     ]
 }
