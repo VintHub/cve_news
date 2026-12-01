@@ -9,6 +9,9 @@ from io import BytesIO
 from urllib3.util import Retry
 from requests.adapters import HTTPAdapter
 import random
+import time
+from html import unescape
+from html.parser import HTMLParser
 from urllib.parse import unquote
 
 USER_AGENTS = [
@@ -42,6 +45,112 @@ FEEDS = [
 
 CISA_KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 CVE_REGEX = r"CVE[-—–]\d{4}[-—–]\d{4,}"
+
+# Feeds that only ship a short teaser: for these we download the article page
+# and scan the full body for CVEs.
+FULL_ARTICLE_DOMAINS = ("thehackernews.com",)
+SEEN_ARTICLES_FILE = "seen_full_articles.json"  # avoids re-downloading articles on every run
+
+class _ArticleBodyParser(HTMLParser):
+    """Collects the inner HTML of the element with id="articlebody" (nothing else on the page,
+    so sidebar / "popular posts" CVEs don't leak in). Tables are kept as markup so the
+    list-only detection still works."""
+    VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.stack = []      # open tags inside the body; empty = outside / finished
+        self.parts = []
+        self.inside = False
+        self.done = False
+        self.skip = 0        # depth inside <script>/<style>
+
+    def handle_starttag(self, tag, attrs):
+        if self.done:
+            return
+        if not self.inside:
+            if dict(attrs).get("id") == "articlebody":
+                self.inside = True
+                self.stack.append(tag)
+            return
+        if tag in ("script", "style"):
+            self.skip += 1
+        if tag not in self.VOID:
+            self.stack.append(tag)
+        if not self.skip:
+            self.parts.append(self.get_starttag_text())
+
+    def handle_endtag(self, tag):
+        if not self.inside or self.done or tag not in self.stack:
+            return
+        # Pop up to and including the matching tag (tolerates unclosed <p>/<li>)
+        was_skipped = bool(self.skip)
+        while self.stack:
+            popped = self.stack.pop()
+            if popped in ("script", "style") and self.skip:
+                self.skip -= 1
+            if popped == tag:
+                break
+        if not self.stack:
+            self.done = True
+        elif not was_skipped:
+            self.parts.append(f"</{tag}>")
+
+    def handle_data(self, data):
+        if self.inside and not self.done and not self.skip:
+            self.parts.append(data)
+
+    def _append_ref(self, ref):
+        # Decode (so CVE&#8211;2026&#8211;1234 and &nbsp; work) but keep markup characters escaped
+        if self.inside and not self.done and not self.skip:
+            ch = unescape(ref)
+            self.parts.append(ref if ch in "<>&" else ch)
+
+    def handle_entityref(self, name):
+        self._append_ref(f"&{name};")
+
+    def handle_charref(self, name):
+        self._append_ref(f"&#{name};")
+
+def load_seen_articles():
+    try:
+        with open(SEEN_ARTICLES_FILE, "r") as f:
+            return set(json.load(f))
+    except (OSError, json.JSONDecodeError):
+        return set()
+
+def save_seen_articles(seen):
+    with open(SEEN_ARTICLES_FILE, "w") as f:
+        json.dump(sorted(seen), f, indent=0)
+
+def fetch_article_body(session, url, seen):
+    """Returns the article body HTML, or "" if already processed / unavailable."""
+    if url in seen:
+        return ""
+    try:
+        resp = session.get(url, headers={'User-Agent': random.choice(USER_AGENTS)}, timeout=15)
+        resp.raise_for_status()
+    except requests.exceptions.RequestException as e:
+        print(f"Could not fetch full article {url}: {e}")
+        return ""
+
+    body_parser = _ArticleBodyParser()
+    try:
+        body_parser.feed(resp.text)
+        body_parser.close()
+    except Exception as e:
+        print(f"Could not parse article {url}: {e}")
+        return ""
+
+    body = "".join(body_parser.parts)
+    if not body.strip():
+        # Layout changed or we got a block page: don't mark as seen, don't scan the whole page.
+        print(f"WARNING: no articlebody found in {url}")
+        return ""
+
+    seen.add(url)
+    time.sleep(1)  # be polite
+    return body
 
 def extract_cves(text):
     """Finds unique CVEs and standardizes them."""
@@ -192,6 +301,9 @@ def process_rss_feeds():
     session.mount('https://', HTTPAdapter(max_retries=retries))
     session.mount('http://', HTTPAdapter(max_retries=retries))
 
+    seen_articles = load_seen_articles()
+    current_full_article_links = set()  # full-article links present in this run's feeds
+
     for url in FEEDS:
         print(f"Fetching RSS: {url}")
         
@@ -251,6 +363,13 @@ def process_rss_feeds():
             except:
                 date_str = datetime.now().strftime('%Y-%m-%d')
 
+            # The feed only contains a teaser: pull the real article so CVEs later in the body aren't missed
+            if any(d in link for d in FULL_ARTICLE_DOMAINS):
+                current_full_article_links.add(link)
+                article_body = fetch_article_body(session, link, seen_articles)
+                if article_body:
+                    content = f"{content} {article_body}".strip()
+
             full_text = f"{title} {description} {content}"
             
             # Extract just the tables, and the text without tables
@@ -266,6 +385,16 @@ def process_rss_feeds():
                 # True if the CVE is in the tables but nowhere else in the article
                 is_list_only = (cve in table_cves) and (cve not in non_table_cves)
                 save_cve_entry(date_str, cve, title, link, is_list_only)
+
+    # Prune: drop seen URLs that have fallen out of the feed. Only prune a domain if its feed
+    # actually returned entries this run, so a failed/empty fetch can't wipe the cache.
+    active_domains = {d for d in FULL_ARTICLE_DOMAINS if any(d in l for l in current_full_article_links)}
+    seen_articles = {
+        u for u in seen_articles
+        if u in current_full_article_links
+        or not any(d in u for d in active_domains)
+    }
+    save_seen_articles(seen_articles)
 
 def process_cisa_kev():
     print(f"Fetching CISA KEV...")
