@@ -10,5 +10,11 @@
             "title": "NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/"
         }
+    ],
+    "CVE-2026-125812": [
+        {
+            "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+        }
     ]
 }
