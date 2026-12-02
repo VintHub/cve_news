@@ -1,0 +1,32 @@
+{
+    "CVE-2026-61500": [
+        {
+            "title": "CISA Warns of Critical Rejetto HFS Vulnerability Exploited in Attacks Targeting Check Point Servers",
+            "link": "https://gbhackers.com/cisa-warns-of-critical-rejetto-hfs-vulnerability/"
+        }
+    ],
+    "CVE-2026-86207": [
+        {
+            "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+            "link": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages"
+        }
+    ],
+    "CVE-2026-125958": [
+        {
+            "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+            "link": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages"
+        }
+    ],
+    "CVE-2026-86206": [
+        {
+            "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+            "link": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages"
+        }
+    ],
+    "CVE-2026-125812": [
+        {
+            "title": "Critical WP Rocket CVE-2026-125812 Exploited",
+            "link": "https://www.cybermaterial.com/p/critical-wp-rocket-cve-2026-125812"
+        }
+    ]
+}
