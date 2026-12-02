@@ -3,6 +3,10 @@
         {
             "title": "CISA Warns of Critical Rejetto HFS Vulnerability Exploited in Attacks Targeting Check Point Servers",
             "link": "https://gbhackers.com/cisa-warns-of-critical-rejetto-hfs-vulnerability/"
+        },
+        {
+            "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-86207": [
@@ -27,6 +31,12 @@
         {
             "title": "Critical WP Rocket CVE-2026-125812 Exploited",
             "link": "https://www.cybermaterial.com/p/critical-wp-rocket-cve-2026-125812"
+        }
+    ],
+    "CVE-2026-125160": [
+        {
+            "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
         }
     ]
 }
