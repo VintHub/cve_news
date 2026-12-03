@@ -15,6 +15,10 @@
         {
             "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
             "link": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html"
+        },
+        {
+            "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
         }
     ],
     "CVE-2020-17496": [
@@ -27,12 +31,20 @@
         {
             "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
             "link": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html"
+        },
+        {
+            "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
         }
     ],
     "CVE-2026-137330": [
         {
             "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
             "link": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html"
+        },
+        {
+            "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
         }
     ],
     "CVE-2019-16759": [
@@ -57,6 +69,36 @@
         {
             "title": "CVE-2026-85259 | Critical RCE Flaw in Gemini CLI GitHub Actions Workflows \u2014 How to Fix",
             "link": "https://hackersonlineclub.com/cve-2026-85259-gemini-cli-github-actions-rce/"
+        }
+    ],
+    "CVE-2026-63077": [
+        {
+            "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+            "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+        }
+    ],
+    "CVE-2026-136858": [
+        {
+            "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+            "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+        }
+    ],
+    "CVE-2026-13637": [
+        {
+            "title": "Synology Fixes CVE-2026-13637 in Secure SignIn",
+            "link": "https://www.techbarrista.com/synology-cve-2026-13637-fix/"
+        }
+    ],
+    "CVE-2026-136998": [
+        {
+            "title": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
+            "link": "https://www.infoworld.com/article/4255675/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes-2.html"
+        }
+    ],
+    "CVE-2026-114938": [
+        {
+            "title": "Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/"
         }
     ]
 }
