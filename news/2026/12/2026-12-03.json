@@ -1,0 +1,62 @@
+{
+    "CVE-2026-141380": [
+        {
+            "title": "Critical Telnet Flaw Lets Hackers Gain Root Access to Ubuntu and Kali Linux Without Passwords",
+            "link": "https://cybersecuritynews.com/netkit-telnet-vulnerability/"
+        }
+    ],
+    "CVE-2026-28372": [
+        {
+            "title": "Critical Telnet Flaw Lets Hackers Gain Root Access to Ubuntu and Kali Linux Without Passwords",
+            "link": "https://cybersecuritynews.com/netkit-telnet-vulnerability/"
+        }
+    ],
+    "CVE-2026-137328": [
+        {
+            "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
+            "link": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html"
+        }
+    ],
+    "CVE-2020-17496": [
+        {
+            "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
+            "link": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html"
+        }
+    ],
+    "CVE-2026-137329": [
+        {
+            "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
+            "link": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html"
+        }
+    ],
+    "CVE-2026-137330": [
+        {
+            "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
+            "link": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html"
+        }
+    ],
+    "CVE-2019-16759": [
+        {
+            "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
+            "link": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html"
+        }
+    ],
+    "CVE-2025-48827": [
+        {
+            "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
+            "link": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html"
+        }
+    ],
+    "CVE-2026-61511": [
+        {
+            "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
+            "link": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html"
+        }
+    ],
+    "CVE-2026-85259": [
+        {
+            "title": "CVE-2026-85259 | Critical RCE Flaw in Gemini CLI GitHub Actions Workflows \u2014 How to Fix",
+            "link": "https://hackersonlineclub.com/cve-2026-85259-gemini-cli-github-actions-rce/"
+        }
+    ]
+}
