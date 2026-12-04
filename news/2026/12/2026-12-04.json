@@ -15,6 +15,10 @@
         {
             "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
             "link": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
+        },
+        {
+            "title": "Hackers Exploit Acronis Backup Flaw to Steal Sensitive Data From cPanel Servers",
+            "link": "https://cyberpress.org/acronis-backup-flaw/"
         }
     ],
     "CVE-2026-87886": [
@@ -375,6 +379,10 @@
         {
             "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
             "link": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/"
+        },
+        {
+            "title": "Hackers Exploit Acronis Backup Flaw to Steal Sensitive Data From cPanel Servers",
+            "link": "https://cyberpress.org/acronis-backup-flaw/"
         }
     ],
     "CVE-2024-28000": [
@@ -399,12 +407,20 @@
         {
             "title": "Critical PLC2Shell Flaw Could Let Hackers Take Over Industrial Controllers Without Login",
             "link": "https://cybersecuritynews.com/critical-plc2shell-flaw/"
+        },
+        {
+            "title": "Critical PLC2Shell Vulnerability Lets Hackers Take Control of Industrial PLCs Without Authentication",
+            "link": "https://gbhackers.com/critical-plc2shell-vulnerability/"
         }
     ],
     "CVE-2026-90436": [
         {
             "title": "Hackers Hijack IT Management Servers Used to Control Customers\u2019 Computers",
             "link": "https://gbhackers.com/it-management-servers-hijacked/"
+        },
+        {
+            "title": "Hackers Exploit 4EverAble2Shell to Take Control of N-central Servers and Install Crypto Miners",
+            "link": "https://cyberpress.org/hackers-hijack-n-central-servers/"
         }
     ],
     "CVE-2024-27198": [
@@ -423,6 +439,54 @@
         {
             "title": "CVE-2026-136858: TeamCity Auth Bypass Now Under Attack",
             "link": "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html"
+        }
+    ],
+    "CVE-2026-13660": [
+        {
+            "title": "Synology Central Management System Flaws Could Let Hackers Access Files and Disrupt NAS Servers",
+            "link": "https://cyberpress.org/synology-central-management-system-flaws/"
+        }
+    ],
+    "CVE-2026-19214": [
+        {
+            "title": "Synology Central Management System Flaws Could Let Hackers Access Files and Disrupt NAS Servers",
+            "link": "https://cyberpress.org/synology-central-management-system-flaws/"
+        }
+    ],
+    "CVE-2026-19689": [
+        {
+            "title": "Synology Central Management System Flaws Could Let Hackers Access Files and Disrupt NAS Servers",
+            "link": "https://cyberpress.org/synology-central-management-system-flaws/"
+        }
+    ],
+    "CVE-2026-19690": [
+        {
+            "title": "Synology Central Management System Flaws Could Let Hackers Access Files and Disrupt NAS Servers",
+            "link": "https://cyberpress.org/synology-central-management-system-flaws/"
+        }
+    ],
+    "CVE-2026-16549": [
+        {
+            "title": "Synology Central Management System Flaws Could Let Hackers Access Files and Disrupt NAS Servers",
+            "link": "https://cyberpress.org/synology-central-management-system-flaws/"
+        }
+    ],
+    "CVE-2026-19216": [
+        {
+            "title": "Synology Central Management System Flaws Could Let Hackers Access Files and Disrupt NAS Servers",
+            "link": "https://cyberpress.org/synology-central-management-system-flaws/"
+        }
+    ],
+    "CVE-2026-18919": [
+        {
+            "title": "Synology Central Management System Flaws Could Let Hackers Access Files and Disrupt NAS Servers",
+            "link": "https://cyberpress.org/synology-central-management-system-flaws/"
+        }
+    ],
+    "CVE-2026-19215": [
+        {
+            "title": "Synology Central Management System Flaws Could Let Hackers Access Files and Disrupt NAS Servers",
+            "link": "https://cyberpress.org/synology-central-management-system-flaws/"
         }
     ]
 }
