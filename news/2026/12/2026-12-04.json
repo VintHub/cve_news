@@ -84,5 +84,217 @@
             "title": "Microsoft 365 Copilot Flaws Allow Zero-Click Data Theft Through Emails, OneDrive and SharePoint",
             "link": "https://cyberpress.org/microsoft-365-copilot-flaws-allow-zero-click/"
         }
+    ],
+    "CVE-2026-93629": [
+        {
+            "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+            "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+        }
+    ],
+    "CVE-2026-93627": [
+        {
+            "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+            "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+        }
+    ],
+    "CVE-2026-137843": [
+        {
+            "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+            "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+        }
+    ],
+    "CVE-2026-93646": [
+        {
+            "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+            "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+        }
+    ],
+    "CVE-2026-73570": [
+        {
+            "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+            "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+        }
+    ],
+    "CVE-2026-93628": [
+        {
+            "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+            "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+        }
+    ],
+    "CVE-2026-93648": [
+        {
+            "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+            "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+        }
+    ],
+    "CVE-2026-124194": [
+        {
+            "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+            "link": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/"
+        }
+    ],
+    "CVE-2026-108146": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-108556": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108557": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-108144": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-108141": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108143": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-87904": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-108139": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-93023": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-105479": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-21670": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-93025": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-93027": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-93021": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-105477": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-87903": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-93022": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108138": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-93028": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-87906": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-87905": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108142": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
+    ],
+    "CVE-2026-108140": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-93020": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-108145": [
+        {
+            "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
+            "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        }
     ]
 }
