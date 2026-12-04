@@ -3,6 +3,18 @@
         {
             "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
             "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        },
+        {
+            "title": "Hackers Actively Exploit Acronis Backup Flaw to Access Sensitive Server Data",
+            "link": "https://cybersecuritynews.com/hackers-exploit-acronis-backup-flaw/"
+        },
+        {
+            "title": "Acronis Backup Vulnerability Actively Exploited to Steal Sensitive Data Without Authentication",
+            "link": "https://gbhackers.com/acronis-backup-vulnerability/"
+        },
+        {
+            "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+            "link": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
         }
     ],
     "CVE-2026-87886": [
@@ -71,6 +83,10 @@
         {
             "title": "Hackers Use AI to Target 650,000 Servers and Extract Sensitive Government Files",
             "link": "https://cyberpress.org/ai-assisted-hackers-steal-government-files/"
+        },
+        {
+            "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
+            "link": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/"
         }
     ],
     "CVE-2026-124115": [
@@ -137,6 +153,10 @@
         {
             "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
             "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        },
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
         }
     ],
     "CVE-2026-108556": [
@@ -156,6 +176,10 @@
         {
             "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
             "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        },
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
         }
     ],
     "CVE-2026-108141": [
@@ -175,6 +199,10 @@
         {
             "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
             "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        },
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
         }
     ],
     "CVE-2026-108139": [
@@ -195,6 +223,10 @@
         {
             "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
             "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        },
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
         }
     ],
     "CVE-2026-21670": [
@@ -207,12 +239,20 @@
         {
             "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
             "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        },
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
         }
     ],
     "CVE-2026-93027": [
         {
             "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
             "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        },
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
         }
     ],
     "CVE-2026-93021": [
@@ -275,6 +315,10 @@
         {
             "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
             "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        },
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
         }
     ],
     "CVE-2026-108140": [
@@ -295,6 +339,90 @@
         {
             "title": "Hackers Could Exploit Critical Veeam Flaws to Gain Administrator Access to Backup Servers",
             "link": "https://cyberpress.org/exploit-critical-veeam-flaws/"
+        },
+        {
+            "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
+            "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
+        }
+    ],
+    "CVE-2026-42980": [
+        {
+            "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+            "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+        }
+    ],
+    "CVE-2026-136858": [
+        {
+            "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+            "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+        },
+        {
+            "title": "CVE-2026-136858: TeamCity Auth Bypass Now Under Attack",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html"
+        }
+    ],
+    "CVE-2026-137330": [
+        {
+            "title": "Critical vBulletin2Shell Flaw Lets Hackers Execute Server Commands Without Login",
+            "link": "https://cybersecuritynews.com/critical-vbulletin2shell-flaw/"
+        },
+        {
+            "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
+            "link": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html"
+        }
+    ],
+    "CVE-2026-41940": [
+        {
+            "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
+            "link": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/"
+        }
+    ],
+    "CVE-2024-28000": [
+        {
+            "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
+            "link": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/"
+        }
+    ],
+    "CVE-2026-139995": [
+        {
+            "title": "React Router Security Flaw Could Let Hackers Crash Web Applications Without Login",
+            "link": "https://cybersecuritynews.com/react-router-security-flaw/"
+        }
+    ],
+    "CVE-2023-20598": [
+        {
+            "title": "Lunex Malware Could Let Hackers Steal Passwords and Secretly Control Windows PCs",
+            "link": "https://cybersecuritynews.com/lunex-windows-malware/"
+        }
+    ],
+    "CVE-2026-127148": [
+        {
+            "title": "Critical PLC2Shell Flaw Could Let Hackers Take Over Industrial Controllers Without Login",
+            "link": "https://cybersecuritynews.com/critical-plc2shell-flaw/"
+        }
+    ],
+    "CVE-2026-90436": [
+        {
+            "title": "Hackers Hijack IT Management Servers Used to Control Customers\u2019 Computers",
+            "link": "https://gbhackers.com/it-management-servers-hijacked/"
+        }
+    ],
+    "CVE-2024-27198": [
+        {
+            "title": "CVE-2026-136858: TeamCity Auth Bypass Now Under Attack",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html"
+        }
+    ],
+    "CVE-2026-63077": [
+        {
+            "title": "CVE-2026-136858: TeamCity Auth Bypass Now Under Attack",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html"
+        }
+    ],
+    "CVE-2023-42793": [
+        {
+            "title": "CVE-2026-136858: TeamCity Auth Bypass Now Under Attack",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html"
         }
     ]
 }
