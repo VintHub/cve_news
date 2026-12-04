@@ -421,6 +421,10 @@
         {
             "title": "Hackers Exploit 4EverAble2Shell to Take Control of N-central Servers and Install Crypto Miners",
             "link": "https://cyberpress.org/hackers-hijack-n-central-servers/"
+        },
+        {
+            "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
+            "link": "https://cybersecuritynews.com/4everable2shell-flaw/"
         }
     ],
     "CVE-2024-27198": [
@@ -487,6 +491,18 @@
         {
             "title": "Synology Central Management System Flaws Could Let Hackers Access Files and Disrupt NAS Servers",
             "link": "https://cyberpress.org/synology-central-management-system-flaws/"
+        }
+    ],
+    "CVE-2020-0688": [
+        {
+            "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+            "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+        }
+    ],
+    "CVE-2025-32711": [
+        {
+            "title": "Three Copilot Flaws Let Attackers Pull Confidential Email Without a Single Click",
+            "link": "https://www.cysecurity.news/2026/12/three-copilot-flaws-let-attackers-pull.html"
         }
     ]
 }
