@@ -1,0 +1,88 @@
+{
+    "CVE-2026-87887": [
+        {
+            "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+            "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        }
+    ],
+    "CVE-2026-87886": [
+        {
+            "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+            "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        }
+    ],
+    "CVE-2026-115413": [
+        {
+            "title": "MCP Security Flaws Could Let Hackers Run Hidden Commands and Access AWS Cloud Resources",
+            "link": "https://cybersecuritynews.com/mcp-security-flaws/"
+        }
+    ],
+    "CVE-2026-142094": [
+        {
+            "title": "Three OpenVPN Flaws Let Attackers Crash VPN Servers and Gain Root Access",
+            "link": "https://cybersecuritynews.com/openvpn-server-crash-vulnerability/"
+        },
+        {
+            "title": "OpenVPN Security Flaws Could Let Attackers Crash VPN Servers and Disrupt Connections",
+            "link": "https://cyberpress.org/openvpn-security-flaws/"
+        }
+    ],
+    "CVE-2026-142125": [
+        {
+            "title": "Three OpenVPN Flaws Let Attackers Crash VPN Servers and Gain Root Access",
+            "link": "https://cybersecuritynews.com/openvpn-server-crash-vulnerability/"
+        },
+        {
+            "title": "OpenVPN Security Flaws Could Let Attackers Crash VPN Servers and Disrupt Connections",
+            "link": "https://cyberpress.org/openvpn-security-flaws/"
+        }
+    ],
+    "CVE-2026-135412": [
+        {
+            "title": "Three OpenVPN Flaws Let Attackers Crash VPN Servers and Gain Root Access",
+            "link": "https://cybersecuritynews.com/openvpn-server-crash-vulnerability/"
+        },
+        {
+            "title": "OpenVPN Security Flaws Could Let Attackers Crash VPN Servers and Disrupt Connections",
+            "link": "https://cyberpress.org/openvpn-security-flaws/"
+        }
+    ],
+    "CVE-2026-139281": [
+        {
+            "title": "21-Year-Old Linux Kernel Flaw Lets Hackers Bypass Firewalls Without Login",
+            "link": "https://cybersecuritynews.com/21-year-old-linux-kernel-flaw/"
+        },
+        {
+            "title": "Critical Linux Kernel Flaw Lets Hackers Bypass Firewall Rules and Access Restricted Services",
+            "link": "https://cyberpress.org/critical-linux-kernel-flaw/"
+        },
+        {
+            "title": "21-Year-Old Linux Kernel Flaw Lets Hackers Bypass Firewalls and Reach Restricted Services",
+            "link": "https://gbhackers.com/21-year-old-linux-kernel-flaw/"
+        }
+    ],
+    "CVE-2024-4577": [
+        {
+            "title": "Hackers Use AI to Target 650,000 Servers and Extract Sensitive Government Files",
+            "link": "https://cyberpress.org/ai-assisted-hackers-steal-government-files/"
+        }
+    ],
+    "CVE-2024-51567": [
+        {
+            "title": "Hackers Use AI to Target 650,000 Servers and Extract Sensitive Government Files",
+            "link": "https://cyberpress.org/ai-assisted-hackers-steal-government-files/"
+        }
+    ],
+    "CVE-2026-124115": [
+        {
+            "title": "Microsoft 365 Copilot Flaws Allow Zero-Click Data Theft Through Emails, OneDrive and SharePoint",
+            "link": "https://cyberpress.org/microsoft-365-copilot-flaws-allow-zero-click/"
+        }
+    ],
+    "CVE-2026-124132": [
+        {
+            "title": "Microsoft 365 Copilot Flaws Allow Zero-Click Data Theft Through Emails, OneDrive and SharePoint",
+            "link": "https://cyberpress.org/microsoft-365-copilot-flaws-allow-zero-click/"
+        }
+    ]
+}
