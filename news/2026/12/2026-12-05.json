@@ -44,5 +44,65 @@
             "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
             "link": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/"
         }
+    ],
+    "CVE-2026-58073": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+    ],
+    "CVE-2026-124469": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+    ],
+    "CVE-2026-32238": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+    ],
+    "CVE-2026-124490": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+    ],
+    "CVE-2026-58072": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+    ],
+    "CVE-2026-124488": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+    ],
+    "CVE-2026-24849": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+    ],
+    "CVE-2026-124450": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+    ],
+    "CVE-2026-126443": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+    ],
+    "CVE-2026-124446": [
+        {
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
     ]
 }
