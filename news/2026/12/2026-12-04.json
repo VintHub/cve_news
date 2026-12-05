@@ -363,6 +363,10 @@
         {
             "title": "CVE-2026-136858: TeamCity Auth Bypass Now Under Attack",
             "link": "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html"
+        },
+        {
+            "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+            "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
         }
     ],
     "CVE-2026-137330": [
@@ -503,6 +507,42 @@
         {
             "title": "Three Copilot Flaws Let Attackers Pull Confidential Email Without a Single Click",
             "link": "https://www.cysecurity.news/2026/12/three-copilot-flaws-let-attackers-pull.html"
+        }
+    ],
+    "CVE-2026-95799": [
+        {
+            "title": "HPE patches multiple critical severity network security vulnerabilities",
+            "link": "https://www.csoonline.com/article/4255949/hpe-patches-multiple-critical-severity-network-security-vulnerabilities.html"
+        }
+    ],
+    "CVE-2026-137304": [
+        {
+            "title": "HPE patches multiple critical severity network security vulnerabilities",
+            "link": "https://www.csoonline.com/article/4255949/hpe-patches-multiple-critical-severity-network-security-vulnerabilities.html"
+        }
+    ],
+    "CVE-2026-137285": [
+        {
+            "title": "HPE patches multiple critical severity network security vulnerabilities",
+            "link": "https://www.csoonline.com/article/4255949/hpe-patches-multiple-critical-severity-network-security-vulnerabilities.html"
+        }
+    ],
+    "CVE-2026-139934": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-139934",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934"
+        }
+    ],
+    "CVE-2026-80325": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-80325",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325"
+        }
+    ],
+    "CVE-2026-80326": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-80326",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326"
         }
     ]
 }
