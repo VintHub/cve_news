@@ -1,0 +1,20 @@
+{
+    "CVE-2026-80326": [
+        {
+            "title": "CISA Flags Three Critical Vulnerabilities in PingIDM and Azure API Management",
+            "link": "https://www.cysecurity.news/2026/12/cisa-flags-three-critical.html"
+        }
+    ],
+    "CVE-2026-139934": [
+        {
+            "title": "CISA Flags Three Critical Vulnerabilities in PingIDM and Azure API Management",
+            "link": "https://www.cysecurity.news/2026/12/cisa-flags-three-critical.html"
+        }
+    ],
+    "CVE-2026-80325": [
+        {
+            "title": "CISA Flags Three Critical Vulnerabilities in PingIDM and Azure API Management",
+            "link": "https://www.cysecurity.news/2026/12/cisa-flags-three-critical.html"
+        }
+    ]
+}
