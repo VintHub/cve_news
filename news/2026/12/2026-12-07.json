@@ -1,0 +1,74 @@
+{
+    "CVE-2026-42897": [
+        {
+            "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+            "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+        },
+        {
+            "title": "Hackers Actively Exploiting Exchange 0-Day Flaw to Target Outlook Webmail Users",
+            "link": "https://cybersecuritynews.com/exchange-server-0-day-exploited/"
+        },
+        {
+            "title": "Hackers Exploit Critical Microsoft Exchange Zero-Day to Read and Send Emails Without Login",
+            "link": "https://cyberpress.org/exploit-critical-microsoft-exchange-zero-day/"
+        },
+        {
+            "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Exploited, No Patch for Exchange SE Yet",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html"
+        }
+    ],
+    "CVE-2026-145693": [
+        {
+            "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+            "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+        },
+        {
+            "title": "Hackers Actively Exploiting Exchange 0-Day Flaw to Target Outlook Webmail Users",
+            "link": "https://cybersecuritynews.com/exchange-server-0-day-exploited/"
+        },
+        {
+            "title": "Hackers Exploit Critical Microsoft Exchange Zero-Day to Read and Send Emails Without Login",
+            "link": "https://cyberpress.org/exploit-critical-microsoft-exchange-zero-day/"
+        },
+        {
+            "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Exploited, No Patch for Exchange SE Yet",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html"
+        }
+    ],
+    "CVE-2026-129448": [
+        {
+            "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+            "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+        }
+    ],
+    "CVE-2026-119618": [
+        {
+            "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+            "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+        }
+    ],
+    "CVE-2026-90436": [
+        {
+            "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+            "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+        }
+    ],
+    "CVE-2026-129817": [
+        {
+            "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+            "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+        }
+    ],
+    "CVE-2026-139934": [
+        {
+            "title": "CISA Warns of Actively Exploited Microsoft Azure API Management Vulnerability",
+            "link": "https://gbhackers.com/cisa-warns-of-microsoft-azure-api-management-vulnerability/"
+        }
+    ],
+    "CVE-2027-20855": [
+        {
+            "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Exploited, No Patch for Exchange SE Yet",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html"
+        }
+    ]
+}
