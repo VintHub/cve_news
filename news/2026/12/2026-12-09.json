@@ -26,6 +26,10 @@
         {
             "title": "NemesIIS IIS Flaw CVE-2026-142748 Now Exploited as Full Exploit Chain Goes Public",
             "link": "https://www.cyberkendra.com/2026/12/cve-2026-142748-nemesiis-iis-aspnet-rce.html"
+        },
+        {
+            "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+            "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
         }
     ],
     "CVE-2026-142748": [
@@ -97,6 +101,18 @@
         {
             "title": "NemesIIS (CVE-2026-142748): Critical Remote Code Execution Vulnerability in Microsoft IIS and ASP.NET",
             "link": "https://www.imperva.com/blog/nemesiis-cve-2026-142748-critical-remote-code-execution-vulnerability-in-microsoft-iis-and-asp-net/"
+        },
+        {
+            "title": "Microsoft IIS NemesIIS Flaw Allows Hackers to Execute Code Without Login",
+            "link": "https://cyberpress.org/microsoft-iis-nemesiis-flaw/"
+        },
+        {
+            "title": "CVE-2026-142748: Defending Against Unauthenticated RCE (NemesIIS) in Microsoft IIS and ASP.NET",
+            "link": "https://www.akamai.com/blog/security-research/2026/dec/cve-2026-142748-unauthenticated-rce-nemesiis"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-142748",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748"
         }
     ],
     "CVE-2026-145693": [
@@ -9632,6 +9648,2013 @@
         {
             "title": "One email could plant a rogue osTicket admin, and the patch won\u2019t evict it",
             "link": "https://www.csoonline.com/article/4257936/one-email-could-plant-a-rogue-osticket-admin-and-the-patch-wont-evict-it.html"
+        }
+    ],
+    "CVE-2023-4911": [
+        {
+            "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+            "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        }
+    ],
+    "CVE-2026-136270": [
+        {
+            "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+            "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        }
+    ],
+    "CVE-2026-146837": [
+        {
+            "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+            "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        }
+    ],
+    "CVE-2026-146838": [
+        {
+            "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+            "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        }
+    ],
+    "CVE-2026-145112": [
+        {
+            "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+            "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        }
+    ],
+    "CVE-2026-143948": [
+        {
+            "title": "Node.js Warns of High-Severity Security Flaws Affecting Versions 22, 24 and 26",
+            "link": "https://cyberpress.org/node-js-high-severity-security-flaws/"
+        }
+    ],
+    "CVE-2026-143943": [
+        {
+            "title": "Node.js Warns of High-Severity Security Flaws Affecting Versions 22, 24 and 26",
+            "link": "https://cyberpress.org/node-js-high-severity-security-flaws/"
+        }
+    ],
+    "CVE-2026-143942": [
+        {
+            "title": "Node.js Warns of High-Severity Security Flaws Affecting Versions 22, 24 and 26",
+            "link": "https://cyberpress.org/node-js-high-severity-security-flaws/"
+        }
+    ],
+    "CVE-2026-143941": [
+        {
+            "title": "Node.js Warns of High-Severity Security Flaws Affecting Versions 22, 24 and 26",
+            "link": "https://cyberpress.org/node-js-high-severity-security-flaws/"
+        }
+    ],
+    "CVE-2026-106072": [
+        {
+            "title": "Node.js Warns of High-Severity Security Flaws Affecting Versions 22, 24 and 26",
+            "link": "https://cyberpress.org/node-js-high-severity-security-flaws/"
+        }
+    ],
+    "CVE-2026-126533": [
+        {
+            "title": "Two Kubernetes Flaws Could Let Hackers Execute Code and Steal Cluster Admin Tokens",
+            "link": "https://cyberpress.org/two-kubernetes-flaws/"
+        }
+    ],
+    "CVE-2026-124275": [
+        {
+            "title": "Two Kubernetes Flaws Could Let Hackers Execute Code and Steal Cluster Admin Tokens",
+            "link": "https://cyberpress.org/two-kubernetes-flaws/"
+        }
+    ],
+    "CVE-2026-148002": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148059": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147907": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147876": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147857": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148100": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147994": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147949": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148047": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148112": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147951": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147918": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148029": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147872": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147995": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148018": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148061": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148120": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148121": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148075": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148058": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148114": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147939": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147866": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148007": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147980": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147862": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147892": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147978": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147906": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148039": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147938": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147942": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148063": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148106": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148027": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147888": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147881": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148004": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147890": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148005": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147909": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148053": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148048": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147883": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148001": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148099": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147982": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147953": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148049": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148038": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148085": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147911": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148012": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147859": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148078": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148014": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147988": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147896": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147886": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147858": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147884": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147905": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148088": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148098": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147946": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148037": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148003": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148070": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147931": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147923": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147902": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148124": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148021": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147928": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148010": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148102": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148123": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148057": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148086": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147893": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147891": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147941": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147989": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/"
+        }
+    ],
+    "CVE-2026-147903": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148093": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147882": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148046": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148081": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148013": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148009": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147885": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147975": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147984": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147861": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148073": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148015": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148091": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147908": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148068": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148097": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147947": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147971": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147870": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147936": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147973": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148060": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147887": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147925": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148082": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148122": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148125": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147927": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148028": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147957": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147969": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147996": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148074": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148019": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147993": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148008": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147934": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148117": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148077": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148041": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147987": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147853": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148110": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148079": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147932": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147871": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147898": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147865": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147864": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147926": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147863": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148107": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147950": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148084": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147933": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/"
+        }
+    ],
+    "CVE-2026-147977": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148105": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147880": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147948": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148032": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147935": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147912": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147961": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148006": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147916": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148116": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147944": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147868": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147897": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147922": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148051": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148104": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147900": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147914": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147998": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147967": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148095": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147899": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147974": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148042": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148040": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147959": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148103": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148071": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147855": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147919": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147869": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148067": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148065": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148045": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/"
+        }
+    ],
+    "CVE-2026-147963": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148024": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147860": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148022": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147952": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147920": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147970": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/"
+        }
+    ],
+    "CVE-2026-147877": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147985": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148115": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148020": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147954": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147878": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147875": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148050": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148118": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147901": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148033": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148080": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147991": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148083": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148101": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148026": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147958": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147992": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148072": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147956": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148016": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148043": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147874": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147913": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/"
+        }
+    ],
+    "CVE-2026-148035": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148119": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148023": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148108": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147873": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147867": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147917": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147904": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147965": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148030": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148066": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147856": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148094": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148062": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148109": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147910": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148000": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148052": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147879": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147930": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148017": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147924": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147997": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147940": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147852": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148076": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148044": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147929": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147968": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148054": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147960": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148025": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147976": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148111": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147990": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147983": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147962": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148064": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147945": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147964": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148087": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147966": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147986": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148056": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147999": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148069": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148036": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147981": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147921": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147937": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/"
+        }
+    ],
+    "CVE-2026-148092": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147854": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147889": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148031": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147955": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147979": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147895": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147894": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147972": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148089": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148011": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147943": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147915": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148096": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148055": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148034": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-148090": [
+        {
+            "title": "Google Chrome 159 Released With 273 Security Fixes, Including Critical Vulnerabilities",
+            "link": "https://cyberpress.org/google-chrome-159-released/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-23871": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-23871",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871"
+        }
+    ],
+    "CVE-2026-52910": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-52910",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910"
+        }
+    ],
+    "CVE-2026-145717": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-145717",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717"
+        }
+    ],
+    "CVE-2026-144435": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-144435",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144435"
+        }
+    ],
+    "CVE-2026-131530": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-131530",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530"
         }
     ]
 }
