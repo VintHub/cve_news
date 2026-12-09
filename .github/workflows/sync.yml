@@ -14,14 +14,14 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry_1.outputs.page_url || steps.deployment_retry_2.outputs.page_url }}
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: '3.10'
 
@@ -33,17 +33,27 @@ jobs:
         run: python update_news.py
 
       - name: Commit and Push Changes
+        id: commit
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add news/
           git add cves/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update: RSS & CISA KEV $(date +'%Y-%m-%d %H:%M')" && git push)
+          if git diff --quiet && git diff --staged --quiet; then
+            echo "No changes to commit; skipping deploy."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Auto-update: RSS & CISA KEV $(date +'%Y-%m-%d %H:%M')"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/configure-pages@v6
 
       - name: Prepare Pages Directory
+        if: steps.commit.outputs.changed == 'true'
         run: |
           # Rename news folder to _site (putting all news files at the root)
           mv news _site
@@ -55,10 +65,32 @@ jobs:
           echo "VintHub - Not Found" > _site/404.html
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v4
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v5
         with:
           path: '_site'
 
       - name: Deploy to GitHub Pages
         id: deployment
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait before retry 1
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 10
+
+      - name: Deploy to GitHub Pages (retry 1)
+        id: deployment_retry_1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait before retry 2
+        if: steps.deployment_retry_1.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to GitHub Pages (retry 2)
+        id: deployment_retry_2
+        if: steps.deployment_retry_1.outcome == 'failure'
         uses: actions/deploy-pages@v5
