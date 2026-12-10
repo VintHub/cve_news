@@ -1,0 +1,26 @@
+{
+    "CVE-2026-142748": [
+        {
+            "title": "Special Report: NemesIIS: IIS/ASP.NET critical bug being exploited worldwide",
+            "link": "https://cybersecuritytoday.libsyn.com/special-report-nemesiis-iisaspnet-critical-bug-being-exploited-worldwide"
+        },
+        {
+            "title": "CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework",
+            "link": "https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net"
+        },
+        {
+            "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+            "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+        },
+        {
+            "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+            "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+            "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+        }
+    ]
+}

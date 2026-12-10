@@ -30,6 +30,10 @@
         {
             "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
             "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+        },
+        {
+            "title": "NemesIIS (CVE-2026-142748): Find and Fix Exploited ASP.NET Servers Now",
+            "link": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now"
         }
     ],
     "CVE-2026-142748": [
@@ -113,6 +117,14 @@
         {
             "title": "CISA KEV Addition: CVE-2026-142748",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748"
+        },
+        {
+            "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+            "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+        },
+        {
+            "title": "NemesIIS (CVE-2026-142748): Find and Fix Exploited ASP.NET Servers Now",
+            "link": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now"
         }
     ],
     "CVE-2026-145693": [
