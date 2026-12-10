@@ -1,0 +1,20 @@
+{
+    "CVE-2026-142383": [
+        {
+            "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+            "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        }
+    ],
+    "CVE-2026-149137": [
+        {
+            "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+            "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        }
+    ],
+    "CVE-2026-147577": [
+        {
+            "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+            "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        }
+    ]
+}
