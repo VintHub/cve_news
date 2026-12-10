@@ -15,12 +15,208 @@
         {
             "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
             "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+        },
+        {
+            "title": "Hackers Exploit Critical Microsoft IIS Flaw to Deploy Malware on 532 Servers",
+            "link": "https://cyberpress.org/critical-microsoft-iis-flaw-2/"
         }
     ],
     "CVE-2026-145705": [
         {
             "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
             "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+        }
+    ],
+    "CVE-2026-119618": [
+        {
+            "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+            "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        }
+    ],
+    "CVE-2026-130807": [
+        {
+            "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+            "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        }
+    ],
+    "CVE-2026-137827": [
+        {
+            "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+            "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        }
+    ],
+    "CVE-2026-126125": [
+        {
+            "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+            "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+        }
+    ],
+    "CVE-2026-12745": [
+        {
+            "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+            "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+        }
+    ],
+    "CVE-2026-126126": [
+        {
+            "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+            "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+        }
+    ],
+    "CVE-2026-126124": [
+        {
+            "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+            "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+        }
+    ],
+    "CVE-2026-12744": [
+        {
+            "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+            "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+        }
+    ],
+    "CVE-2026-126127": [
+        {
+            "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+            "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+        }
+    ],
+    "CVE-2026-144435": [
+        {
+            "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+            "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+        }
+    ],
+    "CVE-2026-145717": [
+        {
+            "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+            "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+        },
+        {
+            "title": "F5 Confirms Active Exploitation of Critical BIG-IP APM Remote Code Execution Vulnerability",
+            "link": "https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/"
+        }
+    ],
+    "CVE-2026-131530": [
+        {
+            "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+        },
+        {
+            "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+            "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+        }
+    ],
+    "CVE-2026-147577": [
+        {
+            "title": "Critical Fortinet FortiManager and FortiAnalyzer Vulnerability Actively Exploited in Attacks",
+            "link": "https://cybersecuritynews.com/fortimanager-vulnerability-exploited/"
+        }
+    ],
+    "CVE-2026-0343": [
+        {
+            "title": "Palo Alto Networks Warns of Active PAN-OS Exploit Attempts That Could Crash Firewalls",
+            "link": "https://cybersecuritynews.com/pan-os-exploit-crash-firewalls/"
+        },
+        {
+            "title": "Palo Alto Networks PAN-OS Flaws Could Let Hackers Bypass Login and Gain Root Access",
+            "link": "https://cyberpress.org/palo-alto-networks-pan-os-flaws/"
+        }
+    ],
+    "CVE-2026-0342": [
+        {
+            "title": "Palo Alto Networks Warns of Active PAN-OS Exploit Attempts That Could Crash Firewalls",
+            "link": "https://cybersecuritynews.com/pan-os-exploit-crash-firewalls/"
+        },
+        {
+            "title": "Palo Alto Networks PAN-OS Vulnerabilities Allow Remote Code Execution and Firewall Disruption",
+            "link": "https://gbhackers.com/palo-alto-networks-pan-os-vulnerabilities/"
+        },
+        {
+            "title": "Palo Alto Networks PAN-OS Flaws Could Let Hackers Bypass Login and Gain Root Access",
+            "link": "https://cyberpress.org/palo-alto-networks-pan-os-flaws/"
+        }
+    ],
+    "CVE-2026-141138": [
+        {
+            "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory",
+            "link": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/"
+        }
+    ],
+    "CVE-2026-141135": [
+        {
+            "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory",
+            "link": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/"
+        }
+    ],
+    "CVE-2026-141133": [
+        {
+            "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory",
+            "link": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/"
+        },
+        {
+            "title": "NGINX Vulnerability Lets Hackers Access Server Memory Without Authentication",
+            "link": "https://cyberpress.org/nginx-vulnerability-server-memory/"
+        }
+    ],
+    "CVE-2026-141128": [
+        {
+            "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory",
+            "link": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/"
+        }
+    ],
+    "CVE-2026-141132": [
+        {
+            "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory",
+            "link": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/"
+        }
+    ],
+    "CVE-2026-137663": [
+        {
+            "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory",
+            "link": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/"
+        }
+    ],
+    "CVE-2026-24858": [
+        {
+            "title": "Hackers Exploit Critical Fortinet FortiManager Flaw to Execute Code Without Login",
+            "link": "https://cyberpress.org/critical-fortinet-fortimanager-flaw/"
+        }
+    ],
+    "CVE-2026-0227": [
+        {
+            "title": "Palo Alto Networks PAN-OS Flaws Could Let Hackers Bypass Login and Gain Root Access",
+            "link": "https://cyberpress.org/palo-alto-networks-pan-os-flaws/"
+        }
+    ],
+    "CVE-2026-0257": [
+        {
+            "title": "Palo Alto Networks PAN-OS Flaws Could Let Hackers Bypass Login and Gain Root Access",
+            "link": "https://cyberpress.org/palo-alto-networks-pan-os-flaws/"
+        }
+    ],
+    "CVE-2026-146838": [
+        {
+            "title": "Linux glibc Vulnerabilities Could Let Hackers Gain Root Access and Execute Malicious Code",
+            "link": "https://cyberpress.org/linux-glibc-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-146837": [
+        {
+            "title": "Linux glibc Vulnerabilities Could Let Hackers Gain Root Access and Execute Malicious Code",
+            "link": "https://cyberpress.org/linux-glibc-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-145112": [
+        {
+            "title": "Linux glibc Vulnerabilities Could Let Hackers Gain Root Access and Execute Malicious Code",
+            "link": "https://cyberpress.org/linux-glibc-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-136270": [
+        {
+            "title": "Linux glibc Vulnerabilities Could Let Hackers Gain Root Access and Execute Malicious Code",
+            "link": "https://cyberpress.org/linux-glibc-vulnerabilities/"
         }
     ]
 }

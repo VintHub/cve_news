@@ -34,6 +34,10 @@
         {
             "title": "NemesIIS (CVE-2026-142748): Find and Fix Exploited ASP.NET Servers Now",
             "link": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now"
+        },
+        {
+            "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+            "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework"
         }
     ],
     "CVE-2026-142748": [
