@@ -31,6 +31,10 @@
         {
             "title": "NemesIIS (CVE-2026-142748): Find and Fix Exploited ASP.NET Servers Now",
             "link": "https://blog.qualys.com/category/vulnerabilities-threat-research"
+        },
+        {
+            "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+            "link": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
         }
     ],
     "CVE-2026-145705": [
@@ -43,18 +47,34 @@
         {
             "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
             "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        },
+        {
+            "title": "H2Oodwink Apache HTTP/2 Flaw Lets Attackers Execute Malicious Code Without Authentication",
+            "link": "https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/"
         }
     ],
     "CVE-2026-130807": [
         {
             "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
             "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        },
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/"
         }
     ],
     "CVE-2026-137827": [
         {
             "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
             "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        },
+        {
+            "title": "H2Oodwink Apache HTTP/2 Flaw Lets Attackers Execute Malicious Code Without Authentication",
+            "link": "https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/"
+        },
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/"
         }
     ],
     "CVE-2026-126125": [
@@ -149,6 +169,10 @@
         {
             "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
             "link": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
+        },
+        {
+            "title": "Cisco Patches Actively Exploited Secure Email Gateway Code Injection for Root-Level Access",
+            "link": "https://cyberpress.org/cisco-patches-secure-email-gateway-flaw/"
         }
     ],
     "CVE-2026-147577": [
@@ -171,6 +195,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-147577",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577"
+        },
+        {
+            "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
         }
     ],
     "CVE-2026-0343": [
@@ -465,6 +493,187 @@
         {
             "title": "CISA KEV Addition: CVE-2026-136858",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858"
+        }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+            "link": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-105519",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519"
+        }
+    ],
+    "CVE-2026-11955": [
+        {
+            "title": "Critical PaperCut NG/MF Auth Bypass Exposes User Data and Lets Hackers Control Print Jobs",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-auth-bypass/"
+        }
+    ],
+    "CVE-2026-101119": [
+        {
+            "title": "Critical PaperCut NG/MF Auth Bypass Exposes User Data and Lets Hackers Control Print Jobs",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-auth-bypass/"
+        }
+    ],
+    "CVE-2026-94182": [
+        {
+            "title": "Critical PaperCut NG/MF Auth Bypass Exposes User Data and Lets Hackers Control Print Jobs",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-auth-bypass/"
+        }
+    ],
+    "CVE-2026-12368": [
+        {
+            "title": "Critical PaperCut NG/MF Auth Bypass Exposes User Data and Lets Hackers Control Print Jobs",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-auth-bypass/"
+        }
+    ],
+    "CVE-2026-6894": [
+        {
+            "title": "Critical PaperCut NG/MF Auth Bypass Exposes User Data and Lets Hackers Control Print Jobs",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-auth-bypass/"
+        }
+    ],
+    "CVE-2026-11953": [
+        {
+            "title": "Critical PaperCut NG/MF Auth Bypass Exposes User Data and Lets Hackers Control Print Jobs",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-auth-bypass/"
+        }
+    ],
+    "CVE-2026-85099": [
+        {
+            "title": "Critical PaperCut NG/MF Auth Bypass Exposes User Data and Lets Hackers Control Print Jobs",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-auth-bypass/"
+        }
+    ],
+    "CVE-2026-12369": [
+        {
+            "title": "Critical PaperCut NG/MF Auth Bypass Exposes User Data and Lets Hackers Control Print Jobs",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-auth-bypass/"
+        }
+    ],
+    "CVE-2026-128881": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/"
+        }
+    ],
+    "CVE-2026-130902": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-140065": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-138782": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-137884": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-136280": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-106165": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/"
+        }
+    ],
+    "CVE-2026-135118": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-138785": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-58577": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-141404": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-121991": [
+        {
+            "title": "Apache Fixes 14 HTTP Server Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://cyberpress.org/apache-fixes-14-http-server-flaws/"
+        }
+    ],
+    "CVE-2026-141622": [
+        {
+            "title": "MongoDB Security Flaws Could Let Hackers Bypass Access Controls and Steal Sensitive Data",
+            "link": "https://cyberpress.org/mongodb-security-flaws/"
+        }
+    ],
+    "CVE-2026-141634": [
+        {
+            "title": "MongoDB Security Flaws Could Let Hackers Bypass Access Controls and Steal Sensitive Data",
+            "link": "https://cyberpress.org/mongodb-security-flaws/"
+        }
+    ],
+    "CVE-2025-14847": [
+        {
+            "title": "MongoDB Security Flaws Could Let Hackers Bypass Access Controls and Steal Sensitive Data",
+            "link": "https://cyberpress.org/mongodb-security-flaws/"
+        }
+    ],
+    "CVE-2026-141625": [
+        {
+            "title": "MongoDB Security Flaws Could Let Hackers Bypass Access Controls and Steal Sensitive Data",
+            "link": "https://cyberpress.org/mongodb-security-flaws/"
+        }
+    ],
+    "CVE-2026-141641": [
+        {
+            "title": "MongoDB Security Flaws Could Let Hackers Bypass Access Controls and Steal Sensitive Data",
+            "link": "https://cyberpress.org/mongodb-security-flaws/"
+        }
+    ],
+    "CVE-2026-141642": [
+        {
+            "title": "MongoDB Security Flaws Could Let Hackers Bypass Access Controls and Steal Sensitive Data",
+            "link": "https://cyberpress.org/mongodb-security-flaws/"
+        }
+    ],
+    "CVE-2026-141635": [
+        {
+            "title": "MongoDB Security Flaws Could Let Hackers Bypass Access Controls and Steal Sensitive Data",
+            "link": "https://cyberpress.org/mongodb-security-flaws/"
         }
     ]
 }

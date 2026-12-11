@@ -16,5 +16,221 @@
             "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
             "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
         }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+            "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+        },
+        {
+            "title": "Microsoft Releases Out-of-Band IIS Security Update as Massive Attack Hits 3,000+ Servers",
+            "link": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/"
+        },
+        {
+            "title": "Microsoft Releases Out-of-Band Security Update for Actively Exploited IIS Zero-Day",
+            "link": "https://gbhackers.com/microsoft-releases-out-of-band-security-update/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+            "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        },
+        {
+            "title": "Microsoft Releases Out-of-Band IIS Security Update as Massive Attack Hits 3,000+ Servers",
+            "link": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/"
+        },
+        {
+            "title": "NemesIIS (CVE-2026-142748): Critical Remote Code Execution Vulnerability in Microsoft IIS and ASP.NET",
+            "link": "https://www.imperva.com/blog/nemesiis-cve-2026-142748-critical-remote-code-execution-vulnerability-in-microsoft-iis-and-asp-net/"
+        }
+    ],
+    "CVE-2026-109618": [
+        {
+            "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+            "link": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/"
+        }
+    ],
+    "CVE-2026-114938": [
+        {
+            "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+            "link": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/"
+        }
+    ],
+    "CVE-2026-109619": [
+        {
+            "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+            "link": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/"
+        }
+    ],
+    "CVE-2026-111497": [
+        {
+            "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+            "link": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/"
+        }
+    ],
+    "CVE-2026-23871": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        }
+    ],
+    "CVE-2026-144435": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        }
+    ],
+    "CVE-2026-131530": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        }
+    ],
+    "CVE-2026-145717": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        }
+    ],
+    "CVE-2026-52910": [
+        {
+            "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
+            "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        }
+    ],
+    "CVE-2026-57592": [
+        {
+            "title": "Hikvision Discloses Four Security Flaws That Could Allow Admin Takeover and Remote Code Execution",
+            "link": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-57593": [
+        {
+            "title": "Hikvision Discloses Four Security Flaws That Could Allow Admin Takeover and Remote Code Execution",
+            "link": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-57591": [
+        {
+            "title": "Hikvision Discloses Four Security Flaws That Could Allow Admin Takeover and Remote Code Execution",
+            "link": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-57594": [
+        {
+            "title": "Hikvision Discloses Four Security Flaws That Could Allow Admin Takeover and Remote Code Execution",
+            "link": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-137827": [
+        {
+            "title": "Critical Apache H2Oodwink Vulnerability Lets Hackers Execute Malicious Code Without Login",
+            "link": "https://gbhackers.com/critical-apache-h2oodwink-vulnerability/"
+        },
+        {
+            "title": "Critical Apache HTTP Server Flaw Lets Hackers Execute Code Without Authentication",
+            "link": "https://cyberpress.org/critical-apache-http-server-flaw-2/"
+        }
+    ],
+    "CVE-2026-56164": [
+        {
+            "title": "Google Warns China-Linked Hackers Use FLASHHILL and COLDSTART Malware to Steal Data and Maintain Hidden Access",
+            "link": "https://cyberpress.org/google-exposes-china-linked-malware/"
+        }
+    ],
+    "CVE-2026-145795": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145782": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145792": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145793": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145791": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145783": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145790": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145787": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145784": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145786": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145785": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-145794": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-17350": [
+        {
+            "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
+            "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        }
+    ],
+    "CVE-2026-141122": [
+        {
+            "title": "Critical Citrix NetScaler Flaws Could Let Hackers Execute Code and Gain Root Access",
+            "link": "https://cyberpress.org/critical-citrix-netscaler-flaws/"
+        }
+    ],
+    "CVE-2026-141123": [
+        {
+            "title": "Critical Citrix NetScaler Flaws Could Let Hackers Execute Code and Gain Root Access",
+            "link": "https://cyberpress.org/critical-citrix-netscaler-flaws/"
+        }
     ]
 }
