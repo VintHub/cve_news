@@ -15,6 +15,10 @@
         {
             "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
             "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        },
+        {
+            "title": "FortiManager Attack: Patch CVE-2026-147577 Now",
+            "link": "https://www.techbarrista.com/fortimanager-cve-2026-147577/"
         }
     ],
     "CVE-2026-105519": [
@@ -29,6 +33,14 @@
         {
             "title": "Microsoft Releases Out-of-Band Security Update for Actively Exploited IIS Zero-Day",
             "link": "https://gbhackers.com/microsoft-releases-out-of-band-security-update/"
+        },
+        {
+            "title": "Critical IIS Zero-Day Could Let Hackers Bypass Access Controls Without Authentication",
+            "link": "https://cyberpress.org/critical-iis-zero-day/"
+        },
+        {
+            "title": "NemesIIS and IIS2Bleed \u2013 IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know",
+            "link": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"
         }
     ],
     "CVE-2026-142748": [
@@ -47,12 +59,28 @@
         {
             "title": "NemesIIS (CVE-2026-142748): Critical Remote Code Execution Vulnerability in Microsoft IIS and ASP.NET",
             "link": "https://www.imperva.com/blog/nemesiis-cve-2026-142748-critical-remote-code-execution-vulnerability-in-microsoft-iis-and-asp-net/"
+        },
+        {
+            "title": "Critical IIS Zero-Day Could Let Hackers Bypass Access Controls Without Authentication",
+            "link": "https://cyberpress.org/critical-iis-zero-day/"
+        },
+        {
+            "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+        },
+        {
+            "title": "NemesIIS and IIS2Bleed \u2013 IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know",
+            "link": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"
         }
     ],
     "CVE-2026-109618": [
         {
             "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
             "link": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/"
+        },
+        {
+            "title": "Exploited PAN-OS SAML Flaw CVE-2026-0342 Can Crash Firewalls, Some Fixes Not Due Until Dec 16",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-0342-pan-os-saml-flaw-exploited.html"
         }
     ],
     "CVE-2026-114938": [
@@ -141,18 +169,30 @@
         {
             "title": "Google Warns China-Linked Hackers Use FLASHHILL and COLDSTART Malware to Steal Data and Maintain Hidden Access",
             "link": "https://cyberpress.org/google-exposes-china-linked-malware/"
+        },
+        {
+            "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+            "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
         }
     ],
     "CVE-2026-145795": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Vulnerabilities Allowing Authentication Bypass and Credential Theft",
+            "link": "https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/"
         }
     ],
     "CVE-2026-145782": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Vulnerabilities Allowing Authentication Bypass and Credential Theft",
+            "link": "https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/"
         }
     ],
     "CVE-2026-145792": [
@@ -225,12 +265,68 @@
         {
             "title": "Critical Citrix NetScaler Flaws Could Let Hackers Execute Code and Gain Root Access",
             "link": "https://cyberpress.org/critical-citrix-netscaler-flaws/"
+        },
+        {
+            "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
         }
     ],
     "CVE-2026-141123": [
         {
             "title": "Critical Citrix NetScaler Flaws Could Let Hackers Execute Code and Gain Root Access",
             "link": "https://cyberpress.org/critical-citrix-netscaler-flaws/"
+        },
+        {
+            "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        }
+    ],
+    "CVE-2026-141111": [
+        {
+            "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        }
+    ],
+    "CVE-2026-141113": [
+        {
+            "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        }
+    ],
+    "CVE-2026-141110": [
+        {
+            "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        }
+    ],
+    "CVE-2026-141112": [
+        {
+            "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+            "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        }
+    ],
+    "CVE-2026-0322": [
+        {
+            "title": "Exploited PAN-OS SAML Flaw CVE-2026-0342 Can Crash Firewalls, Some Fixes Not Due Until Dec 16",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-0342-pan-os-saml-flaw-exploited.html"
+        }
+    ],
+    "CVE-2026-0342": [
+        {
+            "title": "Exploited PAN-OS SAML Flaw CVE-2026-0342 Can Crash Firewalls, Some Fixes Not Due Until Dec 16",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-0342-pan-os-saml-flaw-exploited.html"
+        }
+    ],
+    "CVE-2026-136270": [
+        {
+            "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+            "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "NemesIIS and IIS2Bleed \u2013 IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know",
+            "link": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"
         }
     ]
 }
