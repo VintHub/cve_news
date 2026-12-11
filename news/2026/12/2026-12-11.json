@@ -9,6 +9,10 @@
         {
             "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
             "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        },
+        {
+            "title": "Exploited FortiManager Flaw CVE-2026-147577 Hits the Builds Fortinet Told Admins to Install",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-147577-fortimanager-auth-bypass-exploited.html"
         }
     ],
     "CVE-2026-147577": [
@@ -19,6 +23,10 @@
         {
             "title": "FortiManager Attack: Patch CVE-2026-147577 Now",
             "link": "https://www.techbarrista.com/fortimanager-cve-2026-147577/"
+        },
+        {
+            "title": "Exploited FortiManager Flaw CVE-2026-147577 Hits the Builds Fortinet Told Admins to Install",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-147577-fortimanager-auth-bypass-exploited.html"
         }
     ],
     "CVE-2026-105519": [
@@ -41,6 +49,18 @@
         {
             "title": "NemesIIS and IIS2Bleed \u2013 IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know",
             "link": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"
+        },
+        {
+            "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+        },
+        {
+            "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+            "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
+        },
+        {
+            "title": "Microsoft Ships Emergency IIS Patch for Exploited Login Bypass CVE-2026-105519",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-105519-iis-out-of-band-update.html"
         }
     ],
     "CVE-2026-142748": [
@@ -71,6 +91,14 @@
         {
             "title": "NemesIIS and IIS2Bleed \u2013 IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know",
             "link": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"
+        },
+        {
+            "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+        },
+        {
+            "title": "Microsoft Ships Emergency IIS Patch for Exploited Login Bypass CVE-2026-105519",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-105519-iis-out-of-band-update.html"
         }
     ],
     "CVE-2026-109618": [
@@ -117,6 +145,10 @@
         {
             "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
             "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+        },
+        {
+            "title": "Cisco Warns of Actively Exploited Secure Email Gateway Zero-Day Allowing Root Access",
+            "link": "https://www.cysecurity.news/2026/12/cisco-warns-of-actively-exploited.html"
         }
     ],
     "CVE-2026-145717": [
@@ -183,6 +215,10 @@
         {
             "title": "pgAdmin 4 Discloses 14 Vulnerabilities Allowing Authentication Bypass and Credential Theft",
             "link": "https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145782": [
@@ -193,66 +229,110 @@
         {
             "title": "pgAdmin 4 Discloses 14 Vulnerabilities Allowing Authentication Bypass and Credential Theft",
             "link": "https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145792": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145793": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145791": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145783": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145790": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145787": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145784": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145786": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145785": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-145794": [
         {
             "title": "PostgreSQL pgAdmin Security Flaws Could Let Attackers Bypass Login and Execute Commands",
             "link": "https://cyberpress.org/postgresql-pgadmin-security-flaws/"
+        },
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
         }
     ],
     "CVE-2026-17350": [
@@ -269,6 +349,10 @@
         {
             "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
             "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        },
+        {
+            "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
+            "link": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/"
         }
     ],
     "CVE-2026-141123": [
@@ -279,6 +363,10 @@
         {
             "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
             "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        },
+        {
+            "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
+            "link": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/"
         }
     ],
     "CVE-2026-141111": [
@@ -315,6 +403,10 @@
         {
             "title": "Exploited PAN-OS SAML Flaw CVE-2026-0342 Can Crash Firewalls, Some Fixes Not Due Until Dec 16",
             "link": "https://www.cyberkendra.com/2026/12/cve-2026-0342-pan-os-saml-flaw-exploited.html"
+        },
+        {
+            "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+            "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
         }
     ],
     "CVE-2026-136270": [
@@ -327,6 +419,50 @@
         {
             "title": "NemesIIS and IIS2Bleed \u2013 IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know",
             "link": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"
+        },
+        {
+            "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+        },
+        {
+            "title": "Microsoft Ships Emergency IIS Patch for Exploited Login Bypass CVE-2026-105519",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-105519-iis-out-of-band-update.html"
+        }
+    ],
+    "CVE-2026-48027": [
+        {
+            "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+            "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+        }
+    ],
+    "CVE-2026-145788": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2024-4215": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-145789": [
+        {
+            "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+            "link": "https://cybersecuritynews.com/pgadmin-4/"
+        }
+    ],
+    "CVE-2026-106173": [
+        {
+            "title": "Exploited FortiManager Flaw CVE-2026-147577 Hits the Builds Fortinet Told Admins to Install",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-147577-fortimanager-auth-bypass-exploited.html"
+        }
+    ],
+    "CVE-2026-126261": [
+        {
+            "title": "Exploited FortiManager Flaw CVE-2026-147577 Hits the Builds Fortinet Told Admins to Install",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-147577-fortimanager-auth-bypass-exploited.html"
         }
     ]
 }
