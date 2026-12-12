@@ -1,0 +1,14 @@
+{
+    "CVE-2026-0342": [
+        {
+            "title": "Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls",
+            "link": "https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html"
+        }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+            "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
+        }
+    ]
+}

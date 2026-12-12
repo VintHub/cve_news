@@ -464,5 +464,21 @@
             "title": "Exploited FortiManager Flaw CVE-2026-147577 Hits the Builds Fortinet Told Admins to Install",
             "link": "https://www.cyberkendra.com/2026/12/cve-2026-147577-fortimanager-auth-bypass-exploited.html"
         }
+    ],
+    "CVE-2026-140097": [
+        {
+            "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-140097",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097"
+        }
+    ],
+    "CVE-2026-143532": [
+        {
+            "title": "Linux Patches Nine-Year-Old TCP Port Hijacking Flaw",
+            "link": "https://www.esecurityplanet.com/vulnerabilities/news-linux-tcp-port-hijacking-flaw-patch/"
+        }
     ]
 }
