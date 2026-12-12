@@ -13,6 +13,10 @@
         {
             "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
             "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
+        },
+        {
+            "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+            "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
         }
     ],
     "CVE-2026-142748": [
@@ -23,6 +27,22 @@
         {
             "title": "NemesIIS (CVE-2026-142748) \u2013 Our response and what our SOC advises",
             "link": "https://heimdalsecurity.com/blog/nemesiis-cve-2026-142748-our-response-and-what-our-soc-advises/"
+        },
+        {
+            "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+            "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        }
+    ],
+    "CVE-2026-147577": [
+        {
+            "title": "Fortinet Fixes Critical FortiManager Flaw Exploited in the Wild",
+            "link": "https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html"
+        }
+    ],
+    "CVE-2026-131530": [
+        {
+            "title": "Cisco Warns of Actively Exploited Secure Email Gateway Zero-Day Allowing Root Access",
+            "link": "https://www.cysecurity.news/2026/12/cisco-warns-of-actively-exploited.html"
         }
     ]
 }
