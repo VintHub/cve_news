@@ -3,12 +3,26 @@
         {
             "title": "Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls",
             "link": "https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html"
+        },
+        {
+            "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+            "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
         }
     ],
     "CVE-2026-105519": [
         {
             "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
             "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+            "link": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+        },
+        {
+            "title": "NemesIIS (CVE-2026-142748) \u2013 Our response and what our SOC advises",
+            "link": "https://heimdalsecurity.com/blog/nemesiis-cve-2026-142748-our-response-and-what-our-soc-advises/"
         }
     ]
 }
