@@ -17,6 +17,10 @@
         {
             "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
             "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        },
+        {
+            "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+            "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
         }
     ],
     "CVE-2026-142748": [
@@ -31,6 +35,14 @@
         {
             "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
             "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        },
+        {
+            "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+            "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+        },
+        {
+            "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+            "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
         }
     ],
     "CVE-2026-147577": [
@@ -43,6 +55,16 @@
         {
             "title": "Cisco Warns of Actively Exploited Secure Email Gateway Zero-Day Allowing Root Access",
             "link": "https://www.cysecurity.news/2026/12/cisco-warns-of-actively-exploited.html"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+            "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+        },
+        {
+            "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+            "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
         }
     ]
 }
