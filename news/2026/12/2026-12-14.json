@@ -11,6 +11,26 @@
         {
             "title": "Hackers Exploit Critical Microsoft IIS Flaw on 3,395 Servers as Ransomware Attacks Emerge",
             "link": "https://cybersecuritynews.com/microsoft-iis-flaw/"
+        },
+        {
+            "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+            "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+        },
+        {
+            "title": "Hackers Breach Etherscan Servers by Exploiting Critical Microsoft IIS Vulnerabilities",
+            "link": "https://cybersecuritynews.com/etherscan-servers-breached-via-iis-flaw/"
+        },
+        {
+            "title": "Etherscan Servers Hacked by Exploiting NemesIIS and IIS2Bleed Vulnerabilities",
+            "link": "https://gbhackers.com/etherscan-servers-hacked-by-exploiting-nemesiis/"
+        },
+        {
+            "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+            "link": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/"
+        },
+        {
+            "title": "Etherscan Confirms Server Breach After Hackers Exploit Microsoft IIS and ASP.NET Vulnerabilities",
+            "link": "https://cyberpress.org/etherscan-server-breach/"
         }
     ],
     "CVE-2026-140097": [
@@ -21,6 +41,10 @@
         {
             "title": "CISA Warns of Vite Improper Encoding RCE Vulnerability Exploited in Attacks",
             "link": "https://cybersecuritynews.com/vite-improper-encoding-rce-vulnerability/"
+        },
+        {
+            "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+            "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
         }
     ],
     "CVE-2026-133324": [
@@ -57,6 +81,42 @@
         {
             "title": "Hackers Exploit Critical Microsoft IIS Flaw on 3,395 Servers as Ransomware Attacks Emerge",
             "link": "https://cybersecuritynews.com/microsoft-iis-flaw/"
+        }
+    ],
+    "CVE-2024-5436": [
+        {
+            "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+            "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+            "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+        },
+        {
+            "title": "Hackers Breach Etherscan Servers by Exploiting Critical Microsoft IIS Vulnerabilities",
+            "link": "https://cybersecuritynews.com/etherscan-servers-breached-via-iis-flaw/"
+        },
+        {
+            "title": "Etherscan Servers Hacked by Exploiting NemesIIS and IIS2Bleed Vulnerabilities",
+            "link": "https://gbhackers.com/etherscan-servers-hacked-by-exploiting-nemesiis/"
+        },
+        {
+            "title": "Etherscan Confirms Server Breach After Hackers Exploit Microsoft IIS and ASP.NET Vulnerabilities",
+            "link": "https://cyberpress.org/etherscan-server-breach/"
+        }
+    ],
+    "CVE-2026-72898": [
+        {
+            "title": "AI-Powered Hackers Steal Data and Vanish Within Days, Leaving Security Teams Struggling to Respond",
+            "link": "https://cyberpress.org/ai-powered-hackers-steal-vanish/"
+        }
+    ],
+    "CVE-2025-20674": [
+        {
+            "title": "MediaTek Wi-Fi Driver Flaws Let Hackers Access Password-Protected Wireless Networks",
+            "link": "https://cyberpress.org/mediatek-wi-fi-driver-flaws/"
         }
     ]
 }
