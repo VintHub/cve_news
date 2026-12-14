@@ -7,6 +7,56 @@
         {
             "title": "ARTEX Hackers Exploit NemesIIS RCE Flaw to Breach 81 U.S. Government Servers",
             "link": "https://cyberpress.org/artex-hackers-exploit-nemesiis-rce-flaw/"
+        },
+        {
+            "title": "Hackers Exploit Critical Microsoft IIS Flaw on 3,395 Servers as Ransomware Attacks Emerge",
+            "link": "https://cybersecuritynews.com/microsoft-iis-flaw/"
+        }
+    ],
+    "CVE-2026-140097": [
+        {
+            "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+            "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+        },
+        {
+            "title": "CISA Warns of Vite Improper Encoding RCE Vulnerability Exploited in Attacks",
+            "link": "https://cybersecuritynews.com/vite-improper-encoding-rce-vulnerability/"
+        }
+    ],
+    "CVE-2026-133324": [
+        {
+            "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+            "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+        }
+    ],
+    "CVE-2026-133275": [
+        {
+            "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+            "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+        }
+    ],
+    "CVE-2026-133303": [
+        {
+            "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+            "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+        }
+    ],
+    "CVE-2026-133323": [
+        {
+            "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+            "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+        }
+    ],
+    "CVE-2026-133311": [
+        {
+            "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+            "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+        }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "Hackers Exploit Critical Microsoft IIS Flaw on 3,395 Servers as Ransomware Attacks Emerge",
+            "link": "https://cybersecuritynews.com/microsoft-iis-flaw/"
         }
     ]
 }
