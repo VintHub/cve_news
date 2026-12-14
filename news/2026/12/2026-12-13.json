@@ -4,5 +4,23 @@
             "title": "U.S. CISA adds Vite\u00a0flaw to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html"
         }
+    ],
+    "CVE-2026-145717": [
+        {
+            "title": "CISA Flags Exploited F5 Flaws as Patches Roll Out",
+            "link": "https://www.cysecurity.news/2026/12/cisa-flags-exploited-f5-flaws-as.html"
+        }
+    ],
+    "CVE-2026-144435": [
+        {
+            "title": "CISA Flags Exploited F5 Flaws as Patches Roll Out",
+            "link": "https://www.cysecurity.news/2026/12/cisa-flags-exploited-f5-flaws-as.html"
+        }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "Attackers breach US Cyber Command, NemesIIS hits 3,000 organizations, Maryland declares cyber emergency",
+            "link": "https://cybersecuritytoday.libsyn.com/attackers-breach-us-cyber-command-nemesiis-hits-3000-organizations-maryland-declares-cyber-emergency"
+        }
     ]
 }
