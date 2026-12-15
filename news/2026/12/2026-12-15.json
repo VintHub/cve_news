@@ -14,5 +14,47 @@
             "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
             "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
         }
+    ],
+    "CVE-2026-150290": [
+        {
+            "title": "Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data",
+            "link": "https://cybersecuritynews.com/aws-ai-application-flaws/"
+        }
+    ],
+    "CVE-2026-150126": [
+        {
+            "title": "Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data",
+            "link": "https://cybersecuritynews.com/aws-ai-application-flaws/"
+        }
+    ],
+    "CVE-2026-150291": [
+        {
+            "title": "Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data",
+            "link": "https://cybersecuritynews.com/aws-ai-application-flaws/"
+        }
+    ],
+    "CVE-2026-132463": [
+        {
+            "title": "Apple iOS 27.3 Fixes 100+ Security Flaws That Could Expose iPhone Data and Grant Root Access",
+            "link": "https://cybersecuritynews.com/apple-ios-27-3-fixes-100-security-flaws/"
+        }
+    ],
+    "CVE-2026-132409": [
+        {
+            "title": "Apple iOS 27.3 Fixes 100+ Security Flaws That Could Expose iPhone Data and Grant Root Access",
+            "link": "https://cybersecuritynews.com/apple-ios-27-3-fixes-100-security-flaws/"
+        }
+    ],
+    "CVE-2026-145401": [
+        {
+            "title": "Apple iOS 27.3 Fixes 100+ Security Flaws That Could Expose iPhone Data and Grant Root Access",
+            "link": "https://cybersecuritynews.com/apple-ios-27-3-fixes-100-security-flaws/"
+        }
+    ],
+    "CVE-2026-132548": [
+        {
+            "title": "Apple iOS 27.3 Fixes 100+ Security Flaws That Could Expose iPhone Data and Grant Root Access",
+            "link": "https://cybersecuritynews.com/apple-ios-27-3-fixes-100-security-flaws/"
+        }
     ]
 }
