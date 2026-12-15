@@ -31,6 +31,10 @@
         {
             "title": "Etherscan Confirms Server Breach After Hackers Exploit Microsoft IIS and ASP.NET Vulnerabilities",
             "link": "https://cyberpress.org/etherscan-server-breach/"
+        },
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
         }
     ],
     "CVE-2026-140097": [
@@ -45,6 +49,10 @@
         {
             "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
             "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+        },
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
         }
     ],
     "CVE-2026-133324": [
@@ -81,6 +89,10 @@
         {
             "title": "Hackers Exploit Critical Microsoft IIS Flaw on 3,395 Servers as Ransomware Attacks Emerge",
             "link": "https://cybersecuritynews.com/microsoft-iis-flaw/"
+        },
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
         }
     ],
     "CVE-2024-5436": [
@@ -105,6 +117,10 @@
         {
             "title": "Etherscan Confirms Server Breach After Hackers Exploit Microsoft IIS and ASP.NET Vulnerabilities",
             "link": "https://cyberpress.org/etherscan-server-breach/"
+        },
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
         }
     ],
     "CVE-2026-72898": [
@@ -117,6 +133,846 @@
         {
             "title": "MediaTek Wi-Fi Driver Flaws Let Hackers Access Password-Protected Wireless Networks",
             "link": "https://cyberpress.org/mediatek-wi-fi-driver-flaws/"
+        }
+    ],
+    "CVE-2026-123422": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-137663": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-123456": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-120505": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-143466": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136807": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-57594": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-147086": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-19214": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-57592": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-19689": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-142125": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-138009": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-129184": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-142094": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-13660": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141168": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141135": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-57591": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-109795": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141475": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-111189": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-0342": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136774": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136270": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-143942": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-143948": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141500": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-120171": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-91403": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136773": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-142383": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-13341": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-111186": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-139947": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-124275": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-144435": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-105479": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-93027": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-147025": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-139951": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-108145": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-138723": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-138697": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-139950": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-18543": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-138721": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-19216": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-129093": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136805": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-103596": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-126765": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-126126": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-149137": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-138722": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136809": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-120506": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-19690": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141138": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-16549": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-126127": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-132868": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141275": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141165": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141162": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-147577": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-124024": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141132": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-93887": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-84322": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-138008": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-93025": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-129183": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-132874": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136785": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-139995": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141161": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-40477": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-145782": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-120166": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-120172": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-148045": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-87904": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-122376": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-123454": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-145795": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-126533": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-142511": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-143941": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-86094": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-139949": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-86130": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-138716": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-132869": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141501": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136811": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-142393": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-143204": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-120164": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-126125": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-139948": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141133": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-133164": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-19215": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-120161": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136790": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-123451": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-138296": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136817": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-135412": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-115819": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-108144": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-126124": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-143532": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-137827": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136791": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-123457": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-100290": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-111182": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-141128": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-130526": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-108142": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-18919": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-57593": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-107846": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-147989": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-129189": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-131530": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-121758": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-127033": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-147933": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-129112": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-121827": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-123452": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-145717": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-143943": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136812": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-142041": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-138715": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+    ],
+    "CVE-2026-136813": [
+        {
+            "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+            "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
         }
     ]
 }

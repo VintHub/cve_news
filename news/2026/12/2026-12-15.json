@@ -1,0 +1,18 @@
+{
+    "CVE-2026-105519": [
+        {
+            "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+            "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+            "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        },
+        {
+            "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+            "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+        }
+    ]
+}
