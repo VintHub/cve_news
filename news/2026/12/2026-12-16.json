@@ -416,6 +416,10 @@
         {
             "title": "Trend Micro Says NemesIIS Attack Leaked Partner Portal Names and Passwords",
             "link": "https://www.cyberkendra.com/2026/12/trend-micro-nemesiis-partner-portal-breach.html"
+        },
+        {
+            "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+            "link": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html"
         }
     ],
     "CVE-2026-105519": [
