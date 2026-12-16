@@ -660,6 +660,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-131524",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524"
+        },
+        {
+            "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+            "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
         }
     ],
     "CVE-2026-128787": [
@@ -846,6 +850,10 @@
         {
             "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
             "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+        },
+        {
+            "title": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",
+            "link": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html"
         }
     ],
     "CVE-2026-152804": [
@@ -864,6 +872,12 @@
         {
             "title": "Issue with Media Resource Manager \u2013 API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/"
+        }
+    ],
+    "CVE-2026-152905": [
+        {
+            "title": "CVE-2026-152905 \u2013 Incomplete list of approval-required options for trusted commands in Kiro CLI",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/"
         }
     ]
 }
