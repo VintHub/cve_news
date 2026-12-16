@@ -3,6 +3,10 @@
         {
             "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
             "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        },
+        {
+            "title": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
+            "link": "https://cybersecuritynews.com/trend-micro-data-breach/"
         }
     ],
     "CVE-2026-142748": [
@@ -13,6 +17,10 @@
         {
             "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
             "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+        },
+        {
+            "title": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
+            "link": "https://cybersecuritynews.com/trend-micro-data-breach/"
         }
     ],
     "CVE-2026-150290": [
@@ -55,6 +63,36 @@
         {
             "title": "Apple iOS 27.3 Fixes 100+ Security Flaws That Could Expose iPhone Data and Grant Root Access",
             "link": "https://cybersecuritynews.com/apple-ios-27-3-fixes-100-security-flaws/"
+        }
+    ],
+    "CVE-2026-65352": [
+        {
+            "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+            "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+        }
+    ],
+    "CVE-2026-141110": [
+        {
+            "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+            "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+        }
+    ],
+    "CVE-2026-140097": [
+        {
+            "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+            "link": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/"
+        }
+    ],
+    "CVE-2026-142119": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-142119",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142119"
+        }
+    ],
+    "CVE-2026-123903": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-123903",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123903"
         }
     ]
 }
