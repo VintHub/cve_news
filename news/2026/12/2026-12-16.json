@@ -279,6 +279,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-142383",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383"
+        },
+        {
+            "title": "Critical Fortinet authentication bypass flaw under attack",
+            "link": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
         }
     ],
     "CVE-2025-64446": [
@@ -830,6 +834,36 @@
         {
             "title": "CISA KEV Addition: CVE-2022-0342",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-0342"
+        }
+    ],
+    "CVE-2026-151630": [
+        {
+            "title": "CVE-2026-151630 \u2013 Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/"
+        }
+    ],
+    "CVE-2026-140097": [
+        {
+            "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+            "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+        }
+    ],
+    "CVE-2026-152804": [
+        {
+            "title": "Issue with Media Resource Manager \u2013 API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/"
+        }
+    ],
+    "CVE-2026-151562": [
+        {
+            "title": "Issue with Media Resource Manager \u2013 API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/"
+        }
+    ],
+    "CVE-2026-152803": [
+        {
+            "title": "Issue with Media Resource Manager \u2013 API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/"
         }
     ]
 }
