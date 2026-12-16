@@ -368,6 +368,10 @@
         {
             "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
+        },
+        {
+            "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+            "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
         }
     ],
     "CVE-2026-105519": [
