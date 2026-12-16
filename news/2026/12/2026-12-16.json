@@ -175,6 +175,10 @@
         {
             "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        },
+        {
+            "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-127507": [
@@ -221,6 +225,10 @@
         {
             "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        },
+        {
+            "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2023-34939": [
@@ -267,6 +275,10 @@
         {
             "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
             "link": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-142383",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383"
         }
     ],
     "CVE-2025-64446": [
@@ -522,6 +534,10 @@
         {
             "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
             "link": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-120017",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017"
         }
     ],
     "CVE-2025-42884": [
@@ -630,6 +646,190 @@
         {
             "title": "Siemens SCALANCE LPE9403 and LPE9423",
             "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
+        }
+    ],
+    "CVE-2026-131524": [
+        {
+            "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+            "link": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-131524",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524"
+        }
+    ],
+    "CVE-2026-128787": [
+        {
+            "title": "Mitsubishi Electric GX Works3",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
+        }
+    ],
+    "CVE-2026-140288": [
+        {
+            "title": "CISA Malcolm",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+        }
+    ],
+    "CVE-2026-140305": [
+        {
+            "title": "CISA Malcolm",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+        }
+    ],
+    "CVE-2026-140309": [
+        {
+            "title": "CISA Malcolm",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+        }
+    ],
+    "CVE-2026-140310": [
+        {
+            "title": "CISA Malcolm",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+        }
+    ],
+    "CVE-2026-140311": [
+        {
+            "title": "CISA Malcolm",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+        }
+    ],
+    "CVE-2026-140286": [
+        {
+            "title": "CISA Malcolm",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+        }
+    ],
+    "CVE-2026-140296": [
+        {
+            "title": "CISA Malcolm",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+        }
+    ],
+    "CVE-2026-140287": [
+        {
+            "title": "CISA Malcolm",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+        }
+    ],
+    "CVE-2026-140308": [
+        {
+            "title": "CISA Malcolm",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+        }
+    ],
+    "CVE-2026-140285": [
+        {
+            "title": "CISA Malcolm",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+        }
+    ],
+    "CVE-2022-32793": [
+        {
+            "title": "CISA KEV Addition: CVE-2022-32793",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-32793"
+        }
+    ],
+    "CVE-2022-26771": [
+        {
+            "title": "CISA KEV Addition: CVE-2022-26771",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771"
+        }
+    ],
+    "CVE-2024-3157": [
+        {
+            "title": "CISA KEV Addition: CVE-2024-3157",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157"
+        }
+    ],
+    "CVE-2025-29927": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-29927",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927"
+        }
+    ],
+    "CVE-2026-86934": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-86934",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934"
+        }
+    ],
+    "CVE-2026-58072": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-58072",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072"
+        }
+    ],
+    "CVE-2026-58073": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-58073",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58073"
+        }
+    ],
+    "CVE-2026-41225": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-41225",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225"
+        }
+    ],
+    "CVE-2025-54249": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-54249",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-54249"
+        }
+    ],
+    "CVE-2025-4576": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-4576",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4576"
+        }
+    ],
+    "CVE-2025-4123": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-4123",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4123"
+        }
+    ],
+    "CVE-2025-4388": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-4388",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4388"
+        }
+    ],
+    "CVE-2025-46337": [
+        {
+            "title": "CISA KEV Addition: CVE-2025-46337",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-46337"
+        }
+    ],
+    "CVE-2024-38474": [
+        {
+            "title": "CISA KEV Addition: CVE-2024-38474",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-38474"
+        }
+    ],
+    "CVE-2024-25608": [
+        {
+            "title": "CISA KEV Addition: CVE-2024-25608",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-25608"
+        }
+    ],
+    "CVE-2024-37152": [
+        {
+            "title": "CISA KEV Addition: CVE-2024-37152",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-37152"
+        }
+    ],
+    "CVE-2023-45648": [
+        {
+            "title": "CISA KEV Addition: CVE-2023-45648",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648"
+        }
+    ],
+    "CVE-2022-0342": [
+        {
+            "title": "CISA KEV Addition: CVE-2022-0342",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-0342"
         }
     ]
 }
