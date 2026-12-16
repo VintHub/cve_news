@@ -185,6 +185,10 @@
         {
             "title": "24-Year-Old Oracle Database Flaw Lets Hackers Execute Code Without Logging In",
             "link": "https://cybersecuritynews.com/24-year-old-oracle-database-flaw/"
+        },
+        {
+            "title": "24-Year-Old Oracle24Shell Flaw Enables Pre-Auth RCE in Default Oracle Database",
+            "link": "https://cyberpress.org/24-year-old-oracle24shell-flaw/"
         }
     ],
     "CVE-2026-127506": [
@@ -213,18 +217,34 @@
         {
             "title": "Critical GitLab Exiftool Flaw Lets Malicious Images Trigger Code Execution on Servers",
             "link": "https://cybersecuritynews.com/gitlab-exiftool-flaw/"
+        },
+        {
+            "title": "Critical GitLab Vulnerability Allows Malicious Images to Execute Code on Servers",
+            "link": "https://cyberpress.org/critical-gitlab-vulnerability/"
         }
     ],
     "CVE-2026-142383": [
         {
             "title": "Critical FortiWeb Flaw Lets Hackers Bypass Login as 101,757 Web Properties Exposed Online",
             "link": "https://cybersecuritynews.com/fortiweb-flaw-bypass-login/"
+        },
+        {
+            "title": "Fortinet FortiWeb Vulnerability Allows Unauthenticated Hackers to Gain Administrator Access",
+            "link": "https://gbhackers.com/fortinet-fortiweb-vulnerability/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical Fortinet FortiWeb Flaw to Create Admin Accounts Without Login",
+            "link": "https://cyberpress.org/critical-fortinet-fortiweb-flaw/"
         }
     ],
     "CVE-2025-64446": [
         {
             "title": "Critical FortiWeb Flaw Lets Hackers Bypass Login as 101,757 Web Properties Exposed Online",
             "link": "https://cybersecuritynews.com/fortiweb-flaw-bypass-login/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical Fortinet FortiWeb Flaw to Create Admin Accounts Without Login",
+            "link": "https://cyberpress.org/critical-fortinet-fortiweb-flaw/"
         }
     ],
     "CVE-2026-123007": [
@@ -338,6 +358,71 @@
         {
             "title": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For",
             "link": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations"
+        }
+    ],
+    "CVE-2026-140028": [
+        {
+            "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
+            "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-138046": [
+        {
+            "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
+            "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/"
+        }
+    ],
+    "CVE-2026-137599": [
+        {
+            "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
+            "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-136450": [
+        {
+            "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
+            "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/"
+        }
+    ],
+    "CVE-2026-137918": [
+        {
+            "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
+            "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-137115": [
+        {
+            "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
+            "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-136989": [
+        {
+            "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
+            "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-26035": [
+        {
+            "title": "Hackers Could Exploit Critical Fortinet FortiWeb Flaw to Create Admin Accounts Without Login",
+            "link": "https://cyberpress.org/critical-fortinet-fortiweb-flaw/"
+        }
+    ],
+    "CVE-2025-58034": [
+        {
+            "title": "Hackers Could Exploit Critical Fortinet FortiWeb Flaw to Create Admin Accounts Without Login",
+            "link": "https://cyberpress.org/critical-fortinet-fortiweb-flaw/"
+        }
+    ],
+    "CVE-2026-150272": [
+        {
+            "title": "CVE-2026-150272 \u2013 Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/"
         }
     ]
 }
