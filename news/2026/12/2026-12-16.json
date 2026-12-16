@@ -255,6 +255,10 @@
         {
             "title": "Hackers Could Exploit Critical Fortinet FortiWeb Flaw to Create Admin Accounts Without Login",
             "link": "https://cyberpress.org/critical-fortinet-fortiweb-flaw/"
+        },
+        {
+            "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+            "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
         }
     ],
     "CVE-2025-64446": [
