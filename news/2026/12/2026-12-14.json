@@ -35,6 +35,10 @@
         {
             "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
             "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        },
+        {
+            "title": "Etherscan Says Hackers Breached Some Servers via NemesIIS and IIS2Bleed Microsoft IIS Flaws",
+            "link": "https://www.cyberkendra.com/2026/12/etherscan-breach-nemesiis-iis2bleed.html"
         }
     ],
     "CVE-2026-140097": [
@@ -93,6 +97,10 @@
         {
             "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
             "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        },
+        {
+            "title": "Etherscan Says Hackers Breached Some Servers via NemesIIS and IIS2Bleed Microsoft IIS Flaws",
+            "link": "https://www.cyberkendra.com/2026/12/etherscan-breach-nemesiis-iis2bleed.html"
         }
     ],
     "CVE-2024-5436": [
@@ -121,6 +129,10 @@
         {
             "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
             "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        },
+        {
+            "title": "Etherscan Says Hackers Breached Some Servers via NemesIIS and IIS2Bleed Microsoft IIS Flaws",
+            "link": "https://www.cyberkendra.com/2026/12/etherscan-breach-nemesiis-iis2bleed.html"
         }
     ],
     "CVE-2026-72898": [

@@ -94,5 +94,11 @@
             "title": "CISA KEV Addition: CVE-2026-123903",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123903"
         }
+    ],
+    "CVE-2026-86950": [
+        {
+            "title": "Hotd0g iOS Sandbox Escape Lets Apps Read Other Apps\u2019 Files, and Apple Hasn\u2019t Confirmed a Fix",
+            "link": "https://www.cyberkendra.com/2026/12/hotd0g-ios-sandbox-escape-zero-day.html"
+        }
     ]
 }

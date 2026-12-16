@@ -197,6 +197,10 @@
         {
             "title": "24-Year-Old Oracle Database Flaw Lets Hackers Execute Malicious Code Without Authentication",
             "link": "https://gbhackers.com/24-year-old-oracle-database-flaw-lets-hackers-execute-malicious-code-without-authentication/"
+        },
+        {
+            "title": "Oracle Patches 24-Year-Old Oracle24Shell Database Flaw That Needs No Login",
+            "link": "https://www.cyberkendra.com/2026/12/oracle24shell-cve-2026-127507.html"
         }
     ],
     "CVE-2026-127506": [
@@ -259,6 +263,10 @@
         {
             "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
             "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+        },
+        {
+            "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+            "link": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/"
         }
     ],
     "CVE-2025-64446": [
@@ -330,6 +338,10 @@
             "title": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For",
             "link": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations",
             "listOnly": true
+        },
+        {
+            "title": "Trend Micro Says NemesIIS Attack Leaked Partner Portal Names and Passwords",
+            "link": "https://www.cyberkendra.com/2026/12/trend-micro-nemesiis-partner-portal-breach.html"
         }
     ],
     "CVE-2026-44816": [
@@ -380,6 +392,10 @@
         {
             "title": "Japanese cybersecurity giant Trend Micro breached through NemesIIS vulnerability",
             "link": "https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/"
+        },
+        {
+            "title": "Trend Micro Says NemesIIS Attack Leaked Partner Portal Names and Passwords",
+            "link": "https://www.cyberkendra.com/2026/12/trend-micro-nemesiis-partner-portal-breach.html"
         }
     ],
     "CVE-2026-105519": [
@@ -566,6 +582,24 @@
         {
             "title": "Siemens Polarion",
             "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+        }
+    ],
+    "CVE-2026-105133": [
+        {
+            "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+            "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+        }
+    ],
+    "CVE-2026-105134": [
+        {
+            "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+            "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+        }
+    ],
+    "CVE-2026-127421": [
+        {
+            "title": "Oracle Ships VirtualBox 7.2.24 as Key Developers Exit and Work Stalls",
+            "link": "https://www.cyberkendra.com/2026/12/oracle-virtualbox-development-wind-down.html"
         }
     ]
 }
