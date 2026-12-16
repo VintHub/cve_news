@@ -221,6 +221,10 @@
         {
             "title": "Critical GitLab Vulnerability Allows Malicious Images to Execute Code on Servers",
             "link": "https://cyberpress.org/critical-gitlab-vulnerability/"
+        },
+        {
+            "title": "Critical GitLab Vulnerability Lets Hackers Execute Malicious Code via Crafted Image Files",
+            "link": "https://gbhackers.com/critical-gitlab-vulnerability-3/"
         }
     ],
     "CVE-2026-142383": [
@@ -340,6 +344,10 @@
         {
             "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
             "link": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+        },
+        {
+            "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+            "link": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
         }
     ],
     "CVE-2026-105519": [
@@ -423,6 +431,12 @@
         {
             "title": "CVE-2026-150272 \u2013 Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/"
+        }
+    ],
+    "CVE-2026-120017": [
+        {
+            "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+            "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
         }
     ]
 }
