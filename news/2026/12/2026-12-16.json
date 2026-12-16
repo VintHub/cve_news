@@ -601,5 +601,35 @@
             "title": "Oracle Ships VirtualBox 7.2.24 as Key Developers Exit and Work Stalls",
             "link": "https://www.cyberkendra.com/2026/12/oracle-virtualbox-development-wind-down.html"
         }
+    ],
+    "CVE-2026-137897": [
+        {
+            "title": "Siemens debsbom",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
+        }
+    ],
+    "CVE-2026-121005": [
+        {
+            "title": "Siemens Tecnomatix Plant Simulation",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
+        }
+    ],
+    "CVE-2026-121004": [
+        {
+            "title": "Siemens Tecnomatix Plant Simulation",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
+        }
+    ],
+    "CVE-2026-101197": [
+        {
+            "title": "Siemens SCALANCE LPE9403 and LPE9423",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
+        }
+    ],
+    "CVE-2026-101198": [
+        {
+            "title": "Siemens SCALANCE LPE9403 and LPE9423",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
+        }
     ]
 }
