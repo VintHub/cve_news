@@ -189,12 +189,24 @@
         {
             "title": "24-Year-Old Oracle24Shell Flaw Enables Pre-Auth RCE in Default Oracle Database",
             "link": "https://cyberpress.org/24-year-old-oracle24shell-flaw/"
+        },
+        {
+            "title": "Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database",
+            "link": "https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution"
+        },
+        {
+            "title": "24-Year-Old Oracle Database Flaw Lets Hackers Execute Malicious Code Without Authentication",
+            "link": "https://gbhackers.com/24-year-old-oracle-database-flaw-lets-hackers-execute-malicious-code-without-authentication/"
         }
     ],
     "CVE-2026-127506": [
         {
             "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
             "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+        },
+        {
+            "title": "Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database",
+            "link": "https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution"
         }
     ],
     "CVE-2026-142119": [
@@ -225,6 +237,10 @@
         {
             "title": "Critical GitLab Vulnerability Lets Hackers Execute Malicious Code via Crafted Image Files",
             "link": "https://gbhackers.com/critical-gitlab-vulnerability-3/"
+        },
+        {
+            "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+            "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
         }
     ],
     "CVE-2026-142383": [
@@ -348,6 +364,10 @@
         {
             "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
             "link": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
+        },
+        {
+            "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
         }
     ],
     "CVE-2026-105519": [
@@ -373,12 +393,20 @@
             "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
             "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/",
             "listOnly": true
+        },
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security, Expose Sensitive Files and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/"
         }
     ],
     "CVE-2026-138046": [
         {
             "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
             "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/"
+        },
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security, Expose Sensitive Files and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/"
         }
     ],
     "CVE-2026-137599": [
@@ -386,18 +414,31 @@
             "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
             "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/",
             "listOnly": true
+        },
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security, Expose Sensitive Files and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/"
         }
     ],
     "CVE-2026-136450": [
         {
             "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
             "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/"
+        },
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security, Expose Sensitive Files and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/"
         }
     ],
     "CVE-2026-137918": [
         {
             "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
             "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/",
+            "listOnly": true
+        },
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security, Expose Sensitive Files and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
             "listOnly": true
         }
     ],
@@ -406,6 +447,10 @@
             "title": "Critical Apache Tomcat Flaw Allows Authentication Bypass Through Malicious WebDAV Requests",
             "link": "https://cyberpress.org/critical-apache-tomcat-flaw-2/",
             "listOnly": true
+        },
+        {
+            "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security, Expose Sensitive Files and Crash Servers",
+            "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/"
         }
     ],
     "CVE-2026-136989": [
@@ -437,6 +482,22 @@
         {
             "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
             "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+        },
+        {
+            "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+        }
+    ],
+    "CVE-2025-42884": [
+        {
+            "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+        }
+    ],
+    "CVE-2026-127508": [
+        {
+            "title": "Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database",
+            "link": "https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution"
         }
     ]
 }
