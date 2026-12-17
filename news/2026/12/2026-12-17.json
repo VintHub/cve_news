@@ -864,5 +864,11 @@
             "title": "CISA KEV Addition: CVE-2026-133146",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133146"
         }
+    ],
+    "CVE-2026-149929": [
+        {
+            "title": "CVE-2026-149929 \u2013 Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/"
+        }
     ]
 }

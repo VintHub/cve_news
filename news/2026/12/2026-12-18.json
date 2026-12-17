@@ -34,5 +34,11 @@
             "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
             "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
         }
+    ],
+    "CVE-2026-143945": [
+        {
+            "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+        }
     ]
 }
