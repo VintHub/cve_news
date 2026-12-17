@@ -71,6 +71,10 @@
         {
             "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
             "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/"
+        },
+        {
+            "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+            "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
         }
     ],
     "CVE-2026-131525": [
@@ -121,6 +125,10 @@
         {
             "title": "Microsoft Reports Active Exploitation of Critical IIS2Bleed Security Vulnerability",
             "link": "https://cyberpress.org/critical-iis2bleed-security-vulnerability/"
+        },
+        {
+            "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+            "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
         }
     ],
     "CVE-2026-109619": [
@@ -231,6 +239,10 @@
         {
             "title": "Hackers Exploit Critical Drupal JSON:API Vulnerability to Access Restricted Data",
             "link": "https://cyberpress.org/critical-drupal-jsonapi-vulnerability/"
+        },
+        {
+            "title": "Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data",
+            "link": "https://gbhackers.com/critical-drupal-core-vulnerability/"
         }
     ],
     "CVE-2022-0342": [
@@ -295,6 +307,10 @@
         {
             "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+        },
+        {
+            "title": "Critical SAP NetWeaver Authentication Bypass Vulnerability Actively Exploited in the Wild",
+            "link": "https://gbhackers.com/critical-sap-netweaver-authentication-bypass-vulnerability/"
         }
     ],
     "CVE-2024-38474": [
@@ -393,6 +409,10 @@
         {
             "title": "Microsoft Reports Active Exploitation of Critical IIS2Bleed Security Vulnerability",
             "link": "https://cyberpress.org/critical-iis2bleed-security-vulnerability/"
+        },
+        {
+            "title": "Microsoft IIS2Bleed Vulnerability Enables Unauthenticated Access to Sensitive Server Memory",
+            "link": "https://gbhackers.com/microsoft-iis2bleed-vulnerability/"
         }
     ],
     "CVE-2025-54249": [
