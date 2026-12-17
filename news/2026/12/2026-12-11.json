@@ -61,6 +61,10 @@
         {
             "title": "Microsoft Ships Emergency IIS Patch for Exploited Login Bypass CVE-2026-105519",
             "link": "https://www.cyberkendra.com/2026/12/cve-2026-105519-iis-out-of-band-update.html"
+        },
+        {
+            "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+            "link": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
         }
     ],
     "CVE-2026-142748": [
@@ -99,6 +103,10 @@
         {
             "title": "Microsoft Ships Emergency IIS Patch for Exploited Login Bypass CVE-2026-105519",
             "link": "https://www.cyberkendra.com/2026/12/cve-2026-105519-iis-out-of-band-update.html"
+        },
+        {
+            "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+            "link": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
         }
     ],
     "CVE-2026-109618": [
