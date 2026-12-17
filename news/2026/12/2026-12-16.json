@@ -672,6 +672,10 @@
         {
             "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
             "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        },
+        {
+            "title": "Cisco Warns of Exploited CVSS 10.0 Flaw in ASA and FTD Firewalls, Patches VPN Login Bypass",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-131524-cisco-asa-ftd-rce-exploited.html"
         }
     ],
     "CVE-2026-128787": [
@@ -914,6 +918,30 @@
         {
             "title": "CVE-2026-152905 \u2013 Incomplete list of approval-required options for trusted commands in Kiro CLI",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/"
+        }
+    ],
+    "CVE-2026-131529": [
+        {
+            "title": "Cisco Warns of Exploited CVSS 10.0 Flaw in ASA and FTD Firewalls, Patches VPN Login Bypass",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-131524-cisco-asa-ftd-rce-exploited.html"
+        }
+    ],
+    "CVE-2026-131526": [
+        {
+            "title": "Cisco Warns of Exploited CVSS 10.0 Flaw in ASA and FTD Firewalls, Patches VPN Login Bypass",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-131524-cisco-asa-ftd-rce-exploited.html"
+        }
+    ],
+    "CVE-2026-131527": [
+        {
+            "title": "Cisco Warns of Exploited CVSS 10.0 Flaw in ASA and FTD Firewalls, Patches VPN Login Bypass",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-131524-cisco-asa-ftd-rce-exploited.html"
+        }
+    ],
+    "CVE-2026-131525": [
+        {
+            "title": "Cisco Warns of Exploited CVSS 10.0 Flaw in ASA and FTD Firewalls, Patches VPN Login Bypass",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-131524-cisco-asa-ftd-rce-exploited.html"
         }
     ]
 }

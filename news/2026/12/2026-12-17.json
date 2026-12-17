@@ -146,5 +146,23 @@
             "title": "Hackers Exploit Critical Cisco Firewall Zero-Day for Unauthenticated Root Access",
             "link": "https://cyberpress.org/critical-cisco-firewall-zero-day/"
         }
+    ],
+    "CVE-2026-154271": [
+        {
+            "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+            "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+        }
+    ],
+    "CVE-2026-154272": [
+        {
+            "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+            "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+        }
+    ],
+    "CVE-2026-154269": [
+        {
+            "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+            "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+        }
     ]
 }
