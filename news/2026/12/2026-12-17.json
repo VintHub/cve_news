@@ -52,5 +52,11 @@
             "title": "CVE-2026-149930 \u2013 Command injection through alias arguments in AWS CLI on Windows",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/"
         }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
+            "link": "https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix"
+        }
     ]
 }
