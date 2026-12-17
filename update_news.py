@@ -3,8 +3,8 @@ import re
 import json
 import requests
 import feedparser
-from datetime import datetime
-from dateutil import parser
+from datetime import datetime, timezone
+from dateutil import parser, tz
 from io import BytesIO
 from urllib3.util import Retry
 from requests.adapters import HTTPAdapter
@@ -359,9 +359,13 @@ def process_rss_feeds():
             try:
                 pub_date_raw = entry.get('published') or entry.get('pubDate')
                 dt = parser.parse(pub_date_raw)
-                date_str = dt.strftime('%Y-%m-%d')
-            except:
-                date_str = datetime.now().strftime('%Y-%m-%d')
+                if dt.tzinfo is None:
+                    # Assume UTC if the feed omits timezone info (or replace with tz.gettz("America/New_York"), etc.)
+                    dt = dt.replace(tzinfo=timezone.utc)
+                dt_gmt = dt.astimezone(timezone.utc)
+                date_str = dt_gmt.strftime('%Y-%m-%d')
+            except (TypeError, ValueError, OverflowError):
+                date_str = datetime.now(timezone.utc).strftime('%Y-%m-%d')
 
             # The feed only contains a teaser: pull the real article so CVEs later in the body aren't missed
             if any(d in link for d in FULL_ARTICLE_DOMAINS):
