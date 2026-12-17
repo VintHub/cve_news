@@ -75,6 +75,10 @@
         {
             "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
             "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
+        },
+        {
+            "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+            "link": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
         }
     ],
     "CVE-2026-131525": [
@@ -197,6 +201,10 @@
         {
             "title": "Hackers Exploit Barracuda Email Security 0-Day to Take Over Devices and Erase Logs",
             "link": "https://cybersecuritynews.com/barracuda-email-security-0-day/"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-151754",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-151754"
         }
     ],
     "CVE-2026-111560": [
@@ -263,6 +271,10 @@
         {
             "title": "Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data",
             "link": "https://gbhackers.com/critical-drupal-core-vulnerability/"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-154269",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269"
         }
     ],
     "CVE-2022-0342": [
@@ -831,6 +843,12 @@
         {
             "title": "Siemens debsbom",
             "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
+        }
+    ],
+    "CVE-2026-144285": [
+        {
+            "title": "Netis Systems MW5360",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
         }
     ]
 }
