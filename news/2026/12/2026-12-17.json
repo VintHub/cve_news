@@ -63,6 +63,14 @@
         {
             "title": "Hackers Exploit Critical Cisco Firewall Zero-Day for Unauthenticated Root Access",
             "link": "https://cyberpress.org/critical-cisco-firewall-zero-day/"
+        },
+        {
+            "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+            "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/"
         }
     ],
     "CVE-2026-131525": [
@@ -97,6 +105,18 @@
         {
             "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
             "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+        },
+        {
+            "title": "Microsoft Admits that the Windows 11 Emergency Security Update KB5143579 Fails to Install on Some PCs",
+            "link": "https://cybersecuritynews.com/windows-11-emergency-security-update-fails/"
+        },
+        {
+            "title": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw",
+            "link": "https://cybersecuritynews.com/us-justice-department-alert-system-breach/"
+        },
+        {
+            "title": "Hackers Breach US Justice Department Alert System in AI-Powered IIS Attack",
+            "link": "https://cyberpress.org/hackers-breach-us-justice-department/"
         }
     ],
     "CVE-2026-109619": [
@@ -115,6 +135,14 @@
         {
             "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/"
+        },
+        {
+            "title": "Hackers Exploit FortiWeb Vulnerability to Create Backdoor Admin Accounts and Steal Credentials",
+            "link": "https://cyberpress.org/fortiweb-vulnerability/"
         }
     ],
     "CVE-2026-151754": [
@@ -129,18 +157,30 @@
         {
             "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+        },
+        {
+            "title": "Hackers Exploit Barracuda Email Security 0-Day to Take Over Devices and Erase Logs",
+            "link": "https://cybersecuritynews.com/barracuda-email-security-0-day/"
         }
     ],
     "CVE-2026-111560": [
         {
             "title": "Hackers Exploit Critical Barracuda ESG Flaw to Gain Root Access Without Login",
             "link": "https://cyberpress.org/critical-barracuda-esg-flaw/"
+        },
+        {
+            "title": "Hackers Exploit Barracuda Email Security 0-Day to Take Over Devices and Erase Logs",
+            "link": "https://cybersecuritynews.com/barracuda-email-security-0-day/"
         }
     ],
     "CVE-2026-116606": [
         {
             "title": "Hackers Exploit Critical Barracuda ESG Flaw to Gain Root Access Without Login",
             "link": "https://cyberpress.org/critical-barracuda-esg-flaw/"
+        },
+        {
+            "title": "Hackers Exploit Barracuda Email Security 0-Day to Take Over Devices and Erase Logs",
+            "link": "https://cybersecuritynews.com/barracuda-email-security-0-day/"
         }
     ],
     "CVE-2026-41940": [
@@ -181,18 +221,33 @@
         {
             "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
         }
     ],
     "CVE-2022-32793": [
         {
             "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
         }
     ],
     "CVE-2022-26771": [
         {
             "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
         }
     ],
     "CVE-2026-115560": [
@@ -211,6 +266,154 @@
         {
             "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
             "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit Critical SAP NetWeaver Flaw to Impersonate Admins Without Login",
+            "link": "https://cyberpress.org/critical-sap-netweaver-flaw/"
+        }
+    ],
+    "CVE-2024-38474": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2025-4123": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-41225": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2025-4576": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2025-4388": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-58072": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2024-37152": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2024-3157": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2025-46337": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-86934": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2024-25608": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2025-29927": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/"
+        }
+    ],
+    "CVE-2025-54249": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-58073": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2023-45648": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
+            "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "Microsoft Admits that the Windows 11 Emergency Security Update KB5143579 Fails to Install on Some PCs",
+            "link": "https://cybersecuritynews.com/windows-11-emergency-security-update-fails/"
+        },
+        {
+            "title": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw",
+            "link": "https://cybersecuritynews.com/us-justice-department-alert-system-breach/"
+        }
+    ],
+    "CVE-2025-42884": [
+        {
+            "title": "Hackers Exploit Critical SAP NetWeaver Flaw to Impersonate Admins Without Login",
+            "link": "https://cyberpress.org/critical-sap-netweaver-flaw/"
+        }
+    ],
+    "CVE-2025-31324": [
+        {
+            "title": "Hackers Exploit Critical SAP NetWeaver Flaw to Impersonate Admins Without Login",
+            "link": "https://cyberpress.org/critical-sap-netweaver-flaw/"
+        }
+    ],
+    "CVE-2026-151084": [
+        {
+            "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+            "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
         }
     ]
 }
