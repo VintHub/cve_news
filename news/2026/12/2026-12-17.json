@@ -117,6 +117,10 @@
         {
             "title": "Hackers Breach US Justice Department Alert System in AI-Powered IIS Attack",
             "link": "https://cyberpress.org/hackers-breach-us-justice-department/"
+        },
+        {
+            "title": "Microsoft Reports Active Exploitation of Critical IIS2Bleed Security Vulnerability",
+            "link": "https://cyberpress.org/critical-iis2bleed-security-vulnerability/"
         }
     ],
     "CVE-2026-109619": [
@@ -143,6 +147,10 @@
         {
             "title": "Hackers Exploit FortiWeb Vulnerability to Create Backdoor Admin Accounts and Steal Credentials",
             "link": "https://cyberpress.org/fortiweb-vulnerability/"
+        },
+        {
+            "title": "Hackers Exploit Critical Fortinet FortiWeb Flaw to Steal Passwords and Access Internal Networks",
+            "link": "https://cybersecuritynews.com/hackers-exploit-fortinet-fortiweb-flaw/"
         }
     ],
     "CVE-2026-151754": [
@@ -191,6 +199,10 @@
         {
             "title": "Hackers Weaponize GitHub Actions to Breach cPanel Servers and Steal Nearly 200,000 Credentials.",
             "link": "https://gbhackers.com/cpanel-server-exploitation/"
+        },
+        {
+            "title": "Hackers Hijack GitHub Accounts to Exploit 1,167 cPanel Servers and Steal 195,501 Credentials",
+            "link": "https://cybersecuritynews.com/github-accounts-2/"
         }
     ],
     "CVE-2025-20333": [
@@ -215,6 +227,10 @@
         {
             "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
             "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+        },
+        {
+            "title": "Hackers Exploit Critical Drupal JSON:API Vulnerability to Access Restricted Data",
+            "link": "https://cyberpress.org/critical-drupal-jsonapi-vulnerability/"
         }
     ],
     "CVE-2022-0342": [
@@ -275,6 +291,10 @@
         {
             "title": "Hackers Exploit Critical SAP NetWeaver Flaw to Impersonate Admins Without Login",
             "link": "https://cyberpress.org/critical-sap-netweaver-flaw/"
+        },
+        {
+            "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
         }
     ],
     "CVE-2024-38474": [
@@ -365,6 +385,14 @@
         {
             "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
             "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/"
+        },
+        {
+            "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+            "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+        },
+        {
+            "title": "Microsoft Reports Active Exploitation of Critical IIS2Bleed Security Vulnerability",
+            "link": "https://cyberpress.org/critical-iis2bleed-security-vulnerability/"
         }
     ],
     "CVE-2025-54249": [
@@ -414,6 +442,24 @@
         {
             "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
             "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+        }
+    ],
+    "CVE-2026-43499": [
+        {
+            "title": "GhostBroker Malware Uses 133 Exploit to Hijack Your Android Devices and Take Complete Control",
+            "link": "https://cybersecuritynews.com/ghostbroker-malware/"
+        }
+    ],
+    "CVE-2026-43284": [
+        {
+            "title": "GhostBroker Malware Uses 133 Exploit to Hijack Your Android Devices and Take Complete Control",
+            "link": "https://cybersecuritynews.com/ghostbroker-malware/"
+        }
+    ],
+    "CVE-2026-9082": [
+        {
+            "title": "Hackers Exploit Critical Drupal JSON:API Vulnerability to Access Restricted Data",
+            "link": "https://cyberpress.org/critical-drupal-jsonapi-vulnerability/"
         }
     ]
 }
