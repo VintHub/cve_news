@@ -159,6 +159,10 @@
         {
             "title": "Hackers Exploit Critical Fortinet FortiWeb Flaw to Steal Passwords and Access Internal Networks",
             "link": "https://cybersecuritynews.com/hackers-exploit-fortinet-fortiweb-flaw/"
+        },
+        {
+            "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+            "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
         }
     ],
     "CVE-2026-151754": [
