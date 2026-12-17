@@ -125,6 +125,10 @@
         {
             "title": "Hackers Exploit Critical Barracuda ESG Flaw to Gain Root Access Without Login",
             "link": "https://cyberpress.org/critical-barracuda-esg-flaw/"
+        },
+        {
+            "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
         }
     ],
     "CVE-2026-111560": [
@@ -189,6 +193,24 @@
         {
             "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
+        }
+    ],
+    "CVE-2026-115560": [
+        {
+            "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+            "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+        }
+    ],
+    "CVE-2026-129289": [
+        {
+            "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+            "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+        }
+    ],
+    "CVE-2026-120017": [
+        {
+            "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+            "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
         }
     ]
 }
