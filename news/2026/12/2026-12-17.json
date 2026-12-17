@@ -93,6 +93,10 @@
         {
             "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
             "link": "https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix"
+        },
+        {
+            "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+            "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
         }
     ],
     "CVE-2026-109619": [
@@ -139,6 +143,10 @@
         {
             "title": "Shellpanel Hackers Abuse GitHub Actions to Exploit cPanel Servers and Harvest 195,501 Credentials",
             "link": "https://cyberpress.org/shellpanel-harvests-195501-credentials/"
+        },
+        {
+            "title": "Hackers Weaponize GitHub Actions to Breach cPanel Servers and Steal Nearly 200,000 Credentials.",
+            "link": "https://gbhackers.com/cpanel-server-exploitation/"
         }
     ],
     "CVE-2025-20333": [
@@ -163,6 +171,24 @@
         {
             "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
             "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+        }
+    ],
+    "CVE-2022-0342": [
+        {
+            "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
+        }
+    ],
+    "CVE-2022-32793": [
+        {
+            "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
+        }
+    ],
+    "CVE-2022-26771": [
+        {
+            "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ]
 }
