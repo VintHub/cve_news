@@ -776,5 +776,29 @@
             "title": "Advance Care IP Nurse Call System",
             "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
         }
+    ],
+    "CVE-2026-142119": [
+        {
+            "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        }
+    ],
+    "CVE-2026-123903": [
+        {
+            "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        }
+    ],
+    "CVE-2026-121879": [
+        {
+            "title": "Siemens SICAM FCM Configurator",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
+        }
+    ],
+    "CVE-2026-114938": [
+        {
+            "title": "Siemens Private Mendix Platform",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
+        }
     ]
 }
