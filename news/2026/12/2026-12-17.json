@@ -3,12 +3,20 @@
         {
             "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
             "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+        },
+        {
+            "title": "Linux Dirty Wrap Flaw Lets Local Users Gain Root Access Across Six Major Distros",
+            "link": "https://cyberpress.org/linux-dirty-wrap-flaw/"
         }
     ],
     "CVE-2026-145930": [
         {
             "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
             "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+        },
+        {
+            "title": "Linux Dirty Wrap Flaw Lets Local Users Gain Root Access Across Six Major Distros",
+            "link": "https://cyberpress.org/linux-dirty-wrap-flaw/"
         }
     ],
     "CVE-2026-131527": [
@@ -57,6 +65,18 @@
         {
             "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
             "link": "https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix"
+        }
+    ],
+    "CVE-2026-109619": [
+        {
+            "title": "PHP Releases Critical Security Updates to Fix High-Severity Vulnerabilities Across Supported Versions",
+            "link": "https://cyberpress.org/php-releases-critical-security-updates/"
+        }
+    ],
+    "CVE-2026-109618": [
+        {
+            "title": "PHP Releases Critical Security Updates to Fix High-Severity Vulnerabilities Across Supported Versions",
+            "link": "https://cyberpress.org/php-releases-critical-security-updates/"
         }
     ]
 }
