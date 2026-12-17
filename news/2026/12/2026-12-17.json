@@ -135,12 +135,20 @@
         {
             "title": "PHP Releases Critical Security Updates to Fix High-Severity Vulnerabilities Across Supported Versions",
             "link": "https://cyberpress.org/php-releases-critical-security-updates/"
+        },
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
         }
     ],
     "CVE-2026-109618": [
         {
             "title": "PHP Releases Critical Security Updates to Fix High-Severity Vulnerabilities Across Supported Versions",
             "link": "https://cyberpress.org/php-releases-critical-security-updates/"
+        },
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
         }
     ],
     "CVE-2026-142383": [
@@ -315,6 +323,10 @@
         {
             "title": "Critical SAP NetWeaver Authentication Bypass Vulnerability Actively Exploited in the Wild",
             "link": "https://gbhackers.com/critical-sap-netweaver-authentication-bypass-vulnerability/"
+        },
+        {
+            "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
+            "link": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html"
         }
     ],
     "CVE-2024-38474": [
@@ -484,6 +496,183 @@
         {
             "title": "Hackers Exploit Critical Drupal JSON:API Vulnerability to Access Restricted Data",
             "link": "https://cyberpress.org/critical-drupal-jsonapi-vulnerability/"
+        }
+    ],
+    "CVE-2008-2051": [
+        {
+            "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+            "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        }
+    ],
+    "CVE-2024-8928": [
+        {
+            "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+            "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        },
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        }
+    ],
+    "CVE-2026-151070": [
+        {
+            "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+            "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        },
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        }
+    ],
+    "CVE-2026-128988": [
+        {
+            "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+            "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        },
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        }
+    ],
+    "CVE-2026-151113": [
+        {
+            "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+            "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        },
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        }
+    ],
+    "CVE-2026-150691": [
+        {
+            "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+            "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        },
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        }
+    ],
+    "CVE-2026-150739": [
+        {
+            "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+            "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        },
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        }
+    ],
+    "CVE-2026-150630": [
+        {
+            "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+            "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        },
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        }
+    ],
+    "CVE-2026-150185": [
+        {
+            "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+            "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        },
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        }
+    ],
+    "CVE-2026-51936": [
+        {
+            "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+            "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+        }
+    ],
+    "CVE-2026-151055": [
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-151112": [
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150728": [
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150387": [
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-151056": [
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-126714": [
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        }
+    ],
+    "CVE-2026-150690": [
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-151083": [
+        {
+            "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+            "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-81572": [
+        {
+            "title": "Siemens WIBU CodeMeter Runtime",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+        }
+    ],
+    "CVE-2026-81575": [
+        {
+            "title": "Siemens WIBU CodeMeter Runtime",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+        }
+    ],
+    "CVE-2026-81573": [
+        {
+            "title": "Siemens WIBU CodeMeter Runtime",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+        }
+    ],
+    "CVE-2026-81574": [
+        {
+            "title": "Siemens WIBU CodeMeter Runtime",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+        }
+    ],
+    "CVE-2026-81576": [
+        {
+            "title": "Siemens WIBU CodeMeter Runtime",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
         }
     ]
 }
