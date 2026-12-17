@@ -129,6 +129,10 @@
         {
             "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
             "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        },
+        {
+            "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
+            "link": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat"
         }
     ],
     "CVE-2026-109619": [
@@ -171,6 +175,10 @@
         {
             "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
             "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+        },
+        {
+            "title": "Critical Fortinet authentication bypass flaw under attack",
+            "link": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
         }
     ],
     "CVE-2026-151754": [
@@ -799,6 +807,30 @@
         {
             "title": "Siemens Private Mendix Platform",
             "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
+        }
+    ],
+    "CVE-2026-140097": [
+        {
+            "title": "Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials",
+            "link": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce"
+        }
+    ],
+    "CVE-2026-44031": [
+        {
+            "title": "OFFIS DCMTK",
+            "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+        }
+    ],
+    "CVE-2026-125131": [
+        {
+            "title": "OFFIS DCMTK",
+            "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+        }
+    ],
+    "CVE-2026-137897": [
+        {
+            "title": "Siemens debsbom",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
         }
     ]
 }
