@@ -327,6 +327,10 @@
         {
             "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
             "link": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html"
+        },
+        {
+            "title": "Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords",
+            "link": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/"
         }
     ],
     "CVE-2024-38474": [
@@ -512,6 +516,11 @@
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/",
+            "listOnly": true
         }
     ],
     "CVE-2026-151070": [
@@ -522,6 +531,10 @@
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/"
         }
     ],
     "CVE-2026-128988": [
@@ -532,6 +545,10 @@
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/"
         }
     ],
     "CVE-2026-151113": [
@@ -542,6 +559,10 @@
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/"
         }
     ],
     "CVE-2026-150691": [
@@ -552,6 +573,10 @@
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/"
         }
     ],
     "CVE-2026-150739": [
@@ -562,6 +587,11 @@
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/",
+            "listOnly": true
         }
     ],
     "CVE-2026-150630": [
@@ -572,6 +602,10 @@
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/"
         }
     ],
     "CVE-2026-150185": [
@@ -582,18 +616,32 @@
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html"
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/",
+            "listOnly": true
         }
     ],
     "CVE-2026-51936": [
         {
             "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
             "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+        },
+        {
+            "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users",
+            "link": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/"
         }
     ],
     "CVE-2026-151055": [
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/",
             "listOnly": true
         }
     ],
@@ -602,12 +650,22 @@
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
             "listOnly": true
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/",
+            "listOnly": true
         }
     ],
     "CVE-2026-150728": [
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/",
             "listOnly": true
         }
     ],
@@ -616,12 +674,22 @@
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
             "listOnly": true
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/",
+            "listOnly": true
         }
     ],
     "CVE-2026-151056": [
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/",
             "listOnly": true
         }
     ],
@@ -636,12 +704,22 @@
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
             "listOnly": true
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/",
+            "listOnly": true
         }
     ],
     "CVE-2026-151083": [
         {
             "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
             "link": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+            "listOnly": true
+        },
+        {
+            "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+            "link": "https://cybersecuritynews.com/php-releases-security-update/",
             "listOnly": true
         }
     ],
@@ -673,6 +751,30 @@
         {
             "title": "Siemens WIBU CodeMeter Runtime",
             "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+        }
+    ],
+    "CVE-2024-24565": [
+        {
+            "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+            "link": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/"
+        }
+    ],
+    "CVE-2024-40641": [
+        {
+            "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+            "link": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/"
+        }
+    ],
+    "CVE-2025-29891": [
+        {
+            "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+            "link": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/"
+        }
+    ],
+    "CVE-2026-146700": [
+        {
+            "title": "Advance Care IP Nurse Call System",
+            "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
         }
     ]
 }
