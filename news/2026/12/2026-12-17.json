@@ -7,6 +7,10 @@
         {
             "title": "Linux Dirty Wrap Flaw Lets Local Users Gain Root Access Across Six Major Distros",
             "link": "https://cyberpress.org/linux-dirty-wrap-flaw/"
+        },
+        {
+            "title": "8-Year-Old Dirty Wrap Linux Kernel Flaw Let Users Gain Root Access in Seconds",
+            "link": "https://cybersecuritynews.com/dirty-wrap-linux-kernel-flaw/"
         }
     ],
     "CVE-2026-145930": [
@@ -17,6 +21,14 @@
         {
             "title": "Linux Dirty Wrap Flaw Lets Local Users Gain Root Access Across Six Major Distros",
             "link": "https://cyberpress.org/linux-dirty-wrap-flaw/"
+        },
+        {
+            "title": "8-Year-Old Dirty Wrap Linux Kernel Flaw Let Users Gain Root Access in Seconds",
+            "link": "https://cybersecuritynews.com/dirty-wrap-linux-kernel-flaw/"
+        },
+        {
+            "title": "Linux Dirty Wrap Vulnerability (CVE-2026-145930) Allows Local Users to Gain Root Access",
+            "link": "https://gbhackers.com/linux-dirty-wrap-vulnerability-cve-2026-145930/"
         }
     ],
     "CVE-2026-131527": [
@@ -35,6 +47,22 @@
         {
             "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
             "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        },
+        {
+            "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+        },
+        {
+            "title": "Cisco Confirms Hackers Actively Exploiting ASA and FTD 0-Day Flaw to Gain Root Access",
+            "link": "https://cybersecuritynews.com/cisco-asa-and-ftd-0-day-flaw/"
+        },
+        {
+            "title": "Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access",
+            "link": "https://gbhackers.com/hackers-exploit-critical-cisco-firewall-vpn-vulnerability/"
+        },
+        {
+            "title": "Hackers Exploit Critical Cisco Firewall Zero-Day for Unauthenticated Root Access",
+            "link": "https://cyberpress.org/critical-cisco-firewall-zero-day/"
         }
     ],
     "CVE-2026-131525": [
@@ -77,6 +105,46 @@
         {
             "title": "PHP Releases Critical Security Updates to Fix High-Severity Vulnerabilities Across Supported Versions",
             "link": "https://cyberpress.org/php-releases-critical-security-updates/"
+        }
+    ],
+    "CVE-2026-142383": [
+        {
+            "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+        }
+    ],
+    "CVE-2026-151754": [
+        {
+            "title": "Barracuda Email Security Gateway Vulnerability CVE-2026-151754 Under Active Exploitation",
+            "link": "https://gbhackers.com/barracuda-email-security-gateway-vulnerability/"
+        },
+        {
+            "title": "Hackers Exploit Critical Barracuda ESG Flaw to Gain Root Access Without Login",
+            "link": "https://cyberpress.org/critical-barracuda-esg-flaw/"
+        }
+    ],
+    "CVE-2026-111560": [
+        {
+            "title": "Hackers Exploit Critical Barracuda ESG Flaw to Gain Root Access Without Login",
+            "link": "https://cyberpress.org/critical-barracuda-esg-flaw/"
+        }
+    ],
+    "CVE-2026-116606": [
+        {
+            "title": "Hackers Exploit Critical Barracuda ESG Flaw to Gain Root Access Without Login",
+            "link": "https://cyberpress.org/critical-barracuda-esg-flaw/"
+        }
+    ],
+    "CVE-2026-41940": [
+        {
+            "title": "Shellpanel Hackers Abuse GitHub Actions to Exploit cPanel Servers and Harvest 195,501 Credentials",
+            "link": "https://cyberpress.org/shellpanel-harvests-195501-credentials/"
+        }
+    ],
+    "CVE-2025-20333": [
+        {
+            "title": "Hackers Exploit Critical Cisco Firewall Zero-Day for Unauthenticated Root Access",
+            "link": "https://cyberpress.org/critical-cisco-firewall-zero-day/"
         }
     ]
 }
