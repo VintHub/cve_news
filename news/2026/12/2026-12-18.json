@@ -1065,5 +1065,23 @@
             "title": "DPS Telecom NetGuardian832-G5",
             "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
         }
+    ],
+    "CVE-2017-10271": [
+        {
+            "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+            "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+        }
+    ],
+    "CVE-2026-152905": [
+        {
+            "title": "CVE-2026-152905 \u2013 Incomplete list of approval-required options for trusted commands in Kiro CLI",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/"
+        }
+    ],
+    "CVE-2026-144285": [
+        {
+            "title": "Netis Systems MW5360",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+        }
     ]
 }
