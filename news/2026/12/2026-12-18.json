@@ -99,6 +99,10 @@
         {
             "title": "Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters",
             "link": "https://cybersecuritynews.com/vmware-kubernetes-flaw/"
+        },
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
         }
     ],
     "CVE-2026-123890": [
@@ -165,36 +169,61 @@
         {
             "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
             "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        },
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
+            "listOnly": true
         }
     ],
     "CVE-2026-149565": [
         {
             "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
             "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        },
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
         }
     ],
     "CVE-2026-149558": [
         {
             "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
             "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        },
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
         }
     ],
     "CVE-2026-149557": [
         {
             "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
             "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        },
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
         }
     ],
     "CVE-2026-149568": [
         {
             "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
             "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        },
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
         }
     ],
     "CVE-2026-149556": [
         {
             "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
             "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        },
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
         }
     ],
     "CVE-2026-150691": [
@@ -205,6 +234,10 @@
         {
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/"
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-150630": [
@@ -215,6 +248,10 @@
         {
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/"
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-87887": [
@@ -246,6 +283,10 @@
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/",
             "listOnly": true
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-151083": [
@@ -253,6 +294,10 @@
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/",
             "listOnly": true
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-150387": [
@@ -260,6 +305,10 @@
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/",
             "listOnly": true
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-150185": [
@@ -267,12 +316,20 @@
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/",
             "listOnly": true
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-151070": [
         {
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/"
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-150739": [
@@ -280,6 +337,10 @@
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/",
             "listOnly": true
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-151056": [
@@ -287,18 +348,30 @@
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/",
             "listOnly": true
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-151113": [
         {
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/"
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-128988": [
         {
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/"
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-109619": [
@@ -312,6 +385,10 @@
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/",
             "listOnly": true
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-109618": [
@@ -325,6 +402,10 @@
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/",
             "listOnly": true
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2024-8928": [
@@ -332,6 +413,10 @@
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/",
             "listOnly": true
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-151055": [
@@ -339,12 +424,67 @@
             "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
             "link": "https://cyberpress.org/php-releases-security-updates/",
             "listOnly": true
+        },
+        {
+            "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+            "link": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         }
     ],
     "CVE-2026-142383": [
         {
             "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
             "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+        },
+        {
+            "title": "FortiWeb bug that makes anyone a firewall admin is under attack",
+            "link": "https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html"
+        }
+    ],
+    "CVE-2026-149560": [
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-149563": [
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-149561": [
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-149562": [
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-149566": [
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
+        }
+    ],
+    "CVE-2026-149567": [
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
+        }
+    ],
+    "CVE-2026-149564": [
+        {
+            "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+            "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
+            "listOnly": true
         }
     ]
 }
