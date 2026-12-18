@@ -184,5 +184,17 @@
             "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
             "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
         }
+    ],
+    "CVE-2026-150691": [
+        {
+            "title": "PHP Security Update Addresses Critical Remote Code Execution and SQL Injection Flaws",
+            "link": "https://gbhackers.com/php-security-update/"
+        }
+    ],
+    "CVE-2026-150630": [
+        {
+            "title": "PHP Security Update Addresses Critical Remote Code Execution and SQL Injection Flaws",
+            "link": "https://gbhackers.com/php-security-update/"
+        }
     ]
 }
