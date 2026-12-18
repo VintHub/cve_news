@@ -406,6 +406,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-152079",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079"
+        },
+        {
+            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-152070": [
@@ -420,6 +424,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-152070",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152070"
+        },
+        {
+            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-150728": [
@@ -1196,6 +1204,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-146888",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146888"
+        },
+        {
+            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-155111": [
@@ -1216,6 +1228,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-146859",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859"
+        },
+        {
+            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-155117": [
@@ -1248,6 +1264,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-146868",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146868"
+        },
+        {
+            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-155121": [
@@ -1286,6 +1306,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-146879",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879"
+        },
+        {
+            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-155120": [
@@ -1302,6 +1326,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-146857",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146857"
+        },
+        {
+            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-155116": [
