@@ -348,6 +348,10 @@
         {
             "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
             "link": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html"
+        },
+        {
+            "title": "Critical VMware vulnerabilities allow code execution on the host",
+            "link": "https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html"
         }
     ],
     "CVE-2026-150691": [
@@ -398,6 +402,10 @@
         {
             "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
             "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-152079",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079"
         }
     ],
     "CVE-2026-152070": [
@@ -408,6 +416,10 @@
         {
             "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
             "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-152070",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152070"
         }
     ],
     "CVE-2026-150728": [
@@ -1180,24 +1192,40 @@
         {
             "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-146888",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146888"
         }
     ],
     "CVE-2026-155111": [
         {
             "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-155111",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155111"
         }
     ],
     "CVE-2026-146859": [
         {
             "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-146859",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859"
         }
     ],
     "CVE-2026-155117": [
         {
             "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-155117",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155117"
         }
     ],
     "CVE-2026-155104": [
@@ -1216,6 +1244,10 @@
         {
             "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-146868",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146868"
         }
     ],
     "CVE-2026-155121": [
@@ -1228,6 +1260,10 @@
         {
             "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-155112",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155112"
         }
     ],
     "CVE-2026-155114": [
@@ -1246,6 +1282,10 @@
         {
             "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-146879",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879"
         }
     ],
     "CVE-2026-155120": [
@@ -1258,6 +1298,10 @@
         {
             "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-146857",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146857"
         }
     ],
     "CVE-2026-155116": [
