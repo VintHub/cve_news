@@ -951,5 +951,107 @@
             "title": "Lantronix Inc. EDS5000",
             "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
         }
+    ],
+    "CVE-2026-147761": [
+        {
+            "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+        }
+    ],
+    "CVE-2026-134590": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-140439": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-146852": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-140438": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-144494": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-144495": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-146745": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-146742": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-147468": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-134911": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-147469": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-140328": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-149190": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-141678": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-134906": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+    ],
+    "CVE-2026-147462": [
+        {
+            "title": "DPS Telecom NetGuardian832-G5",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
     ]
 }
