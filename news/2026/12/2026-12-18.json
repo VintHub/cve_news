@@ -19,6 +19,10 @@
         {
             "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
             "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+        },
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
         }
     ],
     "CVE-2024-51567": [
@@ -203,6 +207,10 @@
         {
             "title": "Critical SonicWall Vulnerability Lets Attackers Gain Unauthorized Access to Appliances",
             "link": "https://gbhackers.com/critical-sonicwall-vulnerability/"
+        },
+        {
+            "title": "Hackers Could Exploit Critical SonicWall SMA 1000 Flaw to Gain Unauthorized Access",
+            "link": "https://cyberpress.org/critical-sonicwall-sma-1000-flaw/"
         }
     ],
     "CVE-2026-149559": [
@@ -334,12 +342,20 @@
         {
             "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+        },
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
         }
     ],
     "CVE-2026-152070": [
         {
             "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+        },
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
         }
     ],
     "CVE-2026-150728": [
@@ -749,6 +765,10 @@
         {
             "title": "Google Chrome Flaw Exposes Users to Remote Code Execution Through Crafted HTML Pages",
             "link": "https://cybersecuritynews.com/google-chrome-rce-vulnerability-2/"
+        },
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/"
         }
     ],
     "CVE-2026-120017": [
@@ -797,6 +817,139 @@
         {
             "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
             "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+        }
+    ],
+    "CVE-2026-152074": [
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-152072": [
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-152075": [
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-152078": [
+        {
+            "title": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+            "link": "https://cyberpress.org/acronis-cpanel-whm-backup-plugin-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-155251": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155257": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155243": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/"
+        }
+    ],
+    "CVE-2026-155249": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155247": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155252": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155253": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/"
+        }
+    ],
+    "CVE-2026-155244": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155255": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155254": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155256": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155250": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155246": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155248": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-155245": [
+        {
+            "title": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+            "link": "https://cyberpress.org/google-chrome-vulnerability/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-147700": [
+        {
+            "title": "Lantronix Inc. EDS5000",
+            "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
         }
     ]
 }
