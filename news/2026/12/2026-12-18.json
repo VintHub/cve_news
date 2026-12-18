@@ -40,5 +40,11 @@
             "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
             "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
         }
+    ],
+    "CVE-2026-131524": [
+        {
+            "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+            "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+        }
     ]
 }
