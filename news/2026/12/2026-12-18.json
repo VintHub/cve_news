@@ -85,6 +85,10 @@
         {
             "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
             "link": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
+        },
+        {
+            "title": "Cisco Confirms Maximum-Severity Firewall Flaw Has Been Under Attack Since November",
+            "link": "https://www.cysecurity.news/2026/12/cisco-confirms-maximum-severity.html"
         }
     ],
     "CVE-2026-154269": [
@@ -530,6 +534,10 @@
         {
             "title": "FortiWeb bug that makes anyone a firewall admin is under attack",
             "link": "https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html"
+        },
+        {
+            "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
         }
     ],
     "CVE-2026-149560": [
@@ -1082,6 +1090,42 @@
         {
             "title": "Netis Systems MW5360",
             "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+        }
+    ],
+    "CVE-2026-131529": [
+        {
+            "title": "Cisco Confirms Maximum-Severity Firewall Flaw Has Been Under Attack Since November",
+            "link": "https://www.cysecurity.news/2026/12/cisco-confirms-maximum-severity.html"
+        }
+    ],
+    "CVE-2026-131526": [
+        {
+            "title": "Cisco Confirms Maximum-Severity Firewall Flaw Has Been Under Attack Since November",
+            "link": "https://www.cysecurity.news/2026/12/cisco-confirms-maximum-severity.html"
+        }
+    ],
+    "CVE-2026-131525": [
+        {
+            "title": "Cisco Confirms Maximum-Severity Firewall Flaw Has Been Under Attack Since November",
+            "link": "https://www.cysecurity.news/2026/12/cisco-confirms-maximum-severity.html"
+        }
+    ],
+    "CVE-2026-131527": [
+        {
+            "title": "Cisco Confirms Maximum-Severity Firewall Flaw Has Been Under Attack Since November",
+            "link": "https://www.cysecurity.news/2026/12/cisco-confirms-maximum-severity.html"
+        }
+    ],
+    "CVE-2026-149929": [
+        {
+            "title": "CVE-2026-149929 \u2013 Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/"
+        }
+    ],
+    "CVE-2026-127507": [
+        {
+            "title": "Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)",
+            "link": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/"
         }
     ]
 }
