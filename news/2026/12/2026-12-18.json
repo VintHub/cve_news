@@ -79,6 +79,10 @@
         {
             "title": "Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login",
             "link": "https://cybersecuritynews.com/critical-drupal-flaw-expose/"
+        },
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
         }
     ],
     "CVE-2026-126533": [
@@ -137,6 +141,10 @@
         {
             "title": "ServiceNow Patches Critical AI Platform Vulnerability Allowing Unauthenticated Remote Code Execution",
             "link": "https://cyberpress.org/servicenow-ai-platform-vulnerability/"
+        },
+        {
+            "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+            "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/"
         }
     ],
     "CVE-2026-133518": [
@@ -147,6 +155,10 @@
         {
             "title": "ServiceNow Patches Critical AI Platform Vulnerability Allowing Unauthenticated Remote Code Execution",
             "link": "https://cyberpress.org/servicenow-ai-platform-vulnerability/"
+        },
+        {
+            "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+            "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/"
         }
     ],
     "CVE-2026-138442": [
@@ -157,12 +169,20 @@
         {
             "title": "ServiceNow Patches Critical AI Platform Vulnerability Allowing Unauthenticated Remote Code Execution",
             "link": "https://cyberpress.org/servicenow-ai-platform-vulnerability/"
+        },
+        {
+            "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+            "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/"
         }
     ],
     "CVE-2026-152654": [
         {
             "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
             "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+        },
+        {
+            "title": "Critical SonicWall Authentication Bypass\u00a0 Vulnerability Actively Exploited in Attacks",
+            "link": "https://cybersecuritynews.com/sonicwall-authentication-bypass-vulnerability-exploited/"
         }
     ],
     "CVE-2026-149559": [
@@ -174,6 +194,10 @@
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
             "listOnly": true
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149565": [
@@ -184,6 +208,10 @@
         {
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149558": [
@@ -194,6 +222,10 @@
         {
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149557": [
@@ -204,6 +236,10 @@
         {
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149568": [
@@ -214,6 +250,10 @@
         {
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149556": [
@@ -224,6 +264,10 @@
         {
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-150691": [
@@ -445,6 +489,10 @@
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
             "listOnly": true
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149563": [
@@ -452,6 +500,10 @@
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
             "listOnly": true
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149561": [
@@ -459,6 +511,10 @@
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
             "listOnly": true
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149562": [
@@ -466,18 +522,30 @@
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
             "listOnly": true
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149566": [
         {
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149567": [
         {
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
         }
     ],
     "CVE-2026-149564": [
@@ -485,6 +553,176 @@
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
             "listOnly": true
+        },
+        {
+            "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+            "link": "https://cyberpress.org/critical-vmware-flaws/"
+        }
+    ],
+    "CVE-2024-4671": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2024-25608": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2026-151754": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        },
+        {
+            "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+            "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+        }
+    ],
+    "CVE-2024-37152": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2026-41225": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2022-0342": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2026-80325": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2023-45648": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2022-26771": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2025-54249": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2022-32793": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2026-133146": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2025-29927": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2023-4762": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2025-4123": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2025-46337": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2024-38474": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2026-58072": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2025-4388": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2025-4576": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2026-86934": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2024-3157": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2024-5436": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2026-58073": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2026-80326": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2026-155242": [
+        {
+            "title": "Google Chrome Flaw Exposes Users to Remote Code Execution Through Crafted HTML Pages",
+            "link": "https://cybersecuritynews.com/google-chrome-rce-vulnerability-2/"
+        }
+    ],
+    "CVE-2026-120017": [
+        {
+            "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
+            "link": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html"
         }
     ]
 }
