@@ -692,6 +692,10 @@
         {
             "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users",
             "link": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/"
+        },
+        {
+            "title": "Candiru Built Zero-Click WeChat Exploit for Android, Then Left Its Console Exposed Online, Citizen Lab Says",
+            "link": "https://www.cyberkendra.com/2026/12/candiru-wechat-zero-click-exploit.html"
         }
     ],
     "CVE-2026-151055": [

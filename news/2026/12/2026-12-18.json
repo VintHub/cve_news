@@ -63,6 +63,10 @@
         {
             "title": "Critical Node.js Vulnerability Lets Attackers Run Arbitrary Code on Servers",
             "link": "https://gbhackers.com/critical-node-js-vulnerability/"
+        },
+        {
+            "title": "Critical Node.js 26 Flaw Leads to Code Execution on Next.js, Express and NestJS Apps",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-143945-nodejs-json-parse-flaw.html"
         }
     ],
     "CVE-2026-131524": [
@@ -139,12 +143,20 @@
         {
             "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
             "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+        },
+        {
+            "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
+            "link": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html"
         }
     ],
     "CVE-2026-123890": [
         {
             "title": "Critical Kubernetes SSRF Flaw Exposes VMware Cloud Foundation to Cluster-Wide Access",
             "link": "https://cyberpress.org/critical-kubernetes-ssrf-flaw/"
+        },
+        {
+            "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
+            "link": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html"
         }
     ],
     "CVE-2026-59310": [
@@ -163,6 +175,10 @@
         {
             "title": "Critical Node.js Vulnerability Allows Attackers to Execute Remote Code Without Authentication",
             "link": "https://cyberpress.org/critical-node-js-vulnerability/"
+        },
+        {
+            "title": "Critical Node.js 26 Flaw Leads to Code Execution on Next.js, Express and NestJS Apps",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-143945-nodejs-json-parse-flaw.html"
         }
     ],
     "CVE-2026-129922": [
@@ -256,6 +272,10 @@
         {
             "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
             "link": "https://cyberpress.org/critical-vmware-flaws/"
+        },
+        {
+            "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
+            "link": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html"
         }
     ],
     "CVE-2026-149558": [
@@ -270,6 +290,10 @@
         {
             "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
             "link": "https://cyberpress.org/critical-vmware-flaws/"
+        },
+        {
+            "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
+            "link": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html"
         }
     ],
     "CVE-2026-149557": [
@@ -284,6 +308,10 @@
         {
             "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
             "link": "https://cyberpress.org/critical-vmware-flaws/"
+        },
+        {
+            "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
+            "link": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html"
         }
     ],
     "CVE-2026-149568": [
@@ -298,6 +326,10 @@
         {
             "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
             "link": "https://cyberpress.org/critical-vmware-flaws/"
+        },
+        {
+            "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
+            "link": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html"
         }
     ],
     "CVE-2026-149556": [
@@ -312,6 +344,10 @@
         {
             "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
             "link": "https://cyberpress.org/critical-vmware-flaws/"
+        },
+        {
+            "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
+            "link": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html"
         }
     ],
     "CVE-2026-150691": [
@@ -592,6 +628,10 @@
         {
             "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
             "link": "https://cyberpress.org/critical-vmware-flaws/"
+        },
+        {
+            "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
+            "link": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html"
         }
     ],
     "CVE-2026-149567": [
@@ -602,6 +642,10 @@
         {
             "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
             "link": "https://cyberpress.org/critical-vmware-flaws/"
+        },
+        {
+            "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
+            "link": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html"
         }
     ],
     "CVE-2026-149564": [
@@ -1126,6 +1170,108 @@
         {
             "title": "Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)",
             "link": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/"
+        }
+    ],
+    "CVE-2026-146888": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-155111": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-146859": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-155117": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-155104": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-155119": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-146868": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-155121": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-155112": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-155114": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-155115": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-146879": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-155120": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-146857": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-155116": [
+        {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+    ],
+    "CVE-2026-145930": [
+        {
+            "title": "Linux \u2018Dirty Wrap\u2019 Exploit Roots Kernels Back to 2018, and RHEL, Ubuntu and SUSE Have No Fix Yet",
+            "link": "https://www.cyberkendra.com/2026/12/dirty-wrap-cve-2026-145930-linux-kernel-root.html"
+        }
+    ],
+    "CVE-2024-0646": [
+        {
+            "title": "Linux \u2018Dirty Wrap\u2019 Exploit Roots Kernels Back to 2018, and RHEL, Ubuntu and SUSE Have No Fix Yet",
+            "link": "https://www.cyberkendra.com/2026/12/dirty-wrap-cve-2026-145930-linux-kernel-root.html"
         }
     ]
 }
