@@ -45,6 +45,20 @@
         {
             "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
             "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+        },
+        {
+            "title": "Cisco patched a major VPN security hole in September, but didn\u2019t tell customers until mid-December",
+            "link": "https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html"
+        },
+        {
+            "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+            "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
+        }
+    ],
+    "CVE-2026-154269": [
+        {
+            "title": "Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data",
+            "link": "https://gbhackers.com/critical-drupal-core-vulnerability/"
         }
     ]
 }
