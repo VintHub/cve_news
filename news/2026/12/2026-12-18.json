@@ -77,6 +77,14 @@
         {
             "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
             "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
+        },
+        {
+            "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+            "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        },
+        {
+            "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+            "link": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
         }
     ],
     "CVE-2026-154269": [
@@ -123,6 +131,10 @@
         {
             "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
             "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/"
+        },
+        {
+            "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
         }
     ],
     "CVE-2026-123890": [
