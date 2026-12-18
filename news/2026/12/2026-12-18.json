@@ -1379,5 +1379,35 @@
             "title": "Issue with FreeRTOS-Plus-TCP \u2013 TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/"
         }
+    ],
+    "CVE-2026-155687": [
+        {
+            "title": "Issue with AWS Lambda Deploy GitHub Action \u2013 Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/"
+        }
+    ],
+    "CVE-2026-155688": [
+        {
+            "title": "Issue with AWS Lambda Deploy GitHub Action \u2013 Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/"
+        }
+    ],
+    "CVE-2026-155221": [
+        {
+            "title": "Issue with Deep Java Library (DJL) \u2013 Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/"
+        }
+    ],
+    "CVE-2026-155222": [
+        {
+            "title": "Issue with Deep Java Library (DJL) \u2013 Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/"
+        }
+    ],
+    "CVE-2026-144287": [
+        {
+            "title": "CVE-2026-144287 \u2013 Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/"
+        }
     ]
 }
