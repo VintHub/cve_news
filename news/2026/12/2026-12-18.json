@@ -43,6 +43,14 @@
         {
             "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
             "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+        },
+        {
+            "title": "Critical Node.js Memory Corruption Flaw Exposes Servers to Remote Code Execution Attacks",
+            "link": "https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/"
+        },
+        {
+            "title": "Critical Node.js Vulnerability Allows Attackers to Execute Remote Code Without Authentication",
+            "link": "https://cyberpress.org/critical-node-js-vulnerability/"
         }
     ],
     "CVE-2026-131524": [
@@ -63,6 +71,50 @@
         {
             "title": "Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data",
             "link": "https://gbhackers.com/critical-drupal-core-vulnerability/"
+        },
+        {
+            "title": "Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login",
+            "link": "https://cybersecuritynews.com/critical-drupal-flaw-expose/"
+        }
+    ],
+    "CVE-2026-126533": [
+        {
+            "title": "Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters",
+            "link": "https://cybersecuritynews.com/vmware-kubernetes-flaw/"
+        },
+        {
+            "title": "Critical Kubernetes SSRF Flaw Exposes VMware Cloud Foundation to Cluster-Wide Access",
+            "link": "https://cyberpress.org/critical-kubernetes-ssrf-flaw/"
+        }
+    ],
+    "CVE-2026-123903": [
+        {
+            "title": "Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters",
+            "link": "https://cybersecuritynews.com/vmware-kubernetes-flaw/"
+        }
+    ],
+    "CVE-2026-123890": [
+        {
+            "title": "Critical Kubernetes SSRF Flaw Exposes VMware Cloud Foundation to Cluster-Wide Access",
+            "link": "https://cyberpress.org/critical-kubernetes-ssrf-flaw/"
+        }
+    ],
+    "CVE-2026-59310": [
+        {
+            "title": "Critical Kubernetes SSRF Flaw Exposes VMware Cloud Foundation to Cluster-Wide Access",
+            "link": "https://cyberpress.org/critical-kubernetes-ssrf-flaw/"
+        }
+    ],
+    "CVE-2026-42880": [
+        {
+            "title": "Critical Kubernetes SSRF Flaw Exposes VMware Cloud Foundation to Cluster-Wide Access",
+            "link": "https://cyberpress.org/critical-kubernetes-ssrf-flaw/"
+        }
+    ],
+    "CVE-2026-111497": [
+        {
+            "title": "Critical Node.js Vulnerability Allows Attackers to Execute Remote Code Without Authentication",
+            "link": "https://cyberpress.org/critical-node-js-vulnerability/"
         }
     ]
 }
