@@ -199,6 +199,10 @@
         {
             "title": "Critical SonicWall Authentication Bypass\u00a0 Vulnerability Actively Exploited in Attacks",
             "link": "https://cybersecuritynews.com/sonicwall-authentication-bypass-vulnerability-exploited/"
+        },
+        {
+            "title": "Critical SonicWall Vulnerability Lets Attackers Gain Unauthorized Access to Appliances",
+            "link": "https://gbhackers.com/critical-sonicwall-vulnerability/"
         }
     ],
     "CVE-2026-149559": [
