@@ -87,6 +87,14 @@
         {
             "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
             "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        },
+        {
+            "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+            "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+        },
+        {
+            "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+            "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/"
         }
     ],
     "CVE-2026-126533": [
@@ -177,6 +185,10 @@
         {
             "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
             "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/"
+        },
+        {
+            "title": "Critical ServiceNow Flaw Allows Hackers to Escape Sandbox and Execute Malicious Code",
+            "link": "https://gbhackers.com/critical-servicenow-flaw/"
         }
     ],
     "CVE-2026-152654": [
@@ -583,6 +595,10 @@
         {
             "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
             "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+        },
+        {
+            "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+            "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/"
         }
     ],
     "CVE-2024-37152": [
@@ -637,6 +653,10 @@
         {
             "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
             "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        },
+        {
+            "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+            "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/"
         }
     ],
     "CVE-2025-29927": [
@@ -727,6 +747,42 @@
         {
             "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
             "link": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html"
+        }
+    ],
+    "CVE-2026-150536": [
+        {
+            "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+            "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+        }
+    ],
+    "CVE-2026-150582": [
+        {
+            "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+            "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+        }
+    ],
+    "CVE-2026-150543": [
+        {
+            "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+            "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+        }
+    ],
+    "CVE-2026-150577": [
+        {
+            "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+            "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+        }
+    ],
+    "CVE-2026-150548": [
+        {
+            "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+            "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+        }
+    ],
+    "CVE-2026-150542": [
+        {
+            "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+            "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
         }
     ]
 }
