@@ -1361,5 +1361,23 @@
             "title": "Issue with Amazon RDS for Oracle \u2013 Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/"
         }
+    ],
+    "CVE-2026-154233": [
+        {
+            "title": "Issue with FreeRTOS-Plus-TCP \u2013 TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/"
+        }
+    ],
+    "CVE-2026-154235": [
+        {
+            "title": "Issue with FreeRTOS-Plus-TCP \u2013 TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/"
+        }
+    ],
+    "CVE-2026-154234": [
+        {
+            "title": "Issue with FreeRTOS-Plus-TCP \u2013 TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/"
+        }
     ]
 }
