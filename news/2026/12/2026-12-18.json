@@ -1170,6 +1170,10 @@
         {
             "title": "Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)",
             "link": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/"
+        },
+        {
+            "title": "Issue with Amazon RDS for Oracle \u2013 Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/"
         }
     ],
     "CVE-2026-146888": [
@@ -1272,6 +1276,18 @@
         {
             "title": "Linux \u2018Dirty Wrap\u2019 Exploit Roots Kernels Back to 2018, and RHEL, Ubuntu and SUSE Have No Fix Yet",
             "link": "https://www.cyberkendra.com/2026/12/dirty-wrap-cve-2026-145930-linux-kernel-root.html"
+        }
+    ],
+    "CVE-2026-127506": [
+        {
+            "title": "Issue with Amazon RDS for Oracle \u2013 Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/"
+        }
+    ],
+    "CVE-2026-127508": [
+        {
+            "title": "Issue with Amazon RDS for Oracle \u2013 Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/"
         }
     ]
 }
