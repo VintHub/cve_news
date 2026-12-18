@@ -51,6 +51,10 @@
         {
             "title": "Critical Node.js Vulnerability Allows Attackers to Execute Remote Code Without Authentication",
             "link": "https://cyberpress.org/critical-node-js-vulnerability/"
+        },
+        {
+            "title": "Critical Node.js Vulnerability Lets Attackers Run Arbitrary Code on Servers",
+            "link": "https://gbhackers.com/critical-node-js-vulnerability/"
         }
     ],
     "CVE-2026-131524": [
@@ -85,6 +89,10 @@
         {
             "title": "Critical Kubernetes SSRF Flaw Exposes VMware Cloud Foundation to Cluster-Wide Access",
             "link": "https://cyberpress.org/critical-kubernetes-ssrf-flaw/"
+        },
+        {
+            "title": "Critical VMware Kubernetes Vulnerability Allows Attackers to Gain Cluster-Wide Access",
+            "link": "https://gbhackers.com/critical-vmware-kubernetes-vulnerability/"
         }
     ],
     "CVE-2026-123903": [
@@ -115,6 +123,66 @@
         {
             "title": "Critical Node.js Vulnerability Allows Attackers to Execute Remote Code Without Authentication",
             "link": "https://cyberpress.org/critical-node-js-vulnerability/"
+        }
+    ],
+    "CVE-2026-129922": [
+        {
+            "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+            "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        }
+    ],
+    "CVE-2026-133518": [
+        {
+            "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+            "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        }
+    ],
+    "CVE-2026-138442": [
+        {
+            "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+            "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        }
+    ],
+    "CVE-2026-152654": [
+        {
+            "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+            "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+        }
+    ],
+    "CVE-2026-149559": [
+        {
+            "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+            "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        }
+    ],
+    "CVE-2026-149565": [
+        {
+            "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+            "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        }
+    ],
+    "CVE-2026-149558": [
+        {
+            "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+            "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        }
+    ],
+    "CVE-2026-149557": [
+        {
+            "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+            "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        }
+    ],
+    "CVE-2026-149568": [
+        {
+            "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+            "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        }
+    ],
+    "CVE-2026-149556": [
+        {
+            "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+            "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
         }
     ]
 }
