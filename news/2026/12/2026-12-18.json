@@ -129,18 +129,30 @@
         {
             "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
             "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        },
+        {
+            "title": "ServiceNow Patches Critical AI Platform Vulnerability Allowing Unauthenticated Remote Code Execution",
+            "link": "https://cyberpress.org/servicenow-ai-platform-vulnerability/"
         }
     ],
     "CVE-2026-133518": [
         {
             "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
             "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        },
+        {
+            "title": "ServiceNow Patches Critical AI Platform Vulnerability Allowing Unauthenticated Remote Code Execution",
+            "link": "https://cyberpress.org/servicenow-ai-platform-vulnerability/"
         }
     ],
     "CVE-2026-138442": [
         {
             "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
             "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        },
+        {
+            "title": "ServiceNow Patches Critical AI Platform Vulnerability Allowing Unauthenticated Remote Code Execution",
+            "link": "https://cyberpress.org/servicenow-ai-platform-vulnerability/"
         }
     ],
     "CVE-2026-152654": [
@@ -189,12 +201,150 @@
         {
             "title": "PHP Security Update Addresses Critical Remote Code Execution and SQL Injection Flaws",
             "link": "https://gbhackers.com/php-security-update/"
+        },
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/"
         }
     ],
     "CVE-2026-150630": [
         {
             "title": "PHP Security Update Addresses Critical Remote Code Execution and SQL Injection Flaws",
             "link": "https://gbhackers.com/php-security-update/"
+        },
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/"
+        }
+    ],
+    "CVE-2026-87887": [
+        {
+            "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+        }
+    ],
+    "CVE-2026-87886": [
+        {
+            "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+        }
+    ],
+    "CVE-2026-152079": [
+        {
+            "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+        }
+    ],
+    "CVE-2026-152070": [
+        {
+            "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+        }
+    ],
+    "CVE-2026-150728": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-151083": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150387": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150185": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-151070": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/"
+        }
+    ],
+    "CVE-2026-150739": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-151056": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-151113": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/"
+        }
+    ],
+    "CVE-2026-128988": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/"
+        }
+    ],
+    "CVE-2026-109619": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/"
+        }
+    ],
+    "CVE-2026-150690": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-109618": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/"
+        }
+    ],
+    "CVE-2026-151112": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2024-8928": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-151055": [
+        {
+            "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+            "link": "https://cyberpress.org/php-releases-security-updates/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-142383": [
+        {
+            "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+            "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
         }
     ]
 }
