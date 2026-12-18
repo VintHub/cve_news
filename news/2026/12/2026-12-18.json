@@ -603,6 +603,10 @@
         {
             "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
             "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/"
+        },
+        {
+            "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+            "link": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
         }
     ],
     "CVE-2024-37152": [
@@ -787,6 +791,12 @@
         {
             "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
             "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+        }
+    ],
+    "CVE-2026-42208": [
+        {
+            "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+            "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
         }
     ]
 }
