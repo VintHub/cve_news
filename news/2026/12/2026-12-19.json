@@ -26,5 +26,47 @@
             "title": "macOS Security Flaw Lets Attackers Steal Wi-Fi Passwords, VPN Credentials, and Private Keys",
             "link": "https://gbhackers.com/macos-security-flaw/"
         }
+    ],
+    "CVE-2026-155513": [
+        {
+            "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        }
+    ],
+    "CVE-2026-152070": [
+        {
+            "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        }
+    ],
+    "CVE-2026-155514": [
+        {
+            "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        }
+    ],
+    "CVE-2026-152079": [
+        {
+            "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        }
+    ],
+    "CVE-2026-87887": [
+        {
+            "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        }
+    ],
+    "CVE-2026-87886": [
+        {
+            "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        }
+    ],
+    "CVE-2026-152080": [
+        {
+            "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        }
     ]
 }
