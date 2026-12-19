@@ -10,5 +10,11 @@
             "title": "FortiWeb bug that makes anyone a firewall admin is under attack",
             "link": "https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html"
         }
+    ],
+    "CVE-2026-133146": [
+        {
+            "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
     ]
 }
