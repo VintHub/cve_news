@@ -333,5 +333,11 @@
             "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws",
             "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/"
         }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
+        }
     ]
 }
