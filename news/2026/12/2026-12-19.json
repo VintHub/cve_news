@@ -357,5 +357,41 @@
             "title": "U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
+    ],
+    "CVE-2026-149556": [
+        {
+            "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+            "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        }
+    ],
+    "CVE-2026-154269": [
+        {
+            "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+            "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+        }
+    ],
+    "CVE-2026-151113": [
+        {
+            "title": "Imperva Protects Against CVE-2026-151070 and CVE-2026-151113 PHP Vulnerabilities",
+            "link": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-151070-and-cve-2026-151113-php-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-151070": [
+        {
+            "title": "Imperva Protects Against CVE-2026-151070 and CVE-2026-151113 PHP Vulnerabilities",
+            "link": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-151070-and-cve-2026-151113-php-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-155311": [
+        {
+            "title": "Oxford Instruments Imaris Viewer",
+            "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+        }
+    ],
+    "CVE-2026-155310": [
+        {
+            "title": "Oxford Instruments Imaris Viewer",
+            "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+        }
     ]
 }
