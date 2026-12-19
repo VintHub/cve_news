@@ -3,6 +3,10 @@
         {
             "title": "Barracuda email gateways are under attack again; this time, attackers can erase the logs",
             "link": "https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html"
+        },
+        {
+            "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+            "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
         }
     ],
     "CVE-2026-142383": [
@@ -15,6 +19,12 @@
         {
             "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
             "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+    ],
+    "CVE-2026-114016": [
+        {
+            "title": "macOS Security Flaw Lets Attackers Steal Wi-Fi Passwords, VPN Credentials, and Private Keys",
+            "link": "https://gbhackers.com/macos-security-flaw/"
         }
     ]
 }
