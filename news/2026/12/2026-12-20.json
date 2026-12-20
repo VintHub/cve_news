@@ -3,6 +3,10 @@
         {
             "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
             "link": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
+        },
+        {
+            "title": "Barracuda Warns of Third Exploited Email Security Gateway Vulnerability Since November",
+            "link": "https://www.cysecurity.news/2026/12/barracuda-warns-of-third-exploited.html"
         }
     ],
     "CVE-2026-140097": [
@@ -13,6 +17,30 @@
         {
             "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127",
             "link": "https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html"
+        }
+    ],
+    "CVE-2026-152079": [
+        {
+            "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
+            "link": "https://cybersecuritynews.com/two-acronis-backup-flaws/"
+        }
+    ],
+    "CVE-2026-152070": [
+        {
+            "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
+            "link": "https://cybersecuritynews.com/two-acronis-backup-flaws/"
+        }
+    ],
+    "CVE-2026-111560": [
+        {
+            "title": "Barracuda Warns of Third Exploited Email Security Gateway Vulnerability Since November",
+            "link": "https://www.cysecurity.news/2026/12/barracuda-warns-of-third-exploited.html"
+        }
+    ],
+    "CVE-2026-116606": [
+        {
+            "title": "Barracuda Warns of Third Exploited Email Security Gateway Vulnerability Since November",
+            "link": "https://www.cysecurity.news/2026/12/barracuda-warns-of-third-exploited.html"
         }
     ]
 }
