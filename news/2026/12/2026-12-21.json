@@ -343,6 +343,10 @@
         {
             "title": "Critical Keycloak Flaw Could Let Hackers Hijack Admin Accounts Without Passwords or MFA",
             "link": "https://cybersecuritynews.com/critical-keycloak-flaw/"
+        },
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
         }
     ],
     "CVE-2026-43499": [
@@ -367,6 +371,10 @@
         {
             "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
             "link": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/"
+        },
+        {
+            "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
         }
     ],
     "CVE-2026-156441": [
@@ -397,6 +405,612 @@
         {
             "title": "macOS syslogd Flaw Allows Malicious Apps to Gain Root Privileges",
             "link": "https://gbhackers.com/macos-syslogd-flaw/"
+        }
+    ],
+    "CVE-2026-132189": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153284": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-132191": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-149557": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-65320": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-150126": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-146857": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-123897": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-149565": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-59455": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-132187": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153207": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-132184": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-132183": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-150577": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-149556": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153260": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-146859": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-155112": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-131524": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153115": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-146879": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-151084": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-59490": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-123882": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-123883": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153134": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153285": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153102": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153172": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-155120": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-59491": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-155513": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-145795": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-150536": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-155756": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-127506": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153119": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153100": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-133518": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153124": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152072": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152073": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-79062": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153241": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-132179": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-149568": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153315": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153117": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-138442": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-59497": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-146868": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-155111": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-150543": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153280": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-129922": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-59469": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153324": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153270": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-128955": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-150291": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-155117": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-59484": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-127507": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152074": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-126533": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-155121": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-125350": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-59493": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-127508": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153268": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-132192": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152078": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-146888": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152070": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-154961": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-150290": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153299": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-154269": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-132190": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-145930": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152654": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-149559": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-128953": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152079": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-154272": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153226": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-149558": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152077": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152080": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152076": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153281": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-132152": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-153227": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-59486": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-143945": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-132186": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-152075": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-151754": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-132188": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2026-123886": [
+        {
+            "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
         }
     ]
 }
