@@ -405,6 +405,10 @@
         {
             "title": "macOS syslogd Flaw Allows Malicious Apps to Gain Root Privileges",
             "link": "https://gbhackers.com/macos-syslogd-flaw/"
+        },
+        {
+            "title": "macOS syslogd Vulnerability CVE-2026-113929 Allows Local Apps to Gain Root Privileges",
+            "link": "https://cybersecuritynews.com/macos-syslogd-vulnerability/"
         }
     ],
     "CVE-2026-132189": [
@@ -1011,6 +1015,18 @@
         {
             "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
             "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        }
+    ],
+    "CVE-2020-2555": [
+        {
+            "title": "UK Tax Agency HMRC Reprimanded After Hack Exposes Data of 8.5 Million People",
+            "link": "https://www.cysecurity.news/2026/12/uk-tax-agency-hmrc-reprimanded-after.html"
+        }
+    ],
+    "CVE-2017-10271": [
+        {
+            "title": "UK Tax Agency HMRC Reprimanded After Hack Exposes Data of 8.5 Million People",
+            "link": "https://www.cysecurity.news/2026/12/uk-tax-agency-hmrc-reprimanded-after.html"
         }
     ]
 }
