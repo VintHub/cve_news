@@ -115,5 +115,105 @@
             "title": "Wireshark Fixes 17 Security Flaws Allowing Code Execution and NTLM Credential Leaks",
             "link": "https://cyberpress.org/wireshark-fixes-17-security-flaws/"
         }
+    ],
+    "CVE-2026-142146": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-120375": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-125636": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-135113": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-142149": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-135112": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-151236": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-125632": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-142145": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-154252": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-142147": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-135115": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-142144": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-154254": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-154253": [
+        {
+            "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+            "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        }
     ]
 }
