@@ -40,6 +40,7 @@ FEEDS = [
     "https://www.esecurityplanet.com/feed/",
     "https://www.cyberkendra.com/feed",
     "https://www.techbarrista.com/feed/",
+    "https://securityonline.info/feed/",
     "https://www.itsecuritynews.info/feed/"
 ]
 
@@ -184,6 +185,13 @@ def save_cve_entry(date_str, cve_id, title, link, list_only=False):
     # cyberpress.org
     if "cyberpress.org" in link:
         summary_links = ["cybersecurity-roundup"]
+        for summary_link in summary_links:
+            if summary_link in link:
+                return
+
+    # securityonline.info
+    if "securityonline.info" in link:
+        summary_links = ["weekly-"]
         for summary_link in summary_links:
             if summary_link in link:
                 return
