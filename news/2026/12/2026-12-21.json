@@ -121,6 +121,11 @@
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/",
+            "listOnly": true
         }
     ],
     "CVE-2026-120375": [
@@ -128,24 +133,43 @@
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/",
+            "listOnly": true
         }
     ],
     "CVE-2026-125636": [
         {
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/",
+            "listOnly": true
         }
     ],
     "CVE-2026-135113": [
         {
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/"
         }
     ],
     "CVE-2026-142149": [
         {
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/",
             "listOnly": true
         }
     ],
@@ -154,18 +178,30 @@
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/"
         }
     ],
     "CVE-2026-151236": [
         {
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/"
         }
     ],
     "CVE-2026-125632": [
         {
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/"
         }
     ],
     "CVE-2026-142145": [
@@ -173,12 +209,21 @@
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/"
         }
     ],
     "CVE-2026-154252": [
         {
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/",
             "listOnly": true
         }
     ],
@@ -187,12 +232,21 @@
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/",
+            "listOnly": true
         }
     ],
     "CVE-2026-135115": [
         {
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/"
         }
     ],
     "CVE-2026-142144": [
@@ -200,12 +254,21 @@
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/"
         }
     ],
     "CVE-2026-154254": [
         {
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+            "listOnly": true
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/",
             "listOnly": true
         }
     ],
@@ -214,6 +277,40 @@
             "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
             "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+            "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-140112": [
+        {
+            "title": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
+            "link": "https://cyberpress.org/five-7-zip-zs-security-flaws/"
+        }
+    ],
+    "CVE-2026-140116": [
+        {
+            "title": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
+            "link": "https://cyberpress.org/five-7-zip-zs-security-flaws/"
+        }
+    ],
+    "CVE-2026-140115": [
+        {
+            "title": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
+            "link": "https://cyberpress.org/five-7-zip-zs-security-flaws/"
+        }
+    ],
+    "CVE-2026-140114": [
+        {
+            "title": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
+            "link": "https://cyberpress.org/five-7-zip-zs-security-flaws/"
+        }
+    ],
+    "CVE-2026-140113": [
+        {
+            "title": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
+            "link": "https://cyberpress.org/five-7-zip-zs-security-flaws/"
         }
     ]
 }
