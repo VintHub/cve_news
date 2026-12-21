@@ -344,5 +344,47 @@
             "title": "Critical Keycloak Flaw Could Let Hackers Hijack Admin Accounts Without Passwords or MFA",
             "link": "https://cybersecuritynews.com/critical-keycloak-flaw/"
         }
+    ],
+    "CVE-2026-43499": [
+        {
+            "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+            "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+        }
+    ],
+    "CVE-2026-43284": [
+        {
+            "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+            "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+        }
+    ],
+    "CVE-2025-43520": [
+        {
+            "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+            "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
+            "link": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/"
+        }
+    ],
+    "CVE-2026-156441": [
+        {
+            "title": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+            "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/"
+        }
+    ],
+    "CVE-2026-156442": [
+        {
+            "title": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+            "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/"
+        }
+    ],
+    "CVE-2024-55591": [
+        {
+            "title": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+            "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/"
+        }
     ]
 }
