@@ -1042,5 +1042,11 @@
             "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
             "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
         }
+    ],
+    "CVE-2026-155803": [
+        {
+            "title": "CVE-2026-155803 \u2013 Template injection in the web application deployment tool of AWS Serverless MCP Server",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/"
+        }
     ]
 }
