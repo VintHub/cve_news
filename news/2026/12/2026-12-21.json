@@ -386,5 +386,11 @@
             "title": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
             "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/"
         }
+    ],
+    "CVE-2026-67532": [
+        {
+            "title": "FrontMCP Flaw Could Let Hackers Reuse Login Tokens to Access Protected AI Servers",
+            "link": "https://cybersecuritynews.com/frontmcp-flaw/"
+        }
     ]
 }
