@@ -287,30 +287,62 @@
         {
             "title": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
             "link": "https://cyberpress.org/five-7-zip-zs-security-flaws/"
+        },
+        {
+            "title": "Five 7-Zip ZS Vulnerabilities Expose Users to Memory Leaks and Potential Code Execution",
+            "link": "https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/"
         }
     ],
     "CVE-2026-140116": [
         {
             "title": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
             "link": "https://cyberpress.org/five-7-zip-zs-security-flaws/"
+        },
+        {
+            "title": "Five 7-Zip ZS Vulnerabilities Expose Users to Memory Leaks and Potential Code Execution",
+            "link": "https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/"
         }
     ],
     "CVE-2026-140115": [
         {
             "title": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
             "link": "https://cyberpress.org/five-7-zip-zs-security-flaws/"
+        },
+        {
+            "title": "Five 7-Zip ZS Vulnerabilities Expose Users to Memory Leaks and Potential Code Execution",
+            "link": "https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/"
         }
     ],
     "CVE-2026-140114": [
         {
             "title": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
             "link": "https://cyberpress.org/five-7-zip-zs-security-flaws/"
+        },
+        {
+            "title": "Five 7-Zip ZS Vulnerabilities Expose Users to Memory Leaks and Potential Code Execution",
+            "link": "https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/"
         }
     ],
     "CVE-2026-140113": [
         {
             "title": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
             "link": "https://cyberpress.org/five-7-zip-zs-security-flaws/"
+        },
+        {
+            "title": "Five 7-Zip ZS Vulnerabilities Expose Users to Memory Leaks and Potential Code Execution",
+            "link": "https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-114461": [
+        {
+            "title": "Critical Keycloak Flaw Could Let Hackers Hijack Admin Accounts Without Passwords or MFA",
+            "link": "https://cybersecuritynews.com/critical-keycloak-flaw/"
+        }
+    ],
+    "CVE-2026-127227": [
+        {
+            "title": "Critical Keycloak Flaw Could Let Hackers Hijack Admin Accounts Without Passwords or MFA",
+            "link": "https://cybersecuritynews.com/critical-keycloak-flaw/"
         }
     ]
 }
