@@ -409,6 +409,10 @@
         {
             "title": "macOS syslogd Vulnerability CVE-2026-113929 Allows Local Apps to Gain Root Privileges",
             "link": "https://cybersecuritynews.com/macos-syslogd-vulnerability/"
+        },
+        {
+            "title": "Critical macOS syslogd Flaw Allows Local Users to Escalate Privileges to Root",
+            "link": "https://cyberpress.org/critical-macos-syslogd-flaw/"
         }
     ],
     "CVE-2026-132189": [
@@ -1027,6 +1031,12 @@
         {
             "title": "UK Tax Agency HMRC Reprimanded After Hack Exposes Data of 8.5 Million People",
             "link": "https://www.cysecurity.news/2026/12/uk-tax-agency-hmrc-reprimanded-after.html"
+        }
+    ],
+    "CVE-2026-126124": [
+        {
+            "title": "Ivanti Suspends Cloud IT Service Management After Security Incident",
+            "link": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/"
         }
     ]
 }
