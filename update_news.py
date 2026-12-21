@@ -196,6 +196,13 @@ def save_cve_entry(date_str, cve_id, title, link, list_only=False):
             if summary_link in link:
                 return
 
+    # thehackernews.com
+    if "thehackernews.com" in link:
+        summary_links = ["recap-"]
+        for summary_link in summary_links:
+            if summary_link in link:
+                return
+
     # Load existing CVE data early so we can check it regardless of the incoming source
     try:
         cve_year = cve_id.split('-')[1]
