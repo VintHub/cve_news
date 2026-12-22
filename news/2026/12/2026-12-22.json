@@ -39,6 +39,10 @@
         {
             "title": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw",
             "link": "https://securityaffairs.com/206148/hacking/apple-fixes-exploited-iphone-zero-day-and-serious-tls-security-flaw.html"
+        },
+        {
+            "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+            "link": "https://cyberpress.org/critical-apple-security-flaws/"
         }
     ],
     "CVE-2026-114015": [
@@ -105,6 +109,14 @@
         {
             "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
+        },
+        {
+            "title": "NemesIIS Exploit Deploys Memory-Resident Sorry Ransomware to Encrypt Windows Server Data",
+            "link": "https://gbhackers.com/sorry-ransomware-deployment/"
+        },
+        {
+            "title": "Hackers Use AI Agents to Exploit Critical NemesIIS Flaw, Steal Credentials and Exfiltrate Database Data",
+            "link": "https://cyberpress.org/critical-nemesiis-flaw/"
         }
     ],
     "CVE-2026-145705": [
@@ -133,6 +145,30 @@
         {
             "title": "Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely",
             "link": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/"
+        }
+    ],
+    "CVE-2026-112579": [
+        {
+            "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+            "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        }
+    ],
+    "CVE-2026-132383": [
+        {
+            "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+            "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        }
+    ],
+    "CVE-2026-132556": [
+        {
+            "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+            "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        }
+    ],
+    "CVE-2026-132473": [
+        {
+            "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+            "link": "https://cyberpress.org/critical-apple-security-flaws/"
         }
     ]
 }
