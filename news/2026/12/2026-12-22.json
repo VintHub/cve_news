@@ -27,6 +27,10 @@
         {
             "title": "Apple Reveals iPhone Zero-Day Flaw Exploited to Deploy Spyware Against Targeted Users",
             "link": "https://cyberpress.org/apple-iphone-zero-day-flaw/"
+        },
+        {
+            "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+            "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
         }
     ],
     "CVE-2026-114015": [
