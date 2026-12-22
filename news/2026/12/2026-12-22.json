@@ -70,5 +70,29 @@
             "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
             "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
         }
+    ],
+    "CVE-2026-53921": [
+        {
+            "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+            "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
+            "link": "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis"
+        }
+    ],
+    "CVE-2026-145705": [
+        {
+            "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
+            "link": "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis"
+        }
+    ],
+    "CVE-2026-105519": [
+        {
+            "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
+            "link": "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis"
+        }
     ]
 }
