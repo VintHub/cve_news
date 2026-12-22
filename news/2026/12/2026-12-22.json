@@ -35,6 +35,10 @@
         {
             "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
             "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+        },
+        {
+            "title": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw",
+            "link": "https://securityaffairs.com/206148/hacking/apple-fixes-exploited-iphone-zero-day-and-serious-tls-security-flaw.html"
         }
     ],
     "CVE-2026-114015": [
@@ -123,6 +127,12 @@
         {
             "title": "Microsoft Copilot Gets GPT-6.3 Astra With Advanced AI Reasoning and Cybersecurity Safeguards",
             "link": "https://cyberpress.org/microsoft-copilot-gets-gpt-6-3-astra/"
+        }
+    ],
+    "CVE-2026-143945": [
+        {
+            "title": "Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely",
+            "link": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/"
         }
     ]
 }
