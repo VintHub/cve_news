@@ -81,6 +81,18 @@
         {
             "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
             "link": "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis"
+        },
+        {
+            "title": "Sorry Ransomware Exploits NemesIIS Vulnerability to Encrypt Windows Server Files",
+            "link": "https://cybersecuritynews.com/sorry-ransomware/"
+        },
+        {
+            "title": "NemesIIS Flaw Lets Hackers Deploy Stealthy Ransomware to Encrypt Windows Server Databases",
+            "link": "https://cyberpress.org/nemesiis-enables-stealthy-ransomware/"
+        },
+        {
+            "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
+            "link": "https://blog.qualys.com/category/qualys-insights"
         }
     ],
     "CVE-2026-145705": [
@@ -93,6 +105,16 @@
         {
             "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
             "link": "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis"
+        },
+        {
+            "title": "Sorry Ransomware Exploits NemesIIS Vulnerability to Encrypt Windows Server Files",
+            "link": "https://cybersecuritynews.com/sorry-ransomware/"
+        }
+    ],
+    "CVE-2026-26129": [
+        {
+            "title": "Microsoft Copilot Gets GPT-6.3 Astra With Advanced AI Reasoning and Cybersecurity Safeguards",
+            "link": "https://cyberpress.org/microsoft-copilot-gets-gpt-6-3-astra/"
         }
     ]
 }
