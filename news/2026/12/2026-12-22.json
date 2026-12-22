@@ -43,6 +43,10 @@
         {
             "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
             "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        },
+        {
+            "title": "Apple patches iPhone zero-day CVE-2026-145459",
+            "link": "https://www.cybermaterial.com/p/apple-patches-iphone-zero-day-cve"
         }
     ],
     "CVE-2026-114015": [
@@ -151,24 +155,72 @@
         {
             "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
             "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        },
+        {
+            "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+            "link": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+            "listOnly": true
         }
     ],
     "CVE-2026-132383": [
         {
             "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
             "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        },
+        {
+            "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+            "link": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+            "listOnly": true
         }
     ],
     "CVE-2026-132556": [
         {
             "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
             "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        },
+        {
+            "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+            "link": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+            "listOnly": true
         }
     ],
     "CVE-2026-132473": [
         {
             "title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
             "link": "https://cyberpress.org/critical-apple-security-flaws/"
+        },
+        {
+            "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+            "link": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-12795": [
+        {
+            "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+            "link": "https://cybersecuritynews.com/defense-suppliers/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2022-1388": [
+        {
+            "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+            "link": "https://cybersecuritynews.com/defense-suppliers/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2024-3400": [
+        {
+            "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+            "link": "https://cybersecuritynews.com/defense-suppliers/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-59822": [
+        {
+            "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+            "link": "https://cybersecuritynews.com/defense-suppliers/",
+            "listOnly": true
         }
     ]
 }
