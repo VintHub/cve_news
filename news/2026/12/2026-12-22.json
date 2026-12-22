@@ -31,6 +31,10 @@
         {
             "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
             "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+        },
+        {
+            "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+            "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
         }
     ],
     "CVE-2026-114015": [
@@ -93,6 +97,10 @@
         {
             "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
             "link": "https://blog.qualys.com/category/qualys-insights"
+        },
+        {
+            "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
         }
     ],
     "CVE-2026-145705": [
