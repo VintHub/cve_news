@@ -55,6 +55,58 @@
         {
             "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        },
+        {
+            "title": "Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login",
+            "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/"
+        }
+    ],
+    "CVE-2025-2749": [
+        {
+            "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+            "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+        }
+    ],
+    "CVE-2025-2747": [
+        {
+            "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+            "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+        }
+    ],
+    "CVE-2025-2746": [
+        {
+            "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+            "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+        }
+    ],
+    "CVE-2026-44690": [
+        {
+            "title": "DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate",
+            "link": "https://cybersecuritynews.com/dns-security-flaws/"
+        }
+    ],
+    "CVE-2026-52688": [
+        {
+            "title": "DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate",
+            "link": "https://cybersecuritynews.com/dns-security-flaws/"
+        }
+    ],
+    "CVE-2026-11721": [
+        {
+            "title": "DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate",
+            "link": "https://cybersecuritynews.com/dns-security-flaws/"
+        }
+    ],
+    "CVE-2026-129922": [
+        {
+            "title": "Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login",
+            "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/"
+        }
+    ],
+    "CVE-2026-133518": [
+        {
+            "title": "Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login",
+            "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/"
         }
     ]
 }
