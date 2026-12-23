@@ -63,6 +63,10 @@
         {
             "title": "ServiceNow Patches Critical Sandbox Escape Flaw in AI Platform Enabling Unauthenticated Remote Code Execution",
             "link": "https://cyberpress.org/servicenow-critical-sandbox-escape-flaw/"
+        },
+        {
+            "title": "Hackers Exploit Critical ServiceNow AI Platform Zero-Day to Execute Arbitrary Code",
+            "link": "https://gbhackers.com/servicenow-ai-platform-zero-day/"
         }
     ],
     "CVE-2025-2749": [
