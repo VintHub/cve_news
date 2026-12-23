@@ -49,6 +49,10 @@
         {
             "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        },
+        {
+            "title": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw",
+            "link": "https://securityaffairs.com/206148/hacking/apple-fixes-exploited-iphone-zero-day-and-serious-tls-security-flaw.html"
         }
     ],
     "CVE-2026-138442": [
@@ -190,6 +194,10 @@
         {
             "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
             "link": "https://blog.qualys.com/category/qualys-insights"
+        },
+        {
+            "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
         }
     ],
     "CVE-2026-107509": [
