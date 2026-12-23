@@ -4,5 +4,11 @@
             "title": "10 Leading WAF Solutions for Healthcare in 2027: Power Rankings",
             "link": "https://cybersecuritynews.com/waf-solutions-for-healthcare/"
         }
+    ],
+    "CVE-2026-121278": [
+        {
+            "title": "Critical Adobe AEM Vulnerability Enables Attackers to Execute Arbitrary Code Without User Interaction",
+            "link": "https://cyberpress.org/critical-adobe-aem-vulnerability/"
+        }
     ]
 }
