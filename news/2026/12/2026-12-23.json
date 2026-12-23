@@ -178,6 +178,10 @@
         {
             "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
+        },
+        {
+            "title": "NemesIIS RCE Flaw Triggers 406,000 Exploitation Attempts Against Microsoft IIS Servers Worldwide",
+            "link": "https://cyberpress.org/nemesiis-rce-flaw/"
         }
     ],
     "CVE-2026-107509": [
@@ -226,6 +230,54 @@
         {
             "title": "OpenWrt Fixes 13-Year-Old Web Server Flaw That Let Attackers Run Commands as Root on Routers",
             "link": "https://www.cysecurity.news/2026/12/openwrt-fixes-13-year-old-web-server.html"
+        }
+    ],
+    "CVE-2026-155101": [
+        {
+            "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+            "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+        }
+    ],
+    "CVE-2026-146243": [
+        {
+            "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+            "link": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-146274": [
+        {
+            "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+            "link": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-157696": [
+        {
+            "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+            "link": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-157695": [
+        {
+            "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+            "link": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-157694": [
+        {
+            "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+            "link": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-157697": [
+        {
+            "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+            "link": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-146252": [
+        {
+            "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+            "link": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/"
         }
     ]
 }
