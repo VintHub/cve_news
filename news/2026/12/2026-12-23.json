@@ -179,5 +179,53 @@
             "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
         }
+    ],
+    "CVE-2026-107509": [
+        {
+            "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+            "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+        }
+    ],
+    "CVE-2026-111006": [
+        {
+            "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+            "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+        }
+    ],
+    "CVE-2026-130388": [
+        {
+            "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+            "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+        }
+    ],
+    "CVE-2026-142621": [
+        {
+            "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+            "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+        }
+    ],
+    "CVE-2026-130389": [
+        {
+            "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+            "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+        }
+    ],
+    "CVE-2022-0434": [
+        {
+            "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+            "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+        }
+    ],
+    "CVE-2026-125812": [
+        {
+            "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+            "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+        }
+    ],
+    "CVE-2026-53921": [
+        {
+            "title": "OpenWrt Fixes 13-Year-Old Web Server Flaw That Let Attackers Run Commands as Root on Routers",
+            "link": "https://www.cysecurity.news/2026/12/openwrt-fixes-13-year-old-web-server.html"
+        }
     ]
 }
