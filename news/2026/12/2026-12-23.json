@@ -186,6 +186,10 @@
         {
             "title": "NemesIIS RCE Flaw Triggers 406,000 Exploitation Attempts Against Microsoft IIS Servers Worldwide",
             "link": "https://cyberpress.org/nemesiis-rce-flaw/"
+        },
+        {
+            "title": "Australia\u2019s\u00a0Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
+            "link": "https://blog.qualys.com/category/qualys-insights"
         }
     ],
     "CVE-2026-107509": [
@@ -288,24 +292,40 @@
         {
             "title": "CISA KEV Addition: CVE-2026-156442",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442"
+        },
+        {
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-156441": [
         {
             "title": "CISA KEV Addition: CVE-2026-156441",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441"
+        },
+        {
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-125615": [
         {
             "title": "CISA KEV Addition: CVE-2026-125615",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615"
+        },
+        {
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-144980": [
         {
             "title": "CISA KEV Addition: CVE-2026-144980",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980"
+        },
+        {
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
     ]
 }
