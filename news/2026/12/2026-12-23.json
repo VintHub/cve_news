@@ -9,6 +9,52 @@
         {
             "title": "Critical Adobe AEM Vulnerability Enables Attackers to Execute Arbitrary Code Without User Interaction",
             "link": "https://cyberpress.org/critical-adobe-aem-vulnerability/"
+        },
+        {
+            "title": "Critical Adobe Experience Manager Vulnerability Allows Hackers to Execute Arbitrary Code",
+            "link": "https://gbhackers.com/critical-adobe-experience-manager-vulnerability/"
+        }
+    ],
+    "CVE-2026-107101": [
+        {
+            "title": "Trellix Confirms Hackers Exploiting 0-Day Vulnerability in HX Security Appliances",
+            "link": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/"
+        },
+        {
+            "title": "Trellix Confirms Zero-Day Attacks Targeting Internet-Facing HX Appliances, Releases Emergency Hotfixes",
+            "link": "https://cyberpress.org/trellix-confirms-zero-day-attacks/"
+        }
+    ],
+    "CVE-2026-107105": [
+        {
+            "title": "Trellix Confirms Hackers Exploiting 0-Day Vulnerability in HX Security Appliances",
+            "link": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/"
+        },
+        {
+            "title": "Trellix Confirms Zero-Day Attacks Targeting Internet-Facing HX Appliances, Releases Emergency Hotfixes",
+            "link": "https://cyberpress.org/trellix-confirms-zero-day-attacks/"
+        }
+    ],
+    "CVE-2026-13403": [
+        {
+            "title": "Trellix Confirms Hackers Exploiting 0-Day Vulnerability in HX Security Appliances",
+            "link": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/"
+        },
+        {
+            "title": "Trellix Confirms Zero-Day Attacks Targeting Internet-Facing HX Appliances, Releases Emergency Hotfixes",
+            "link": "https://cyberpress.org/trellix-confirms-zero-day-attacks/"
+        }
+    ],
+    "CVE-2026-145459": [
+        {
+            "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        }
+    ],
+    "CVE-2026-138442": [
+        {
+            "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ]
 }
