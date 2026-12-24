@@ -187,5 +187,23 @@
             "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
             "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/"
         }
+    ],
+    "CVE-2026-127225": [
+        {
+            "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+            "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+        }
+    ],
+    "CVE-2026-127226": [
+        {
+            "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+            "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+        }
+    ],
+    "CVE-2024-23497": [
+        {
+            "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+            "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+        }
     ]
 }
