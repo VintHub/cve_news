@@ -13,6 +13,10 @@
         {
             "title": "Hackers Target Microsoft IIS Servers With Over 400,000 Exploit Attempts in 12 Days",
             "link": "https://cybersecuritynews.com/microsoft-iis-exploit-attempts/"
+        },
+        {
+            "title": "Palo Alto Networks to Acquire Terra Security to Strengthen Defenses Against AI-Driven Cyber Threats",
+            "link": "https://cyberpress.org/palo-alto-networks-acquire-terra-security/"
         }
     ],
     "CVE-2026-150519": [
@@ -31,6 +35,10 @@
         {
             "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+        },
+        {
+            "title": "U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ],
     "CVE-2026-139968": [
@@ -49,6 +57,10 @@
         {
             "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+        },
+        {
+            "title": "U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ],
     "CVE-2026-156441": [
