@@ -169,5 +169,23 @@
             "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
             "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
         }
+    ],
+    "CVE-2026-5718": [
+        {
+            "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
+            "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/"
+        }
+    ],
+    "CVE-2026-0740": [
+        {
+            "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
+            "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/"
+        }
+    ],
+    "CVE-2026-32475": [
+        {
+            "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
+            "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/"
+        }
     ]
 }
