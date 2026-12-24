@@ -7,6 +7,10 @@
         {
             "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
             "link": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+        },
+        {
+            "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ],
     "CVE-2026-142748": [
@@ -298,6 +302,24 @@
             "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
             "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
             "listOnly": true
+        }
+    ],
+    "CVE-2026-82078": [
+        {
+            "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+            "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        }
+    ],
+    "CVE-2026-81578": [
+        {
+            "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+            "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        }
+    ],
+    "CVE-2026-138442": [
+        {
+            "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ]
 }
