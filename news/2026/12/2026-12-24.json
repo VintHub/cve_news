@@ -147,5 +147,23 @@
             "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
             "link": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx"
         }
+    ],
+    "CVE-2026-107105": [
+        {
+            "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+            "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+        }
+    ],
+    "CVE-2026-107101": [
+        {
+            "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+            "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+        }
+    ],
+    "CVE-2026-13403": [
+        {
+            "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+            "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+        }
     ]
 }
