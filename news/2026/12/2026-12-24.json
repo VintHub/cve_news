@@ -117,5 +117,23 @@
             "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
             "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
         }
+    ],
+    "CVE-2026-113805": [
+        {
+            "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+            "link": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx"
+        }
+    ],
+    "CVE-2026-113807": [
+        {
+            "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+            "link": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx"
+        }
+    ],
+    "CVE-2026-113806": [
+        {
+            "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+            "link": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx"
+        }
     ]
 }
