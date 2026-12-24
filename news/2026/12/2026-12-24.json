@@ -3,6 +3,10 @@
         {
             "title": "Apple patches iPhone zero-day CVE-2026-145459",
             "link": "https://www.cybermaterial.com/p/apple-patches-iphone-zero-day-cve"
+        },
+        {
+            "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+            "link": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
         }
     ],
     "CVE-2026-142748": [
@@ -106,6 +110,12 @@
         {
             "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
             "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/"
+        }
+    ],
+    "CVE-2026-126983": [
+        {
+            "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+            "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
         }
     ]
 }
