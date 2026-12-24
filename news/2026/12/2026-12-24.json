@@ -4,5 +4,11 @@
             "title": "Apple patches iPhone zero-day CVE-2026-145459",
             "link": "https://www.cybermaterial.com/p/apple-patches-iphone-zero-day-cve"
         }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "Hackers Target Microsoft IIS Servers With Over 400,000 Exploit Attempts in 12 Days",
+            "link": "https://cybersecuritynews.com/microsoft-iis-exploit-attempts/"
+        }
     ]
 }
