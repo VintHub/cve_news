@@ -73,5 +73,23 @@
             "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
             "link": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
         }
+    ],
+    "CVE-2026-154343": [
+        {
+            "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+            "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+        }
+    ],
+    "CVE-2026-93304": [
+        {
+            "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+            "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+        }
+    ],
+    "CVE-2026-154342": [
+        {
+            "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+            "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+        }
     ]
 }
