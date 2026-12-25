@@ -1,0 +1,14 @@
+{
+    "CVE-2026-114015": [
+        {
+            "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
+            "link": "https://cybersecuritynews.com/zero-click-airdrop-attack/"
+        }
+    ],
+    "CVE-2026-159651": [
+        {
+            "title": "Google Uncovers Year-Old Backdoor in Debian\u2019s Anacron That Executes Hidden Payloads as Root",
+            "link": "https://cybersecuritynews.com/debian-anacron-backdoor/"
+        }
+    ]
+}
