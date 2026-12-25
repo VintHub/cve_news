@@ -103,5 +103,65 @@
             "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
             "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
         }
+    ],
+    "CVE-2026-5718": [
+        {
+            "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+    ],
+    "CVE-2026-13001": [
+        {
+            "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+    ],
+    "CVE-2026-106125": [
+        {
+            "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+    ],
+    "CVE-2026-15748": [
+        {
+            "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+    ],
+    "CVE-2026-0740": [
+        {
+            "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+    ],
+    "CVE-2026-32475": [
+        {
+            "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+    ],
+    "CVE-2026-81780": [
+        {
+            "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+    ],
+    "CVE-2026-75604": [
+        {
+            "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+    ],
+    "CVE-2026-87902": [
+        {
+            "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+    ],
+    "CVE-2026-18351": [
+        {
+            "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
     ]
 }
