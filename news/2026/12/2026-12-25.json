@@ -3,6 +3,10 @@
         {
             "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
             "link": "https://cybersecuritynews.com/zero-click-airdrop-attack/"
+        },
+        {
+            "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+            "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
         }
     ],
     "CVE-2026-159651": [
@@ -48,6 +52,12 @@
             "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
             "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
             "listOnly": true
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
         }
     ]
 }
