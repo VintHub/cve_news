@@ -7,6 +7,10 @@
         {
             "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
             "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+        },
+        {
+            "title": "Apple AirDrop Vulnerability Forces iPhones to Open Malicious PDF Files Automatically",
+            "link": "https://cyberpress.org/apple-airdrop-vulnerability/"
         }
     ],
     "CVE-2026-159651": [
@@ -17,6 +21,10 @@
         {
             "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
             "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+        },
+        {
+            "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+            "link": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
         }
     ],
     "CVE-2023-27351": [
@@ -58,6 +66,12 @@
         {
             "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
+        }
+    ],
+    "CVE-2024-3094": [
+        {
+            "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+            "link": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
         }
     ]
 }
