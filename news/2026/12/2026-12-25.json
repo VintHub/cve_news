@@ -9,6 +9,45 @@
         {
             "title": "Google Uncovers Year-Old Backdoor in Debian\u2019s Anacron That Executes Hidden Payloads as Root",
             "link": "https://cybersecuritynews.com/debian-anacron-backdoor/"
+        },
+        {
+            "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+            "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+        }
+    ],
+    "CVE-2023-27351": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-82078": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+            "listOnly": true
+        }
+    ],
+    "CVE-2023-2533": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-81578": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+            "listOnly": true
+        }
+    ],
+    "CVE-2023-27350": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+            "listOnly": true
         }
     ]
 }
