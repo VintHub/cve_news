@@ -1,0 +1,8 @@
+{
+    "CVE-2026-114015": [
+        {
+            "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+            "link": "https://cybersecuritynews.com/apple-tls-vulnerability/"
+        }
+    ]
+}
