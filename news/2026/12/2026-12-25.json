@@ -11,6 +11,10 @@
         {
             "title": "Apple AirDrop Vulnerability Forces iPhones to Open Malicious PDF Files Automatically",
             "link": "https://cyberpress.org/apple-airdrop-vulnerability/"
+        },
+        {
+            "title": "iPhone AirDrop Zero-Click Attack Uses Apple TLS Flaw Patched in iOS 27.3.1",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-114015-airdrop-zero-click-iphone.html"
         }
     ],
     "CVE-2026-159651": [
@@ -25,6 +29,10 @@
         {
             "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
             "link": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
+        },
+        {
+            "title": "Google Finds Root Backdoor in Anacron Shipped With Ubuntu 26.10 and Debian Testing",
+            "link": "https://www.cyberkendra.com/2026/12/anacron-backdoor-cve-2026-159651.html"
         }
     ],
     "CVE-2023-27351": [
@@ -204,6 +212,12 @@
         {
             "title": "Attackers Used Two Unpatched Flaws in Quantum CatDV to Create Admin Accounts, and CISA Is Now Warning About Four Exploited Bugs",
             "link": "https://www.cysecurity.news/2026/12/attackers-used-two-unpatched-flaws-in.html"
+        }
+    ],
+    "CVE-2026-145459": [
+        {
+            "title": "iPhone AirDrop Zero-Click Attack Uses Apple TLS Flaw Patched in iOS 27.3.1",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-114015-airdrop-zero-click-iphone.html"
         }
     ]
 }
