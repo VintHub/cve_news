@@ -129,5 +129,23 @@
             "title": "Exposed Attacker Server Shows 238 FortiGate Firewalls Were Breached Across 27 Countries",
             "link": "https://www.cysecurity.news/2026/12/exposed-attacker-server-shows-238.html"
         }
+    ],
+    "CVE-2026-42208": [
+        {
+            "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+            "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+        }
+    ],
+    "CVE-2025-55182": [
+        {
+            "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+            "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+        }
+    ],
+    "CVE-2026-42271": [
+        {
+            "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+            "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+        }
     ]
 }
