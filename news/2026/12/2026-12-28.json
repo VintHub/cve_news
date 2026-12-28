@@ -39,5 +39,35 @@
             "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
             "listOnly": true
         }
+    ],
+    "CVE-2026-146890": [
+        {
+            "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+            "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        }
+    ],
+    "CVE-2026-149118": [
+        {
+            "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+            "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        }
+    ],
+    "CVE-2026-34197": [
+        {
+            "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+            "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        }
+    ],
+    "CVE-2026-149146": [
+        {
+            "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+            "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        }
+    ],
+    "CVE-2026-137445": [
+        {
+            "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+            "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        }
     ]
 }
