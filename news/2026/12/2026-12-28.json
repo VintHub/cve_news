@@ -69,5 +69,11 @@
             "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
             "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
         }
+    ],
+    "CVE-2018-10059": [
+        {
+            "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+            "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+        }
     ]
 }
