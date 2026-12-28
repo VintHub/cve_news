@@ -147,5 +147,23 @@
             "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
             "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
         }
+    ],
+    "CVE-2026-152654": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-152654",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654"
+        }
+    ],
+    "CVE-2026-139968": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-139968",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968"
+        }
+    ],
+    "CVE-2026-155261": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-155261",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261"
+        }
     ]
 }
