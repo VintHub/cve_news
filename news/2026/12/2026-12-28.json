@@ -1,0 +1,43 @@
+{
+    "CVE-2026-160590": [
+        {
+            "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+            "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160641": [
+        {
+            "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+            "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160593": [
+        {
+            "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+            "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160589": [
+        {
+            "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+            "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160591": [
+        {
+            "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+            "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+        }
+    ],
+    "CVE-2026-160592": [
+        {
+            "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+            "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+            "listOnly": true
+        }
+    ]
+}
