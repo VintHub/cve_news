@@ -89,5 +89,27 @@
             "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
         }
+    ],
+    "CVE-2026-99288": [
+        {
+            "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers",
+            "link": "https://cybersecuritynews.com/linux-tcp-rce-exploit/"
+        }
+    ],
+    "CVE-2019-10639": [
+        {
+            "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers",
+            "link": "https://cybersecuritynews.com/linux-tcp-rce-exploit/"
+        },
+        {
+            "title": "New Linux TCP RCE Exploit Enables Pre-Authentication Root Access on Unpatched Servers",
+            "link": "https://cyberpress.org/linux-tcp-rce-exploit/"
+        }
+    ],
+    "CVE-2026-98432": [
+        {
+            "title": "New Linux TCP RCE Exploit Enables Pre-Authentication Root Access on Unpatched Servers",
+            "link": "https://cyberpress.org/linux-tcp-rce-exploit/"
+        }
     ]
 }
