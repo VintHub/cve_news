@@ -219,5 +219,47 @@
             "title": "iPhone AirDrop Zero-Click Attack Uses Apple TLS Flaw Patched in iOS 27.3.1",
             "link": "https://www.cyberkendra.com/2026/12/cve-2026-114015-airdrop-zero-click-iphone.html"
         }
+    ],
+    "CVE-2026-160618": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160619": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-150054": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160616": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160617": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160621": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
+    ],
+    "CVE-2026-160620": [
+        {
+            "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+            "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+        }
     ]
 }
