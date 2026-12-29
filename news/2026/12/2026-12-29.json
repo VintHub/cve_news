@@ -31,6 +31,10 @@
         {
             "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
             "link": "https://gbhackers.com/citrix-cloud-data-breach/"
+        },
+        {
+            "title": "Hackers breached Citrix\u2019s cloud service for managing work devices",
+            "link": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/"
         }
     ],
     "CVE-2026-82078": [
@@ -198,6 +202,12 @@
         {
             "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
             "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+        }
+    ],
+    "CVE-2026-137688": [
+        {
+            "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+            "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
         }
     ]
 }
