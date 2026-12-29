@@ -88,12 +88,40 @@
         {
             "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
             "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw/"
+        },
+        {
+            "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+            "link": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/"
         }
     ],
     "CVE-2026-158844": [
         {
             "title": "GROWI Authentication Flaw Lets Suspended Users Reactivate Accounts Without Administrator Approval",
             "link": "https://cyberpress.org/growi-authentication-flaw/"
+        }
+    ],
+    "CVE-2025-66414": [
+        {
+            "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+        }
+    ],
+    "CVE-2026-77359": [
+        {
+            "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+        }
+    ],
+    "CVE-2026-81735": [
+        {
+            "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+        }
+    ],
+    "CVE-2026-95855": [
+        {
+            "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+            "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
         }
     ]
 }
