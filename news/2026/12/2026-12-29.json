@@ -27,6 +27,10 @@
         {
             "title": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login",
             "link": "https://cybersecuritynews.com/citrix-xenmobile-flaw/"
+        },
+        {
+            "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+            "link": "https://gbhackers.com/citrix-cloud-data-breach/"
         }
     ],
     "CVE-2026-82078": [
@@ -96,6 +100,10 @@
         {
             "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
             "link": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/"
+        },
+        {
+            "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+            "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
         }
     ],
     "CVE-2026-158844": [
@@ -144,12 +152,44 @@
         {
             "title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        },
+        {
+            "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+            "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
         }
     ],
     "CVE-2026-152654": [
         {
             "title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",
             "link": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        },
+        {
+            "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+            "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+        }
+    ],
+    "CVE-2026-139281": [
+        {
+            "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+            "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+        }
+    ],
+    "CVE-2026-155261": [
+        {
+            "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+            "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+        }
+    ],
+    "CVE-2026-125615": [
+        {
+            "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+            "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+        }
+    ],
+    "CVE-2026-144980": [
+        {
+            "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+            "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
         }
     ]
 }
