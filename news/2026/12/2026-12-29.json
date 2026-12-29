@@ -23,6 +23,10 @@
         {
             "title": "Citrix Cloud Security Breach Exposes API Keys, Access Tokens and Customer Information",
             "link": "https://cyberpress.org/citrix-cloud-security-breach/"
+        },
+        {
+            "title": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login",
+            "link": "https://cybersecuritynews.com/citrix-xenmobile-flaw/"
         }
     ],
     "CVE-2026-82078": [
