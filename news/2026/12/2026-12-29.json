@@ -133,5 +133,23 @@
             "title": "Vim Flaw Allows Command Execution When Opening Text Files",
             "link": "https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html"
         }
+    ],
+    "CVE-2026-149118": [
+        {
+            "title": "Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login",
+            "link": "https://cybersecuritynews.com/apache-activemq-flaw/"
+        }
+    ],
+    "CVE-2026-139968": [
+        {
+            "title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        }
+    ],
+    "CVE-2026-152654": [
+        {
+            "title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        }
     ]
 }
