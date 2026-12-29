@@ -108,6 +108,10 @@
         {
             "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
             "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+        },
+        {
+            "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+            "link": "https://gbhackers.com/linux-firewall-flaw/"
         }
     ],
     "CVE-2026-158844": [
@@ -136,6 +140,14 @@
         {
             "title": "ByteDance UI-TARS AI Agent Flaw Allows Unauthenticated Remote Code Execution",
             "link": "https://cyberpress.org/bytedance-ui-tars-ai-agent-flaw/"
+        },
+        {
+            "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+            "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+        },
+        {
+            "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
+            "link": "https://gbhackers.com/bytedance-ui-tars-vulnerability/"
         }
     ],
     "CVE-2026-95855": [
@@ -214,24 +226,40 @@
         {
             "title": "CISA KEV Addition: CVE-2026-161211",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211"
+        },
+        {
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-52728": [
         {
             "title": "CISA KEV Addition: CVE-2026-52728",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728"
+        },
+        {
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2020-15175": [
         {
             "title": "CISA KEV Addition: CVE-2020-15175",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175"
+        },
+        {
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-149358": [
         {
             "title": "CISA KEV Addition: CVE-2026-149358",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149358"
+        },
+        {
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         }
     ]
 }
