@@ -10,5 +10,74 @@
             "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
             "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
         }
+    ],
+    "CVE-2026-90436": [
+        {
+            "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+            "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+        },
+        {
+            "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+            "link": "https://cybersecuritynews.com/citrix-cloud-breach/"
+        }
+    ],
+    "CVE-2026-82078": [
+        {
+            "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+        }
+    ],
+    "CVE-2026-160620": [
+        {
+            "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+        }
+    ],
+    "CVE-2026-160619": [
+        {
+            "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+        }
+    ],
+    "CVE-2026-160618": [
+        {
+            "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-81578": [
+        {
+            "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+        }
+    ],
+    "CVE-2026-160617": [
+        {
+            "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160621": [
+        {
+            "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150054": [
+        {
+            "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160616": [
+        {
+            "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+            "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+            "listOnly": true
+        }
     ]
 }
