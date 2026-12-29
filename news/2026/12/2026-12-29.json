@@ -127,5 +127,11 @@
             "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
             "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
         }
+    ],
+    "CVE-2026-160591": [
+        {
+            "title": "Vim Flaw Allows Command Execution When Opening Text Files",
+            "link": "https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html"
+        }
     ]
 }
