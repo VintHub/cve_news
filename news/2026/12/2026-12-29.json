@@ -19,6 +19,10 @@
         {
             "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
             "link": "https://cybersecuritynews.com/citrix-cloud-breach/"
+        },
+        {
+            "title": "Citrix Cloud Security Breach Exposes API Keys, Access Tokens and Customer Information",
+            "link": "https://cyberpress.org/citrix-cloud-security-breach/"
         }
     ],
     "CVE-2026-82078": [
@@ -78,6 +82,18 @@
             "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
             "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
             "listOnly": true
+        }
+    ],
+    "CVE-2026-157642": [
+        {
+            "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
+            "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw/"
+        }
+    ],
+    "CVE-2026-158844": [
+        {
+            "title": "GROWI Authentication Flaw Lets Suspended Users Reactivate Accounts Without Administrator Approval",
+            "link": "https://cyberpress.org/growi-authentication-flaw/"
         }
     ]
 }
