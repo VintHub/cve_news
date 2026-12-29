@@ -209,5 +209,29 @@
             "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
             "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
         }
+    ],
+    "CVE-2026-161211": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-161211",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211"
+        }
+    ],
+    "CVE-2026-52728": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-52728",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728"
+        }
+    ],
+    "CVE-2020-15175": [
+        {
+            "title": "CISA KEV Addition: CVE-2020-15175",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175"
+        }
+    ],
+    "CVE-2026-149358": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-149358",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149358"
+        }
     ]
 }
