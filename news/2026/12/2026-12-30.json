@@ -145,6 +145,10 @@
         {
             "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
             "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/"
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-160619",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619"
         }
     ],
     "CVE-2026-160621": [
@@ -181,6 +185,10 @@
             "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
             "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
             "listOnly": true
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-160616",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
         }
     ],
     "CVE-2026-160620": [
@@ -203,6 +211,10 @@
             "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
             "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
             "listOnly": true
+        },
+        {
+            "title": "CISA KEV Addition: CVE-2026-160618",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618"
         }
     ],
     "CVE-2026-150054": [
@@ -436,6 +448,36 @@
         {
             "title": "26-Year-Old glibc Flaw Gives Local Users Root on Ubuntu, Debian, RHEL and Other Linux Distros",
             "link": "https://www.cyberkendra.com/2026/12/cve-2026-136270-glibc-linux-root-flaw.html"
+        }
+    ],
+    "CVE-2026-107105": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-107105",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
+        }
+    ],
+    "CVE-2026-149566": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-149566",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566"
+        }
+    ],
+    "CVE-2026-13403": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-13403",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
+        }
+    ],
+    "CVE-2026-107101": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-107101",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101"
+        }
+    ],
+    "CVE-2026-94182": [
+        {
+            "title": "CISA KEV Addition: CVE-2026-94182",
+            "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
         }
     ]
 }
