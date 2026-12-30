@@ -1,0 +1,14 @@
+{
+    "CVE-2026-149407": [
+        {
+            "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+            "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        }
+    ],
+    "CVE-2026-136270": [
+        {
+            "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+            "link": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/"
+        }
+    ]
+}
