@@ -9,6 +9,46 @@
         {
             "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
             "link": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/"
+        },
+        {
+            "title": "26-Year-Old Linux glibc Flaw Allows Attackers to Gain Root Privileges",
+            "link": "https://gbhackers.com/26-year-old-linux-glibc-flaw/"
+        }
+    ],
+    "CVE-2026-52728": [
+        {
+            "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-46422": [
+        {
+            "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-161211": [
+        {
+            "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2020-15175": [
+        {
+            "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-149358": [
+        {
+            "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-152654": [
+        {
+            "title": "CISA Warns of SonicWall Authentication Bypass Flaw Exploited in Attacks",
+            "link": "https://cybersecuritynews.com/sonicwall-authentication-bypass-flaw/"
         }
     ]
 }
