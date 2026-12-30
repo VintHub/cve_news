@@ -209,6 +209,16 @@
         {
             "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
             "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw-2/"
+        },
+        {
+            "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services",
+            "link": "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/"
+        }
+    ],
+    "CVE-2026-162357": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
         }
     ]
 }
