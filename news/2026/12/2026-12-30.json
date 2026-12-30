@@ -189,6 +189,10 @@
         {
             "title": "CISA KEV Addition: CVE-2026-160616",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
+        },
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-160620": [
@@ -357,6 +361,10 @@
         {
             "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
             "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+        },
+        {
+            "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
+            "link": "https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html"
         }
     ],
     "CVE-2026-162364": [
@@ -454,30 +462,62 @@
         {
             "title": "CISA KEV Addition: CVE-2026-107105",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
+        },
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-149566": [
         {
             "title": "CISA KEV Addition: CVE-2026-149566",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566"
+        },
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-13403": [
         {
             "title": "CISA KEV Addition: CVE-2026-13403",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
+        },
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-107101": [
         {
             "title": "CISA KEV Addition: CVE-2026-107101",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101"
+        },
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
         }
     ],
     "CVE-2026-94182": [
         {
             "title": "CISA KEV Addition: CVE-2026-94182",
             "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
+        },
+        {
+            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        }
+    ],
+    "CVE-2026-156608": [
+        {
+            "title": "CVE-2026-156608 \u2013 Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/"
+        }
+    ],
+    "CVE-2026-151871": [
+        {
+            "title": "CVE-2026-151871 \u2013 Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/"
         }
     ]
 }
