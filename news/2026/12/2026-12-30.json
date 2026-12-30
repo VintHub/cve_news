@@ -7,6 +7,10 @@
         {
             "title": "Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials",
             "link": "https://cybersecuritynews.com/apache-software-foundation-breach/"
+        },
+        {
+            "title": "Apache Software Foundation Breached Through Public Syncope Demo, Backups and Credentials Accessed",
+            "link": "https://www.cyberkendra.com/2026/12/apache-software-foundation-breach-syncope.html"
         }
     ],
     "CVE-2026-136270": [
@@ -21,6 +25,10 @@
         {
             "title": "Critical 26-Year-Old glibc Vulnerability Allows Linux Users to Gain Root Access Without a Password",
             "link": "https://cyberpress.org/26-year-old-glibc-vulnerability/"
+        },
+        {
+            "title": "26-Year-Old glibc Flaw Gives Local Users Root on Ubuntu, Debian, RHEL and Other Linux Distros",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-136270-glibc-linux-root-flaw.html"
         }
     ],
     "CVE-2026-52728": [
@@ -81,6 +89,10 @@
         {
             "title": "14-Year-Old Linux ConfusedTCP Flaw Lets Hackers Crash Servers Remotely Without Login",
             "link": "https://cybersecuritynews.com/linux-confusedtcp-flaw/"
+        },
+        {
+            "title": "ConfusedTCP Linux Kernel Flaw Allows Remote Memory Corruption",
+            "link": "https://www.webpronews.com/confusedtcp-linux-kernel-flaw-allows-remote-memory-corruption/"
         }
     ],
     "CVE-2026-98432": [
@@ -223,6 +235,14 @@
         {
             "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
             "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        },
+        {
+            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+            "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+        },
+        {
+            "title": "Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication",
+            "link": "https://gbhackers.com/critical-unifi-os-vulnerability/"
         }
     ],
     "CVE-2026-81735": [
@@ -263,6 +283,10 @@
             "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
             "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/",
             "listOnly": true
+        },
+        {
+            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+            "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
         }
     ],
     "CVE-2026-162356": [
@@ -273,6 +297,10 @@
         {
             "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
             "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        },
+        {
+            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+            "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
         }
     ],
     "CVE-2026-162361": [
@@ -284,6 +312,10 @@
         {
             "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
             "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        },
+        {
+            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+            "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
         }
     ],
     "CVE-2026-162358": [
@@ -295,6 +327,10 @@
         {
             "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
             "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        },
+        {
+            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+            "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
         }
     ],
     "CVE-2026-162355": [
@@ -305,6 +341,10 @@
         {
             "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
             "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        },
+        {
+            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+            "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
         }
     ],
     "CVE-2026-162364": [
@@ -326,12 +366,76 @@
         {
             "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
             "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
+        },
+        {
+            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+            "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
         }
     ],
     "CVE-2026-137719": [
         {
             "title": "ASUS Touchpad Driver Flaw Has No Fix, and ASUS Says to Stop Using 239 Older Laptops",
             "link": "https://www.ghacks.net/2026/12/30/asus-touchpad-driver-flaw-239-laptops/"
+        }
+    ],
+    "CVE-2026-90436": [
+        {
+            "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+            "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+    ],
+    "CVE-2026-8452": [
+        {
+            "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+            "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+    ],
+    "CVE-2026-88772": [
+        {
+            "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+            "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+    ],
+    "CVE-2026-141110": [
+        {
+            "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+            "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+    ],
+    "CVE-2026-88771": [
+        {
+            "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+            "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+    ],
+    "CVE-2025-5777": [
+        {
+            "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+            "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+    ],
+    "CVE-2026-19490": [
+        {
+            "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+            "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+    ],
+    "CVE-2026-88773": [
+        {
+            "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+            "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+    ],
+    "CVE-2026-152231": [
+        {
+            "title": "Apache Software Foundation Breached Through Public Syncope Demo, Backups and Credentials Accessed",
+            "link": "https://www.cyberkendra.com/2026/12/apache-software-foundation-breach-syncope.html"
+        }
+    ],
+    "CVE-2026-145930": [
+        {
+            "title": "26-Year-Old glibc Flaw Gives Local Users Root on Ubuntu, Debian, RHEL and Other Linux Distros",
+            "link": "https://www.cyberkendra.com/2026/12/cve-2026-136270-glibc-linux-root-flaw.html"
         }
     ]
 }

@@ -112,6 +112,10 @@
         {
             "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
             "link": "https://gbhackers.com/linux-firewall-flaw/"
+        },
+        {
+            "title": "Linux Kernel Flaw BunkerBuster Lets Internet Attackers Bypass IPv6 Firewall Rules",
+            "link": "https://www.cyberkendra.com/2026/12/bunkerbuster-linux-kernel-cve-2026-157642.html"
         }
     ],
     "CVE-2026-158844": [
@@ -196,6 +200,10 @@
         {
             "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
             "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+        },
+        {
+            "title": "Linux Kernel Flaw BunkerBuster Lets Internet Attackers Bypass IPv6 Firewall Rules",
+            "link": "https://www.cyberkendra.com/2026/12/bunkerbuster-linux-kernel-cve-2026-157642.html"
         }
     ],
     "CVE-2026-155261": [
