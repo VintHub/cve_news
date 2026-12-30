@@ -220,5 +220,77 @@
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
         }
+    ],
+    "CVE-2026-81735": [
+        {
+            "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
+            "link": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/"
+        }
+    ],
+    "CVE-2026-162362": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-162363": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-162360": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-162356": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        }
+    ],
+    "CVE-2026-162361": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-162358": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-162355": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        }
+    ],
+    "CVE-2026-162364": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        }
+    ],
+    "CVE-2026-162359": [
+        {
+            "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+            "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-137719": [
+        {
+            "title": "ASUS Touchpad Driver Flaw Has No Fix, and ASUS Says to Stop Using 239 Older Laptops",
+            "link": "https://www.ghacks.net/2026/12/30/asus-touchpad-driver-flaw-239-laptops/"
+        }
     ]
 }
