@@ -116,5 +116,52 @@
             "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
             "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
         }
+    ],
+    "CVE-2026-160619": [
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-160621": [
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160617": [
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160616": [
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-160620": [
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/"
+        }
+    ],
+    "CVE-2026-160618": [
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-150054": [
+        {
+            "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+            "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        }
     ]
 }
