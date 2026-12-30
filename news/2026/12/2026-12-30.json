@@ -265,6 +265,10 @@
         {
             "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
             "link": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/"
+        },
+        {
+            "title": "ByteDance MCP Filesystem Server: A Cloned Git Repo Can Read SSH Keys and Overwrite .zshrc",
+            "link": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape"
         }
     ],
     "CVE-2026-162362": [
@@ -518,6 +522,18 @@
         {
             "title": "CVE-2026-151871 \u2013 Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
             "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/"
+        }
+    ],
+    "CVE-2026-156607": [
+        {
+            "title": "CVE-2026-156607 \u2013 Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
+            "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/"
+        }
+    ],
+    "CVE-2026-157312": [
+        {
+            "title": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host",
+            "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
         }
     ]
 }
