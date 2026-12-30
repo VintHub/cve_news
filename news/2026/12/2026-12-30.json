@@ -13,6 +13,10 @@
         {
             "title": "26-Year-Old Linux glibc Flaw Allows Attackers to Gain Root Privileges",
             "link": "https://gbhackers.com/26-year-old-linux-glibc-flaw/"
+        },
+        {
+            "title": "Critical 26-Year-Old glibc Vulnerability Allows Linux Users to Gain Root Access Without a Password",
+            "link": "https://cyberpress.org/26-year-old-glibc-vulnerability/"
         }
     ],
     "CVE-2026-52728": [
@@ -49,6 +53,68 @@
         {
             "title": "CISA Warns of SonicWall Authentication Bypass Flaw Exploited in Attacks",
             "link": "https://cybersecuritynews.com/sonicwall-authentication-bypass-flaw/"
+        }
+    ],
+    "CVE-2026-126502": [
+        {
+            "title": "Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution",
+            "link": "https://gbhackers.com/critical-tp-link-omada-controller-flaw/"
+        },
+        {
+            "title": "Critical TP-Link Omada Controller RCE Vulnerability Allows Unauthenticated Attackers to Execute Remote Code",
+            "link": "https://cyberpress.org/tp-link-omada-controller-rce-vulnerability/"
+        }
+    ],
+    "CVE-2026-157840": [
+        {
+            "title": "ConfusedTCP: 14-Year-Old Linux Kernel Flaw Lets Attackers Remotely Crash Servers",
+            "link": "https://gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw/"
+        },
+        {
+            "title": "14-Year-Old Linux Kernel Vulnerability Exposes IPv4 and IPv6 Servers to Remote Attacks",
+            "link": "https://cyberpress.org/14-year-old-linux-kernel-vulnerability-2/"
+        }
+    ],
+    "CVE-2026-98432": [
+        {
+            "title": "14-Year-Old Linux Kernel Vulnerability Exposes IPv4 and IPv6 Servers to Remote Attacks",
+            "link": "https://cyberpress.org/14-year-old-linux-kernel-vulnerability-2/"
+        }
+    ],
+    "CVE-2026-126501": [
+        {
+            "title": "Critical TP-Link Omada Controller RCE Vulnerability Allows Unauthenticated Attackers to Execute Remote Code",
+            "link": "https://cyberpress.org/tp-link-omada-controller-rce-vulnerability/"
+        }
+    ],
+    "CVE-2026-126505": [
+        {
+            "title": "Critical TP-Link Omada Controller RCE Vulnerability Allows Unauthenticated Attackers to Execute Remote Code",
+            "link": "https://cyberpress.org/tp-link-omada-controller-rce-vulnerability/"
+        }
+    ],
+    "CVE-2026-126506": [
+        {
+            "title": "Critical TP-Link Omada Controller RCE Vulnerability Allows Unauthenticated Attackers to Execute Remote Code",
+            "link": "https://cyberpress.org/tp-link-omada-controller-rce-vulnerability/"
+        }
+    ],
+    "CVE-2026-126504": [
+        {
+            "title": "Critical TP-Link Omada Controller RCE Vulnerability Allows Unauthenticated Attackers to Execute Remote Code",
+            "link": "https://cyberpress.org/tp-link-omada-controller-rce-vulnerability/"
+        }
+    ],
+    "CVE-2026-126503": [
+        {
+            "title": "Critical TP-Link Omada Controller RCE Vulnerability Allows Unauthenticated Attackers to Execute Remote Code",
+            "link": "https://cyberpress.org/tp-link-omada-controller-rce-vulnerability/"
+        }
+    ],
+    "CVE-2026-142748": [
+        {
+            "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+            "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/"
         }
     ]
 }
