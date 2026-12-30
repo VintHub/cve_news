@@ -219,6 +219,10 @@
         {
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
         }
     ],
     "CVE-2026-81735": [
@@ -232,6 +236,10 @@
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
             "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
         }
     ],
     "CVE-2026-162363": [
@@ -239,6 +247,10 @@
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
             "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
         }
     ],
     "CVE-2026-162360": [
@@ -246,12 +258,21 @@
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
             "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/",
+            "listOnly": true
         }
     ],
     "CVE-2026-162356": [
         {
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
         }
     ],
     "CVE-2026-162361": [
@@ -259,6 +280,10 @@
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
             "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
         }
     ],
     "CVE-2026-162358": [
@@ -266,18 +291,30 @@
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
             "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
         }
     ],
     "CVE-2026-162355": [
         {
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
         }
     ],
     "CVE-2026-162364": [
         {
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
         }
     ],
     "CVE-2026-162359": [
@@ -285,6 +322,10 @@
             "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
             "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
             "listOnly": true
+        },
+        {
+            "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
+            "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/"
         }
     ],
     "CVE-2026-137719": [
