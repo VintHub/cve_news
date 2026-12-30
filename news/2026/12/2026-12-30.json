@@ -3,6 +3,10 @@
         {
             "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
             "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        },
+        {
+            "title": "Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials",
+            "link": "https://cybersecuritynews.com/apache-software-foundation-breach/"
         }
     ],
     "CVE-2026-136270": [
@@ -73,6 +77,10 @@
         {
             "title": "14-Year-Old Linux Kernel Vulnerability Exposes IPv4 and IPv6 Servers to Remote Attacks",
             "link": "https://cyberpress.org/14-year-old-linux-kernel-vulnerability-2/"
+        },
+        {
+            "title": "14-Year-Old Linux ConfusedTCP Flaw Lets Hackers Crash Servers Remotely Without Login",
+            "link": "https://cybersecuritynews.com/linux-confusedtcp-flaw/"
         }
     ],
     "CVE-2026-98432": [
@@ -121,12 +129,21 @@
         {
             "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
             "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/"
+        },
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/"
         }
     ],
     "CVE-2026-160621": [
         {
             "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
             "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
             "listOnly": true
         }
     ],
@@ -135,6 +152,11 @@
             "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
             "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+            "listOnly": true
         }
     ],
     "CVE-2026-160616": [
@@ -142,18 +164,32 @@
             "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
             "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+            "listOnly": true
         }
     ],
     "CVE-2026-160620": [
         {
             "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
             "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/"
+        },
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/"
         }
     ],
     "CVE-2026-160618": [
         {
             "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
             "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+            "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
             "listOnly": true
         }
     ],
@@ -162,6 +198,17 @@
             "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
             "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
             "listOnly": true
+        },
+        {
+            "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+            "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+            "listOnly": true
+        }
+    ],
+    "CVE-2026-157642": [
+        {
+            "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
+            "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw-2/"
         }
     ]
 }
