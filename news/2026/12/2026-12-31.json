@@ -62,5 +62,53 @@
             "title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
             "link": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux"
         }
+    ],
+    "CVE-2026-94182": [
+        {
+            "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-160616": [
+        {
+            "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-107101": [
+        {
+            "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-107105": [
+        {
+            "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-160619": [
+        {
+            "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-13403": [
+        {
+            "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-149566": [
+        {
+            "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
+    ],
+    "CVE-2026-160618": [
+        {
+            "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+            "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
     ]
 }
