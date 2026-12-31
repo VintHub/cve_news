@@ -75,6 +75,10 @@
         {
             "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
             "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        },
+        {
+            "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ],
     "CVE-2026-160616": [
@@ -103,6 +107,10 @@
         {
             "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
             "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        },
+        {
+            "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ],
     "CVE-2026-107105": [
@@ -145,6 +153,10 @@
         {
             "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
             "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/"
+        },
+        {
+            "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
+            "link": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
         }
     ],
     "CVE-2026-149566": [
