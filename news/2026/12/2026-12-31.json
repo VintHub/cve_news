@@ -214,5 +214,11 @@
             "title": "ByteDance MCP Filesystem Server: Symlinks in a Cloned Git Repo Expose SSH Keys and .zshrc",
             "link": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape"
         }
+    ],
+    "CVE-2026-149407": [
+        {
+            "title": "Apache Software Foundation data breach exposed backups and credentials",
+            "link": "https://www.infoworld.com/article/4265860/apache-software-foundation-data-breach-exposed-backups-and-credentials-2.html"
+        }
     ]
 }
