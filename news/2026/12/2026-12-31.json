@@ -67,36 +67,60 @@
         {
             "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
             "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+            "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
         }
     ],
     "CVE-2026-160616": [
         {
             "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
             "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+            "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
         }
     ],
     "CVE-2026-107101": [
         {
             "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
             "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+            "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
         }
     ],
     "CVE-2026-107105": [
         {
             "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
             "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+            "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
         }
     ],
     "CVE-2026-160619": [
         {
             "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
             "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+            "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
         }
     ],
     "CVE-2026-13403": [
         {
             "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
             "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+            "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
         }
     ],
     "CVE-2026-149566": [
@@ -107,12 +131,32 @@
         {
             "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
             "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+            "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
         }
     ],
     "CVE-2026-160618": [
         {
             "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
             "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+            "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+            "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
+        }
+    ],
+    "CVE-2026-123903": [
+        {
+            "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+            "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
+        }
+    ],
+    "CVE-2026-81735": [
+        {
+            "title": "ByteDance MCP Filesystem Server: Symlinks in a Cloned Git Repo Expose SSH Keys and .zshrc",
+            "link": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape"
         }
     ]
 }
