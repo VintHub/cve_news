@@ -51,6 +51,10 @@
         {
             "title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
             "link": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux"
+        },
+        {
+            "title": "Linux BunkerBuster Flaw Lets Hackers Access SSH Ports Blocked by Firewalls",
+            "link": "https://cybersecuritynews.com/linux-bunkerbuster-flaw/"
         }
     ],
     "CVE-2026-136270": [
