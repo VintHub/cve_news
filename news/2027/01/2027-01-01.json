@@ -15,6 +15,10 @@
         {
             "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies",
             "link": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/"
+        },
+        {
+            "title": "d0wnp0ur Exploit Kit Targets iOS 27 Safari Vulnerabilities to Hijack iPhone Login Sessions",
+            "link": "https://gbhackers.com/d0wnp0ur-exploit-kit/"
         }
     ],
     "CVE-2026-113897": [
