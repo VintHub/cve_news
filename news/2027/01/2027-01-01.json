@@ -10,5 +10,17 @@
             "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
             "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
         }
+    ],
+    "CVE-2026-132519": [
+        {
+            "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies",
+            "link": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/"
+        }
+    ],
+    "CVE-2026-113897": [
+        {
+            "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies",
+            "link": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/"
+        }
     ]
 }
