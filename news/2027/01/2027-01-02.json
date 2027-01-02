@@ -27,6 +27,10 @@
         {
             "title": "ASUS Touchpad Driver Flaw Allows Local Attackers to Execute Code With SYSTEM Privileges",
             "link": "https://cyberpress.org/asus-touchpad-driver-flaw/"
+        },
+        {
+            "title": "ASUS Touchpad Driver Flaw Lets Attackers Execute Code With SYSTEM Privileges",
+            "link": "https://gbhackers.com/asus-touchpad-driver-flaw/"
         }
     ],
     "CVE-2025-61882": [
